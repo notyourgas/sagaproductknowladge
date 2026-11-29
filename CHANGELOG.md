@@ -1,5 +1,9 @@
 # Saga Product Knowledge Changelog
 
+## 2026-11-29 - Ekspor absensi berdasarkan rentang tanggal, aktivasi masih tertahan
+
+**CONFIRMED / IMPLEMENTED_NOT_DEPLOYED.** Kandidat SagaPOS `ea962e60fd3b55f96c313e8fa8925722d9fecc49` menambah laporan Absensi per rentang tanggal sampai 62 hari serta workbook dua sheet yang mengikuti seluruh hasil filter. Pengujian lokal dan pembacaan workbook independen lulus, tetapi kualifikasi Linux terakhir 49 lulus / 2 gagal pada fixture login dan penyajian modul pengujian. Production tetap `5c5d571ca40e5c08aef1f7f1a81826fce6ecdcc7`; fitur baru belum tersedia bagi pengguna. Tidak ada perubahan payroll, transaksi atau printer. Berikutnya: perbaikan fixture terpadu, kualifikasi exact-source dan gate rilis sebelum aktivasi. [SagaOPS](products/sagaops/PRODUCT.md).
+
 ## 2026-11-29 - Klaim voucher lebih ringkas dan rata tengah
 
 **CONFIRMED / PRODUCTION_DEPLOYED / PRODUCTION_ACTIVATED.** Menindaklanjuti arahan Andreas agar desain lebih padat, minim teks dan rata tengah, kartu kode kini memuat ikon hadiah kecil, judul “Klaim voucher”, input, tombol “Periksa kode” dan catatan satu kali per akun. Eyebrow dan paragraf pembuka dihapus; label input tetap tersedia bagi pembaca layar. Kolom kode dan header rata tengah, input tetap 48 px dan tombol minimal 46 px. Rincian manfaat, masa berlaku serta konfirmasi tetap muncul setelah pemeriksaan kode. Ini penyempurnaan visual; manfaat, kuota, login dan aturan klaim tidak berubah.

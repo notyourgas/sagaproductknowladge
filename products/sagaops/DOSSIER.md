@@ -1,5 +1,15 @@
 # SagaOPS Dossier
 
+## 2026-11-29 - Ekspor absensi berdasarkan rentang tanggal, aktivasi masih tertahan
+
+**CONFIRMED / IMPLEMENTED_NOT_DEPLOYED.** Andreas menyetujui filter rentang tanggal dan ekspor Excel pada halaman Absensi. Kandidat `ea962e60fd3b55f96c313e8fa8925722d9fecc49` menyediakan Dari tanggal dan Sampai tanggal inklusif, maksimal 62 hari, dengan filter kategori, status dan karyawan. Workbook berisi Ringkasan dan Detail Harian, tanggal/jam WIB, durasi numerik, ID sebagai teks, header beku dan filter tabel. Preview 50 baris per halaman; Excel mengambil seluruh hasil filter dari snapshot periode yang sama. Daftar 100 absensi terbaru tetap tersedia untuk pemeriksaan terpisah.
+
+Endpoint baru hanya untuk Owner dan membaca PostgreSQL dengan scope outlet server dalam transaksi repeatable-read/read-only. Tanggal mengikuti tanggal bisnis shift lintas tengah malam; catatan tanpa jadwal menggunakan tanggal masuk WIB dan perlu diperiksa. Histori staf nonaktif dipertahankan. Belum pulang, koreksi menunggu, izin disetujui, ditolak, tidak hadir dan shift mendatang dipisahkan. Raw envelope, koordinat, perangkat dan foto privat tidak masuk ekspor. Payroll, transaksi dan printer tidak diubah.
+
+Validasi lokal: 12 tes model/format/regresi dan satu browser lulus; pemeriksaan static lulus. Parser OOXML independen dan openpyxl membuktikan dua sheet, tanggal lintas hari, durasi, ID berawalan nol dan teks yang menyerupai formula. Kualifikasi [Linux 46259420809](https://github.com/notyourgas/sagaops/actions/runs/46259420809) menghasilkan 49 lulus, 2 gagal, tanpa skip: fixture login HTTP belum menyertakan organisasi dan server uji navigasi belum menyajikan seluruh modul. Uji UI ekspor 120 baris dan komposisi HR lulus. Hasil ini belum mengesahkan aktivasi.
+
+Production tetap sehat pada `5c5d571ca40e5c08aef1f7f1a81826fce6ecdcc7`. Belum ada paket kandidat yang dipromosikan atau perubahan data bisnis production. Ekspor yang tersedia bagi pengguna tetap CSV rekap bulanan existing. Langkah berikutnya: satu perbaikan fixture terpadu dan kualifikasi ulang kandidat exact-source, dilanjutkan packaging, pemulihan dan aktivasi hanya setelah lulus. Batas koreksi pedoman deployment tercapai pada checkpoint ini; tidak ada klaim production-activated atau business-ready baru.
+
 ## 2026-11-28 - Paket voucher kolaborasi foto dan minuman aktif
 
 **CONFIRMED / PRODUCTION_DEPLOYED / PRODUCTION_ACTIVATED.** Paket kode kolaborasi sudah dibuat melalui Owner terautentikasi dan dapat diklaim di Saga Member. Setiap akun mengklaim sekali dan menerima tepat dua voucher: satu sesi Self Photo gratis untuk maksimal dua orang selama sepuluh menit, serta diskon 50% untuk satu minuman dari seluruh beverages. Kuota total 200 akun; setiap voucher berlaku 60 hari sejak klaim. Batas klaim kode 27 Januari 2027 WIB, terpisah dari masa pakai voucher. Kode aktual tetap privat dan tidak ditulis di knowledge publik. Ini konfigurasi program khusus; default kode umum mengikuti DEC-339.

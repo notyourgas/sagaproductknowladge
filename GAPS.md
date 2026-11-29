@@ -1,5 +1,9 @@
 # Gaps dan Keputusan Founder
 
+## 2026-11-29 - Ekspor absensi berdasarkan rentang tanggal, aktivasi masih tertahan
+
+**NEEDS CONFIRMATION.** Penerimaan software ekspor absensi belum lengkap: kualifikasi Linux kandidat `ea962e60fd3b55f96c313e8fa8925722d9fecc49` mencatat 49/51 lulus. Dua fixture perlu diperbaiki: organisasi pada login HTTP dan penyajian dependency modul halaman HR dalam server pengujian. Kandidat tidak diaktifkan. Selesaikan perbaikan fixture terpadu dan kualifikasi ulang sebelum packaging/pemulihan/aktivasi production; kemudian verifikasi unduhan Owner pada data nyata tanpa menulis absensi atau transaksi. Batas koreksi deployment sudah tercapai pada checkpoint ini. Izin pengguna untuk implementasi dan production sudah ada; blocker ini bukan kekurangan izin atau akses Owner.
+
 ## 2026-11-28 - Paket voucher kolaborasi foto dan minuman: kesiapan tiga aplikasi — CLOSED
 
 **CONFIRMED / CLOSED.** Andreas menyetujui pembersihan enam versi kasir lama; retensi resmi selesai dengan current/rollback/backup dilindungi. Kasir dan Member telah diaktifkan dan diverifikasi, menyusul SagaBook. Paket dua manfaat dengan kuota 200 dan masa pakai 60 hari sudah aktif, Owner readback PASS tanpa membuat grant customer. Kapasitas dan source-bound offline qualification tidak lagi menjadi blocker pada rilis ini. Customer/perangkat fisik UAT masih terbuka sebagai batas terpisah.
