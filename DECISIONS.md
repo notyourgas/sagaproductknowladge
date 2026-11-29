@@ -2,7 +2,7 @@
 
 ## DEC-341 - Ekspor absensi custom date dalam Excel
 
-Tanggal 2026-11-29. **CONFIRMED.** Andreas menyetujui implementasi dan aktivasi production untuk laporan absensi berdasarkan rentang tanggal, dengan satu workbook berisi ringkasan staf dan detail harian. Alasan: memudahkan pengambilan data tanggal tertentu dan pembacaan di Excel. Alternatif hanya mempertahankan CSV rekap bulanan belum memenuhi kebutuhan rincian harian. Kandidat `ea962e60fd3b55f96c313e8fa8925722d9fecc49` memakai rentang inklusif maksimal 62 hari dan data penuh dari server; payroll dan fakta absensi tidak diubah. Status implementasi tersimpan tetapi belum diaktifkan karena dua kegagalan fixture Linux. Pemberi keputusan: Andreas. [SagaOPS Product](products/sagaops/PRODUCT.md), [SagaOPS Changelog](products/sagaops/CHANGELOG.md).
+Tanggal 2026-11-29. **CONFIRMED.** Andreas menyetujui implementasi dan aktivasi production untuk laporan absensi berdasarkan rentang tanggal dengan workbook Ringkasan dan Detail Harian. Alasan: memudahkan pengambilan data tanggal tertentu dan pembacaan di Excel. Alternatif CSV rekap bulanan saja belum memenuhi rincian harian. Rilis `838ddf2bf53b98c026352eeb9cdd5297de24778c` memakai rentang inklusif maksimal 62 hari dan data penuh dari server. Status: production-activated setelah Linux 51/51, pemulihan, monitor dan unduhan Owner terverifikasi; fixture blocker checkpoint sebelumnya telah ditutup. Payroll dan fakta absensi tidak diubah. Pemberi keputusan: Andreas. [SagaOPS Product](products/sagaops/PRODUCT.md), [SagaOPS Changelog](products/sagaops/CHANGELOG.md).
 
 ## DEC-334 - Paket Coffee + Cheesecake Rp30.000 di Kiosk
 

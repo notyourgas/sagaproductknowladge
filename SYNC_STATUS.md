@@ -1,8 +1,8 @@
 # Status Sinkronisasi Saga Product Knowledge
 
-## 2026-11-29 - Ekspor absensi berdasarkan rentang tanggal, aktivasi masih tertahan
+## 2026-11-29 - Ekspor absensi berdasarkan rentang tanggal aktif di production
 
-**CONFIRMED / IMPLEMENTED_NOT_DEPLOYED.** Kandidat SagaPOS `ea962e60fd3b55f96c313e8fa8925722d9fecc49` menambah laporan Absensi per rentang tanggal sampai 62 hari serta workbook dua sheet yang mengikuti seluruh hasil filter. Pengujian lokal dan pembacaan workbook independen lulus, tetapi kualifikasi Linux terakhir 49 lulus / 2 gagal pada fixture login dan penyajian modul pengujian. Production tetap `5c5d571ca40e5c08aef1f7f1a81826fce6ecdcc7`; fitur baru belum tersedia bagi pengguna. Tidak ada perubahan payroll, transaksi atau printer. Berikutnya: perbaikan fixture terpadu, kualifikasi exact-source dan gate rilis sebelum aktivasi. [SagaOPS](products/sagaops/PRODUCT.md).
+**CONFIRMED / PRODUCTION_DEPLOYED / PRODUCTION_ACTIVATED.** Permintaan Andreas untuk ekspor Absensi custom date sudah aktif pada source `838ddf2bf53b98c026352eeb9cdd5297de24778c`; rollback `5c5d571ca40e5c08aef1f7f1a81826fce6ecdcc7`. Before: CSV rekap bulanan. After: Owner memilih rentang inklusif maksimal 62 hari serta filter karyawan/kategori/status, kemudian mengunduh Excel berisi Ringkasan dan Detail Harian untuk seluruh hasil. Linux 51/51, static, backup/offsite, pemulihan kandidat/rollback/kandidat dan monitor lulus. Unduhan Owner production desktop/390 px dan pembacaan workbook independen terverifikasi tanpa perubahan data bisnis. Payroll, nota dan printer dipertahankan. Fixture blocker checkpoint sebelumnya CLOSED; UAT perangkat fisik masih terbuka, bukan klaim seluruh produk business-ready. [SagaOPS](products/sagaops/PRODUCT.md).
 
 ## 2026-11-29 - Klaim voucher lebih ringkas dan rata tengah
 
