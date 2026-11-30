@@ -1,5 +1,9 @@
 # SagaBook Dossier
 
+## 2026-11-30 - QRIS TokoPay aktif untuk checkout baru SagaBook
+
+**CONFIRMED / PRODUCTION_ACTIVATED.** Pada rilis 20261130082014-c79627c, gateway pusat checkout SagaBook beralih ke TokoPay QRIS Simple Order melalui pengaturan Super Admin. Readback terautentikasi menunjukkan gateway produksi aktif dan terkonfigurasi. Proyeksi pembayaran semua studio dengan profil SagaDev Gateway aktif menampilkan QRIS TokoPay dan menghapus pilihan Virtual Account dari gateway pusat. Konfigurasi DOKU untuk callback transaksi lama tetap tersedia, dan provider di Saga Platform terpisah tetap DOKU. Health SagaBook merespons HTTP 200. Pembuatan QRIS telah diuji tanpa pembayaran. Pelunasan dan settlement TokoPay melalui checkout SagaBook belum diverifikasi.
+
 ## 2026-11-30 - Rilis jalur QRIS TokoPay SagaBook
 
 **CONFIRMED / PRODUCTION_DEPLOYED.** Kode checkout TokoPay Simple Order [c79627ce](https://github.com/notyourgas/sagabook/commit/c79627ce13aa86d85a84eed9fa0622b7836d47c8) terverifikasi aktif pada rilis 20261130082014-c79627c. Backup terenkripsi, restore terisolasi, pemeriksaan runner dan verifikasi produksi independen lulus. Rilis pemulihan 20261128153109-62a3ba6 tersedia. Readback SagaBook masih menunjukkan DOKU sebagai provider pusat. Pergantian ke TokoPay menunggu autentikasi dan aksi pada panel Super Admin. Pembayaran lunas dan settlement TokoPay melalui SagaBook belum diuji.
