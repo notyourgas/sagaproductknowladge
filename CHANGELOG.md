@@ -1,5 +1,9 @@
 # Saga Product Knowledge Changelog
 
+## 2026-11-30 - Rilis jalur QRIS TokoPay SagaBook
+
+**CONFIRMED / PRODUCTION_DEPLOYED.** Kode checkout TokoPay Simple Order [c79627ce](https://github.com/notyourgas/sagabook/commit/c79627ce13aa86d85a84eed9fa0622b7836d47c8) terverifikasi aktif pada rilis 20261130082014-c79627c. Backup terenkripsi, restore terisolasi, pemeriksaan runner dan verifikasi produksi independen lulus. Rilis pemulihan 20261128153109-62a3ba6 tersedia. Readback SagaBook masih menunjukkan DOKU sebagai provider pusat. Pergantian ke TokoPay menunggu autentikasi dan aksi pada panel Super Admin. Pembayaran lunas dan settlement TokoPay melalui SagaBook belum diuji.
+
 ## 2026-11-30 - Pemulihan printer Chromebook setelah tes tertahan
 
 **CONFIRMED / PRODUCTION_DEPLOYED / PRODUCTION_ACTIVATED.** Perbaikan printer Chromebook pada source `486fe3dd804aa03e221aee342e9dfa92e8fe8d39`; rollback `838ddf2bf53b98c026352eeb9cdd5297de24778c`. Before: tes tertahan mengunci layanan dengan tombol jeda tersembunyi dan aktivasi tergantung heartbeat layanan dijeda. After: Owner dapat jeda → tinjau hasil → aktifkan kembali perangkat commissioned/izin valid, dengan konfirmasi fisik tetap wajib. Tautan pemeriksaan langsung tersedia pada halaman layanan. Linux 91/91, pemulihan kandidat/rollback/kandidat, monitor dan Owner UI production lulus. Backend, nota/customer/checker dan pembayaran tidak berubah; tidak ada pengiriman ulang pelanggan. Andreas mengonfirmasi printer sudah kembali normal pada 30 November 2026; insiden ini CLOSED berdasarkan konfirmasi Owner.
