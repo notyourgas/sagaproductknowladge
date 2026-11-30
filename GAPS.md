@@ -1,8 +1,8 @@
 # Gaps dan Keputusan Founder
 
-## 2026-11-30 - Printer Chromebook: software pulih, tes kertas baru terbuka
+## 2026-11-30 - Printer Chromebook: pemulihan dikonfirmasi Owner — CLOSED
 
-**CONFIRMED.** Deadlock UI review/aktivasi WebUSB telah diperbaiki dan production-activated pada `486fe3dd804aa03e221aee342e9dfa92e8fe8d39`. Tes tertahan ditinjau berdasarkan konfirmasi Owner, tanpa cetak ulang nota pelanggan. Mulai layanan sudah dapat digunakan; hasil kertas tes baru di Chromebook masih perlu verifikasi fisik; belum diklaim business-ready.
+**CONFIRMED.** Deadlock UI review/aktivasi WebUSB telah diperbaiki dan production-activated pada `486fe3dd804aa03e221aee342e9dfa92e8fe8d39`. Tes tertahan ditinjau berdasarkan konfirmasi Owner, tanpa cetak ulang nota pelanggan. Andreas mengonfirmasi printer sudah kembali normal pada 30 November 2026. Gap insiden ini CLOSED berdasarkan konfirmasi Owner; kesiapan seluruh produk tidak disimpulkan.
 
 ## 2026-11-29 - Ekspor absensi: blocker fixture dan aktivasi — CLOSED
 

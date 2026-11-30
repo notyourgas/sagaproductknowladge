@@ -8,7 +8,7 @@ Review tetap memerlukan Owner, revision/attempt yang sama, masa kirim berakhir, 
 
 Kualifikasi [Linux 46360830381](https://github.com/notyourgas/sagaops/actions/runs/46360830381) lulus 91/91 tanpa skip; tujuh tes UI lokal, static/TypeScript dan manifest offline lulus. Run pertama berhenti pada checksum cache karena format baris Windows; manifest dikoreksi terhadap byte LF rilis, tanpa melemahkan gate. Artifact immutable, backup terenkripsi/offsite yang masih dalam freshness runner, rehearsal database terpisah kandidat/rollback/kandidat serta aktivasi dan monitor lulus. Owner UI production desktop/390 px diverifikasi baca-saja; aset publik sesuai source.
 
-Tes koneksi operasional yang tertahan telah ditinjau setelah Owner mengonfirmasi tidak ada kertas dan USB dilepas. Tidak ada nota pelanggan dikirim ulang. Mulai layanan sudah dapat digunakan kembali, tetapi hasil tes fisik baru masih perlu dikonfirmasi di Chromebook; software aktif tidak berarti printer fisik sudah terverifikasi atau seluruh produk business-ready.
+Tes koneksi operasional yang tertahan telah ditinjau setelah Owner mengonfirmasi tidak ada kertas dan USB dilepas. Tidak ada nota pelanggan dikirim ulang. Konfirmasi operasional Andreas pada 30 November 2026: printer sudah kembali normal. Insiden layanan terkunci dan kertas tidak keluar ditutup berdasarkan konfirmasi Owner; ini bukan penerimaan seluruh produk sebagai business-ready.
 
 ## 2026-11-29 - Ekspor absensi berdasarkan rentang tanggal aktif di production
 
