@@ -1,5 +1,11 @@
 # Status Sinkronisasi Saga Product Knowledge
 
+## 2026-12-01 - COYABAG: acceptance aplikasi J&T tahap kedua
+
+**CONFIRMED / LOCAL_VALIDATED / CI_VERIFIED / IMPLEMENTED_NOT_DEPLOYED.** Source kandidat `aa7b3f2ad1080907137346533dc0187e8409fc1f` sudah di-push ke `codex/coyabag-jnt-account-contract`. Import mapping resmi 7.285 area dan alur aplikasi lulus pada database test dengan provider simulasi. Tes terfokus 37/211 assertion; dataset lengkap enam/78 assertion. Delapan dokumen knowledge diperbarui untuk menutup blocker acceptance aplikasi. Storefront/backend production tetap `20260917-a386c42`; tahap vendor/live dan aktivasi masih OPEN.
+
+[CI kandidat](https://github.com/notyourgas/coyabag/actions/runs/46470432519) lulus seluruh empat job: Backend QA, Frontend QA, Cart Browser QA dan MySQL 8 Integration. Bukti CI memakai source kandidat yang sama; dataset resmi lengkap diuji lokal.
+
 ## 2026-11-30 - COYABAG menyelesaikan pembaruan dependensi kandidat J&T
 
 **CONFIRMED / LOCAL_VALIDATED / CI_VERIFIED / IMPLEMENTED_NOT_DEPLOYED.** Tahap pertama integrasi J&T selesai pada kandidat COYABAG. Audit Composer turun dari 47 advisori pada delapan paket menjadi nol. Sembilan paket diperbarui dan satu polyfill bawaan ditambahkan sesuai penyelesaian dependensi. Backend QA, Frontend QA, Cart Browser QA, dan MySQL 8 Integration lulus pada source yang sama. Tes lokal terfokus lulus 34 skenario dengan 175 assertion. Preview mapping tetap menghasilkan 7.285 baris valid dan nol error. Source `506fdd10a675dbfce3eeefb62e396a2c0bdf4df3` pada branch `codex/coyabag-jnt-account-contract`.

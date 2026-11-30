@@ -1,5 +1,11 @@
 # Saga Product Knowledge Changelog
 
+## 2026-12-01 - COYABAG: snapshot mapping dan acceptance J&T tahap kedua
+
+**CONFIRMED / LOCAL_VALIDATED / CI_VERIFIED / IMPLEMENTED_NOT_DEPLOYED.** Menindaklanjuti instruksi Andreas melanjutkan tahap kedua, source `aa7b3f2ad1080907137346533dc0187e8409fc1f` pada `codex/coyabag-jnt-account-contract` menutup validasi mapping di alur checkout dan fulfillment. Snapshot kode tujuan mempertahankan konsistensi order setelah pergantian mapping. Import 7.285 area resmi berhasil ke database disposable; tes terfokus 37/211 assertion dan dataset lengkap enam/78 assertion lulus dengan provider simulasi. Storefront/backend production tetap `20260917-a386c42`; acceptance vendor/live, release dan aktivasi masih lanjutan.
+
+Dokumen terdampak: PRODUCT, DOSSIER dan CHANGELOG COYABAG, master knowledge, portfolio changelog, GAPS, SYNC_STATUS dan root changelog. Sumber bukti: commit aplikasi, tes aplikasi/CLI serta readback release produksi. Tidak ada perubahan pricing atau positioning. Knowledge commit final dapat dilihat pada `main HEAD`.
+
 ## 2026-11-30 - COYABAG menyelesaikan pembaruan dependensi kandidat J&T
 
 **CONFIRMED / LOCAL_VALIDATED / CI_VERIFIED / IMPLEMENTED_NOT_DEPLOYED.** Tahap pertama integrasi J&T selesai pada kandidat COYABAG. Audit Composer turun dari 47 advisori pada delapan paket menjadi nol. Sembilan paket diperbarui dan satu polyfill bawaan ditambahkan sesuai penyelesaian dependensi. Backend QA, Frontend QA, Cart Browser QA, dan MySQL 8 Integration lulus pada source yang sama. Tes lokal terfokus lulus 34 skenario dengan 175 assertion. Preview mapping tetap menghasilkan 7.285 baris valid dan nol error. Source `506fdd10a675dbfce3eeefb62e396a2c0bdf4df3` pada branch `codex/coyabag-jnt-account-contract`.

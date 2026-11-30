@@ -1,5 +1,9 @@
 # COYABAG Product Knowledge
 
+## 2026-12-01 - Mapping J&T diuji dari checkout hingga fulfillment
+
+**CONFIRMED / LOCAL_VALIDATED / CI_VERIFIED / IMPLEMENTED_NOT_DEPLOYED.** Tahap kedua memakai 7.285 area resmi, 38 provinsi dan 514 kota/kabupaten pada database pengujian terisolasi. Alur pencarian tujuan, ongkir dari Taman–Kota Madiun, checkout, packing, resi, dispatch, tracking dan pembatalan lulus dengan respons J&T simulasi. Snapshot ongkir/order kini menyimpan versi serta kode area J&T sehingga pergantian mapping tidak mengubah tujuan order lama. Kode pos tetap wajib diisi pelanggan karena file resmi tidak memuatnya. Source `aa7b3f2ad1080907137346533dc0187e8409fc1f`, branch `codex/coyabag-jnt-account-contract`. Aktivasi dan acceptance provider production masih terbuka.
+
 ## 2026-11-30 - COYABAG menyelesaikan pembaruan dependensi kandidat J&T
 
 **CONFIRMED / LOCAL_VALIDATED / CI_VERIFIED / IMPLEMENTED_NOT_DEPLOYED.** Tahap pertama integrasi J&T selesai pada kandidat COYABAG. Audit Composer turun dari 47 advisori pada delapan paket menjadi nol. Sembilan paket diperbarui dan satu polyfill bawaan ditambahkan sesuai penyelesaian dependensi. Backend QA, Frontend QA, Cart Browser QA, dan MySQL 8 Integration lulus pada source yang sama. Tes lokal terfokus lulus 34 skenario dengan 175 assertion. Preview mapping tetap menghasilkan 7.285 baris valid dan nol error. Source `506fdd10a675dbfce3eeefb62e396a2c0bdf4df3` pada branch `codex/coyabag-jnt-account-contract`.

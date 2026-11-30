@@ -1,5 +1,9 @@
 # COYABAG Changelog
 
+## 2026-12-01 - Mapping J&T diuji dari checkout hingga fulfillment
+
+**CONFIRMED / LOCAL_VALIDATED / CI_VERIFIED / IMPLEMENTED_NOT_DEPLOYED.** Source `aa7b3f2ad1080907137346533dc0187e8409fc1f` menyimpan versi/kode tujuan J&T pada snapshot ongkir/order untuk menjaga konsistensi setelah mapping berganti. Import 7.285 area resmi ke database disposable dan alur checkout–packing–resi–tracking–cancel lulus dengan provider simulasi. Tes terfokus 37/211 assertion; dataset lengkap enam/78 assertion. Kode pos pelanggan tetap wajib lima digit. Release storefront/backend production tetap `20260917-a386c42`; acceptance vendor/live dan aktivasi belum dilakukan.
+
 ## 2026-11-30 - COYABAG menyelesaikan pembaruan dependensi kandidat J&T
 
 **CONFIRMED / LOCAL_VALIDATED / CI_VERIFIED / IMPLEMENTED_NOT_DEPLOYED.** Tahap pertama integrasi J&T selesai pada kandidat COYABAG. Audit Composer turun dari 47 advisori pada delapan paket menjadi nol. Sembilan paket diperbarui dan satu polyfill bawaan ditambahkan sesuai penyelesaian dependensi. Backend QA, Frontend QA, Cart Browser QA, dan MySQL 8 Integration lulus pada source yang sama. Tes lokal terfokus lulus 34 skenario dengan 175 assertion. Preview mapping tetap menghasilkan 7.285 baris valid dan nol error. Source `506fdd10a675dbfce3eeefb62e396a2c0bdf4df3` pada branch `codex/coyabag-jnt-account-contract`.

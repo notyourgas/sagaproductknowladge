@@ -1,5 +1,9 @@
 # Saga Product — Master Knowledge for ChatGPT
 
+## 2026-12-01 - COYABAG menutup acceptance aplikasi J&T tahap kedua
+
+**CONFIRMED / LOCAL_VALIDATED / CI_VERIFIED / IMPLEMENTED_NOT_DEPLOYED.** Source `aa7b3f2ad1080907137346533dc0187e8409fc1f`, branch `codex/coyabag-jnt-account-contract`, menjaga kode tujuan J&T pada snapshot order saat mapping berubah. Sebanyak 7.285 area resmi berhasil diimpor ke database test. Checkout, ongkir dari Taman–Kota Madiun, packing, AWB, dispatch, tracking dan cancel lulus dengan respons provider simulasi. File resmi tidak memuat kode pos; pelanggan tetap mengisi lima digit. Tes lokal terfokus 37/211 assertion dan dataset lengkap enam/78 assertion. Storefront/backend production tetap `20260917-a386c42`; akses production J&T, release, UAT dan acceptance live masih lanjutan.
+
 ## 2026-11-30 - COYABAG menyelesaikan pembaruan dependensi kandidat J&T
 
 **CONFIRMED / LOCAL_VALIDATED / CI_VERIFIED / IMPLEMENTED_NOT_DEPLOYED.** Tahap pertama integrasi J&T selesai pada kandidat COYABAG. Audit Composer turun dari 47 advisori pada delapan paket menjadi nol. Sembilan paket diperbarui dan satu polyfill bawaan ditambahkan sesuai penyelesaian dependensi. Backend QA, Frontend QA, Cart Browser QA, dan MySQL 8 Integration lulus pada source yang sama. Tes lokal terfokus lulus 34 skenario dengan 175 assertion. Preview mapping tetap menghasilkan 7.285 baris valid dan nol error. Source `506fdd10a675dbfce3eeefb62e396a2c0bdf4df3` pada branch `codex/coyabag-jnt-account-contract`.

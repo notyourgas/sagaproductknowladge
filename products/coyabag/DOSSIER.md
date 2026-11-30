@@ -1,5 +1,15 @@
 # COYABAG Dossier
 
+## 2026-12-01 - Mapping J&T diuji dari checkout hingga fulfillment
+
+**CONFIRMED / LOCAL_VALIDATED / CI_VERIFIED / IMPLEMENTED_NOT_DEPLOYED.** Source `aa7b3f2ad1080907137346533dc0187e8409fc1f` pada branch `codex/coyabag-jnt-account-contract` menutup acceptance aplikasi tahap kedua. Import CLI ke database disposable berhasil dengan 7.285 area aktif, 38 provinsi, 514 kota/kabupaten dan nol baris invalid. Tes terfokus lulus 37 skenario/211 assertion; harness dengan seluruh dataset resmi lulus enam skenario/78 assertion, termasuk import CLI dan readback wilayah.
+
+Origin uji Taman–Kota Madiun memakai kota order MDN, area MDN003 dan origin tarif MADIUN; Kabupaten Madiun tetap CAB. File resmi tidak memuat kode pos: pelanggan mengisi lima digit yang diteruskan ke payload pengiriman. Snapshot ongkir/order menyimpan versi dan kode tujuan. Fulfillment memakai snapshot itu ketika mapping aktif berganti; snapshot tidak lengkap ditolak. Order lama tanpa snapshot mapping memakai resolver existing.
+
+Acceptance mencakup pencarian alamat, ongkir, checkout, packing, AWB dan create idempotent, dispatch, tracking delivered tanpa duplikasi/regresi, dan cancel sebelum handoff yang idempotent. Respons provider disimulasikan; pembayaran paid/confirmed berasal dari fixture test. Hasil ini tidak menggantikan bukti sandbox vendor sebelumnya atau acceptance production. Readback storefront/backend pada tanggal ini tetap release `20260917-a386c42`. Akses production J&T, impor mapping pada runtime aktif, release, UAT operator dan acceptance vendor tetap lanjutan.
+
+[CI kandidat](https://github.com/notyourgas/coyabag/actions/runs/46470432519) lulus seluruh empat job: Backend QA, Frontend QA, Cart Browser QA dan MySQL 8 Integration. Bukti CI memakai source kandidat yang sama; dataset resmi lengkap diuji lokal.
+
 ## 2026-11-30 - COYABAG menyelesaikan pembaruan dependensi kandidat J&T
 
 **CONFIRMED / LOCAL_VALIDATED / CI_VERIFIED / IMPLEMENTED_NOT_DEPLOYED.** Tahap pertama integrasi J&T selesai pada kandidat COYABAG. Audit Composer turun dari 47 advisori pada delapan paket menjadi nol. Sembilan paket diperbarui dan satu polyfill bawaan ditambahkan sesuai penyelesaian dependensi. Backend QA, Frontend QA, Cart Browser QA, dan MySQL 8 Integration lulus pada source yang sama. Tes lokal terfokus lulus 34 skenario dengan 175 assertion. Preview mapping tetap menghasilkan 7.285 baris valid dan nol error. Source `506fdd10a675dbfce3eeefb62e396a2c0bdf4df3` pada branch `codex/coyabag-jnt-account-contract`.
