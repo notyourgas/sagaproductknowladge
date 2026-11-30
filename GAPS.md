@@ -1,5 +1,9 @@
 # Gaps dan Keputusan Founder
 
+## 2026-11-30 - COYABAG menyelesaikan pembaruan dependensi kandidat J&T
+
+**CONFIRMED.** Blocker audit dependensi pada kandidat J&T COYABAG ditutup oleh source `506fdd10a675dbfce3eeefb62e396a2c0bdf4df3`. Audit Composer bersih dan empat job CI lulus. Verifikasi mapping melalui checkout dan fulfillment, akses produksi J&T, impor mapping pada runtime, serta rilis dan acceptance produksi masih menjadi pekerjaan lanjutan.
+
 ## 2026-11-30 - Printer Chromebook: pemulihan dikonfirmasi Owner — CLOSED
 
 **CONFIRMED.** Deadlock UI review/aktivasi WebUSB telah diperbaiki dan production-activated pada `486fe3dd804aa03e221aee342e9dfa92e8fe8d39`. Tes tertahan ditinjau berdasarkan konfirmasi Owner, tanpa cetak ulang nota pelanggan. Andreas mengonfirmasi printer sudah kembali normal pada 30 November 2026. Gap insiden ini CLOSED berdasarkan konfirmasi Owner; kesiapan seluruh produk tidak disimpulkan.
