@@ -1,5 +1,9 @@
 # Saga Product — Master Knowledge for ChatGPT
 
+## 2026-11-30 - Pemulihan printer Chromebook setelah tes tertahan
+
+**CONFIRMED / PRODUCTION_DEPLOYED / PRODUCTION_ACTIVATED.** Perbaikan printer Chromebook pada source `486fe3dd804aa03e221aee342e9dfa92e8fe8d39`; rollback `838ddf2bf53b98c026352eeb9cdd5297de24778c`. Before: tes tertahan mengunci layanan dengan tombol jeda tersembunyi dan aktivasi tergantung heartbeat layanan dijeda. After: Owner dapat jeda → tinjau hasil → aktifkan kembali perangkat commissioned/izin valid, dengan konfirmasi fisik tetap wajib. Tautan pemeriksaan langsung tersedia pada halaman layanan. Linux 91/91, pemulihan kandidat/rollback/kandidat, monitor dan Owner UI production lulus. Backend, nota/customer/checker dan pembayaran tidak berubah; tidak ada pengiriman ulang pelanggan. Tes kertas baru Chromebook masih menunggu konfirmasi.
+
 ## 2026-11-30 - Kandidat pemulihan QRIS TokoPay SagaBook
 
 **CONFIRMED / LOCAL_VALIDATED / IMPLEMENTED_NOT_DEPLOYED.** Andreas memilih TokoPay QRIS untuk checkout baru seluruh studio yang memakai SagaDev Gateway. Uji provider dari server SagaBook berhasil menghasilkan QRIS dengan Simple Order tanpa tautan bayar. Kandidat [c79627ce](https://github.com/notyourgas/sagabook/commit/c79627ce13aa86d85a84eed9fa0622b7836d47c8) memakai metode tersebut untuk QRIS gateway pusat produksi dan memakai halaman QRIS yang sudah ada. Uji kontrak checkout, pemakaian ulang sesi, callback router dan status lulus 27/27.

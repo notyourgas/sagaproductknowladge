@@ -1,5 +1,15 @@
 # SagaOPS Product Knowledge
 
+## 2026-11-30 - Pemulihan printer Chromebook setelah tes tertahan
+
+**CONFIRMED / PRODUCTION_DEPLOYED / PRODUCTION_ACTIVATED.** Source `486fe3dd804aa03e221aee342e9dfa92e8fe8d39` menggantikan `838ddf2bf53b98c026352eeb9cdd5297de24778c`, yang menjadi rollback. Sebelumnya satu tes koneksi yang belum pasti mengunci Mulai layanan/Tes print, tetapi mode WebUSB menyembunyikan tombol jeda yang diwajibkan untuk review. Aktivasi dashboard juga bergantung pada heartbeat layanan yang sedang dijeda. Kini Owner dapat menjeda, mencatat pemeriksaan hasil, lalu mengaktifkan kembali perangkat yang sudah commissioned dan berizin valid tanpa deadlock heartbeat. Halaman layanan menyediakan tautan langsung ke pemeriksaan hasil; pesan menggunakan istilah USB sesuai perangkat.
+
+Review tetap memerlukan Owner, revision/attempt yang sama, masa kirim berakhir, pemeriksaan kertas dan pengiriman USB berhenti. Aktivasi tetap memerlukan konfirmasi fisik serta setup TEST SUBMITTED dan tidak ada hold. Perangkat baru atau izin kedaluwarsa tetap melalui penyiapan existing. Tidak ada bypass otorisasi, review otomatis, pengiriman ulang nota, atau perubahan backend, layout customer/checker, pembayaran, payroll maupun histori.
+
+Kualifikasi [Linux 46360830381](https://github.com/notyourgas/sagaops/actions/runs/46360830381) lulus 91/91 tanpa skip; tujuh tes UI lokal, static/TypeScript dan manifest offline lulus. Run pertama berhenti pada checksum cache karena format baris Windows; manifest dikoreksi terhadap byte LF rilis, tanpa melemahkan gate. Artifact immutable, backup terenkripsi/offsite yang masih dalam freshness runner, rehearsal database terpisah kandidat/rollback/kandidat serta aktivasi dan monitor lulus. Owner UI production desktop/390 px diverifikasi baca-saja; aset publik sesuai source.
+
+Tes koneksi operasional yang tertahan telah ditinjau setelah Owner mengonfirmasi tidak ada kertas dan USB dilepas. Tidak ada nota pelanggan dikirim ulang. Mulai layanan sudah dapat digunakan kembali, tetapi hasil tes fisik baru masih perlu dikonfirmasi di Chromebook; software aktif tidak berarti printer fisik sudah terverifikasi atau seluruh produk business-ready.
+
 ## 2026-11-29 - Ekspor absensi berdasarkan rentang tanggal aktif di production
 
 **CONFIRMED / PRODUCTION_DEPLOYED / PRODUCTION_ACTIVATED.** Andreas meminta aktivasi laporan Absensi per rentang tanggal. Source `838ddf2bf53b98c026352eeb9cdd5297de24778c` telah menggantikan `5c5d571ca40e5c08aef1f7f1a81826fce6ecdcc7`, yang dipertahankan sebagai rollback. Sebelumnya tersedia CSV rekap bulanan dan daftar pemeriksaan terbaru; kini Owner memilih Dari tanggal dan Sampai tanggal (inklusif, maksimal 62 hari), kategori, status dan karyawan, lalu Tampilkan dan Unduh Excel.

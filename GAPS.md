@@ -1,5 +1,9 @@
 # Gaps dan Keputusan Founder
 
+## 2026-11-30 - Printer Chromebook: software pulih, tes kertas baru terbuka
+
+**CONFIRMED.** Deadlock UI review/aktivasi WebUSB telah diperbaiki dan production-activated pada `486fe3dd804aa03e221aee342e9dfa92e8fe8d39`. Tes tertahan ditinjau berdasarkan konfirmasi Owner, tanpa cetak ulang nota pelanggan. Mulai layanan sudah dapat digunakan; hasil kertas tes baru di Chromebook masih perlu verifikasi fisik; belum diklaim business-ready.
+
 ## 2026-11-29 - Ekspor absensi: blocker fixture dan aktivasi — CLOSED
 
 **CONFIRMED / CLOSED.** Source `838ddf2bf53b98c026352eeb9cdd5297de24778c` lulus Linux 51/51 dan sudah production-activated. Dua fixture checkpoint sebelumnya diperbaiki, gate artifact/backup/offsite/pemulihan/aktivasi/monitor lulus, dan unduhan Owner production serta workbook independen terverifikasi. Tidak membuat absensi atau transaksi palsu. UAT perangkat fisik tetap terbuka sebagai batas tersendiri; bukan blocker aktivasi software atau bukti seluruh produk business-ready.
