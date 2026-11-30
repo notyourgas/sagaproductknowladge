@@ -1,5 +1,11 @@
 # Portfolio Changelog
 
+## 2026-11-30 - Kandidat pemulihan QRIS TokoPay SagaBook
+
+**CONFIRMED / LOCAL_VALIDATED / IMPLEMENTED_NOT_DEPLOYED.** Andreas memilih TokoPay QRIS untuk checkout baru seluruh studio yang memakai SagaDev Gateway. Uji provider dari server SagaBook berhasil menghasilkan QRIS dengan Simple Order tanpa tautan bayar. Kandidat [c79627ce](https://github.com/notyourgas/sagabook/commit/c79627ce13aa86d85a84eed9fa0622b7836d47c8) memakai metode tersebut untuk QRIS gateway pusat produksi dan memakai halaman QRIS yang sudah ada. Uji kontrak checkout, pemakaian ulang sesi, callback router dan status lulus 27/27.
+
+Rilis dan pergantian provider belum dilakukan. DOKU masih menjadi provider pusat SagaBook produksi pada release 20261128153109-62a3ba6. Runner membutuhkan minimal 4 GiB ruang kosong untuk verifikasi restore, melebihi kapasitas volume lokal yang tersedia. Pembayaran nyata dan settlement melalui SagaBook belum diuji.
+
 ## 2026-11-29 - Ekspor absensi berdasarkan rentang tanggal aktif di production
 
 **CONFIRMED / PRODUCTION_DEPLOYED / PRODUCTION_ACTIVATED.** Permintaan Andreas untuk ekspor Absensi custom date sudah aktif pada source `838ddf2bf53b98c026352eeb9cdd5297de24778c`; rollback `5c5d571ca40e5c08aef1f7f1a81826fce6ecdcc7`. Before: CSV rekap bulanan. After: Owner memilih rentang inklusif maksimal 62 hari serta filter karyawan/kategori/status, kemudian mengunduh Excel berisi Ringkasan dan Detail Harian untuk seluruh hasil. Linux 51/51, static, backup/offsite, pemulihan kandidat/rollback/kandidat dan monitor lulus. Unduhan Owner production desktop/390 px dan pembacaan workbook independen terverifikasi tanpa perubahan data bisnis. Payroll, nota dan printer dipertahankan. Fixture blocker checkpoint sebelumnya CLOSED; UAT perangkat fisik masih terbuka, bukan klaim seluruh produk business-ready. [SagaOPS](../products/sagaops/PRODUCT.md).

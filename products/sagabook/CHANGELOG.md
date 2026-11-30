@@ -1,5 +1,11 @@
 # SagaBook Changelog
 
+## 2026-11-30 - Kandidat pemulihan QRIS TokoPay SagaBook
+
+**CONFIRMED / LOCAL_VALIDATED / IMPLEMENTED_NOT_DEPLOYED.** Andreas memilih TokoPay QRIS untuk checkout baru seluruh studio yang memakai SagaDev Gateway. Uji provider dari server SagaBook berhasil menghasilkan QRIS dengan Simple Order tanpa tautan bayar. Kandidat [c79627ce](https://github.com/notyourgas/sagabook/commit/c79627ce13aa86d85a84eed9fa0622b7836d47c8) memakai metode tersebut untuk QRIS gateway pusat produksi dan memakai halaman QRIS yang sudah ada. Uji kontrak checkout, pemakaian ulang sesi, callback router dan status lulus 27/27.
+
+Rilis dan pergantian provider belum dilakukan. DOKU masih menjadi provider pusat SagaBook produksi pada release 20261128153109-62a3ba6. Runner membutuhkan minimal 4 GiB ruang kosong untuk verifikasi restore, melebihi kapasitas volume lokal yang tersedia. Pembayaran nyata dan settlement melalui SagaBook belum diuji.
+
 ## 2026-11-28 - Paket voucher kolaborasi foto dan minuman aktif
 
 **CONFIRMED / PRODUCTION_DEPLOYED / PRODUCTION_ACTIVATED.** Paket kode kolaborasi sudah dibuat melalui Owner terautentikasi dan dapat diklaim di Saga Member. Setiap akun mengklaim sekali dan menerima tepat dua voucher: satu sesi Self Photo gratis untuk maksimal dua orang selama sepuluh menit, serta diskon 50% untuk satu minuman dari seluruh beverages. Kuota total 200 akun; setiap voucher berlaku 60 hari sejak klaim. Batas klaim kode 27 Januari 2027 WIB, terpisah dari masa pakai voucher. Kode aktual tetap privat dan tidak ditulis di knowledge publik. Ini konfigurasi program khusus; default kode umum mengikuti DEC-339.
