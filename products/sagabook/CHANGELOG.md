@@ -1,5 +1,11 @@
 # SagaBook Changelog
 
+## 2026-12-01 - Tarif tunggal SagaBook aktif untuk perpanjangan
+
+**CONFIRMED / PRODUCTION_DEPLOYED / PRODUCTION_ACTIVATED.** Paket SagaBook Rp400.000/bulan mencakup satu cabang. Setiap cabang tambahan Rp250.000/bulan. Custom domain opsional Rp100.000/akun/bulan. Pelanggan membeli dan memperpanjang domain sendiri. Pelanggan lama mengikuti tarif baru mulai perpanjangan berikutnya. Hak pada periode yang sudah dibayar berlaku sampai akhir periodenya.
+
+SagaBook [1025bf87](https://github.com/notyourgas/sagabook/commit/1025bf875b29339e1e92a39e7b697d5e98ff6354) aktif pada rilis `20261201143515-1025bf8`. Komponen billing Saga Platform [a7a570f0](https://github.com/notyourgas/sagabook/commit/a7a570f0dc5ce2525531d2cd5d4f5957e3290e4e) aktif pada rilis `20261201145718-a7a570f`. Restore terisolasi dan pemeriksaan produksi lulus. Halaman harga dan katalog billing bertanda tangan memuat satu paket dengan simulasi Rp400.000, Rp650.000, dan Rp750.000. Pelunasan transaksi produksi belum diuji.
+
 ## 2026-12-01 - Kandidat tarif tunggal SagaBook untuk perpanjangan
 
 **CONFIRMED / LOCAL_VALIDATED / IMPLEMENTED_NOT_DEPLOYED.** Andreas menetapkan satu paket SagaBook Rp400.000/bulan untuk satu cabang, Rp250.000/bulan untuk setiap cabang tambahan dan opsi custom domain Rp100.000/akun/bulan. Pelanggan membeli dan memperpanjang domain sendiri. Pelanggan lama pindah ke tarif ini mulai perpanjangan berikutnya.

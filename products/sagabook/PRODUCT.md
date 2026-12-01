@@ -1,10 +1,10 @@
 # SagaBook Product Knowledge
 
-## 2026-12-01 - Kandidat tarif tunggal SagaBook untuk perpanjangan
+## 2026-12-01 - Tarif tunggal SagaBook aktif untuk perpanjangan
 
-**CONFIRMED / LOCAL_VALIDATED / IMPLEMENTED_NOT_DEPLOYED.** Andreas menetapkan satu paket SagaBook Rp400.000/bulan untuk satu cabang, Rp250.000/bulan untuk setiap cabang tambahan dan opsi custom domain Rp100.000/akun/bulan. Pelanggan membeli dan memperpanjang domain sendiri. Pelanggan lama pindah ke tarif ini mulai perpanjangan berikutnya.
+**CONFIRMED / PRODUCTION_DEPLOYED / PRODUCTION_ACTIVATED.** Paket SagaBook Rp400.000/bulan mencakup satu cabang. Setiap cabang tambahan Rp250.000/bulan. Custom domain opsional Rp100.000/akun/bulan. Pelanggan membeli dan memperpanjang domain sendiri. Pelanggan lama mengikuti tarif baru mulai perpanjangan berikutnya. Hak pada periode yang sudah dibayar berlaku sampai akhir periodenya.
 
-Kandidat [3cd0ef3e](https://github.com/notyourgas/sagabook/commit/3cd0ef3ee31d3968567fe3adf997231138399c11) menyiapkan katalog, kalkulasi checkout di server, dan pemberlakuan hak cabang dan domain sesuai awal periode berbayar. Tes terfokus 49/49 lulus. Tarif produksi masih mengikuti konfigurasi rilis aktif. Aktivasi menunggu verifikasi lintas runtime SagaBook dan Saga Platform serta validasi migrasi melalui runner produk.
+SagaBook [1025bf87](https://github.com/notyourgas/sagabook/commit/1025bf875b29339e1e92a39e7b697d5e98ff6354) aktif pada rilis `20261201143515-1025bf8`. Komponen billing Saga Platform [a7a570f0](https://github.com/notyourgas/sagabook/commit/a7a570f0dc5ce2525531d2cd5d4f5957e3290e4e) aktif pada rilis `20261201145718-a7a570f`. Restore terisolasi dan pemeriksaan produksi lulus. Halaman harga dan katalog billing bertanda tangan memuat satu paket dengan simulasi Rp400.000, Rp650.000, dan Rp750.000. Pelunasan transaksi produksi belum diuji.
 
 ## 2026-11-30 - QRIS TokoPay aktif untuk checkout baru SagaBook
 
@@ -3677,7 +3677,9 @@ Positioning singkat:
 
 ## Commercial contract
 
-### Harga dan limit satuan bulanan
+### Harga dan limit satuan bulanan sebelum 1 Desember 2026
+
+`DEPRECATED` untuk penawaran dan perpanjangan baru. Paket aktif dijelaskan di bagian tarif tunggal.
 
 | Paket | Harga | Cabang | Staff | Scope utama |
 |---|---:|---:|---:|---|
