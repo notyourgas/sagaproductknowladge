@@ -1,5 +1,11 @@
 # Saga Product — Master Knowledge for ChatGPT
 
+## 2026-12-01 - Kandidat tarif tunggal SagaBook untuk perpanjangan
+
+**CONFIRMED / LOCAL_VALIDATED / IMPLEMENTED_NOT_DEPLOYED.** Andreas menetapkan satu paket SagaBook Rp400.000/bulan untuk satu cabang, Rp250.000/bulan untuk setiap cabang tambahan dan opsi custom domain Rp100.000/akun/bulan. Pelanggan membeli dan memperpanjang domain sendiri. Pelanggan lama pindah ke tarif ini mulai perpanjangan berikutnya.
+
+Kandidat [3cd0ef3e](https://github.com/notyourgas/sagabook/commit/3cd0ef3ee31d3968567fe3adf997231138399c11) menyiapkan katalog, kalkulasi checkout di server, dan pemberlakuan hak cabang dan domain sesuai awal periode berbayar. Tes terfokus 49/49 lulus. Tarif produksi masih mengikuti konfigurasi rilis aktif. Aktivasi menunggu verifikasi lintas runtime SagaBook dan Saga Platform serta validasi migrasi melalui runner produk.
+
 ## 2026-12-01 - COYABAG menutup acceptance aplikasi J&T tahap kedua
 
 **CONFIRMED / LOCAL_VALIDATED / CI_VERIFIED / IMPLEMENTED_NOT_DEPLOYED.** Source `aa7b3f2ad1080907137346533dc0187e8409fc1f`, branch `codex/coyabag-jnt-account-contract`, menjaga kode tujuan J&T pada snapshot order saat mapping berubah. Sebanyak 7.285 area resmi berhasil diimpor ke database test. Checkout, ongkir dari Taman–Kota Madiun, packing, AWB, dispatch, tracking dan cancel lulus dengan respons provider simulasi. File resmi tidak memuat kode pos; pelanggan tetap mengisi lima digit. Tes lokal terfokus 37/211 assertion dan dataset lengkap enam/78 assertion. Storefront/backend production tetap `20260917-a386c42`; akses production J&T, release, UAT dan acceptance live masih lanjutan.

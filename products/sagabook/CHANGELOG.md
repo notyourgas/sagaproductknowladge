@@ -1,5 +1,11 @@
 # SagaBook Changelog
 
+## 2026-12-01 - Kandidat tarif tunggal SagaBook untuk perpanjangan
+
+**CONFIRMED / LOCAL_VALIDATED / IMPLEMENTED_NOT_DEPLOYED.** Andreas menetapkan satu paket SagaBook Rp400.000/bulan untuk satu cabang, Rp250.000/bulan untuk setiap cabang tambahan dan opsi custom domain Rp100.000/akun/bulan. Pelanggan membeli dan memperpanjang domain sendiri. Pelanggan lama pindah ke tarif ini mulai perpanjangan berikutnya.
+
+Kandidat [3cd0ef3e](https://github.com/notyourgas/sagabook/commit/3cd0ef3ee31d3968567fe3adf997231138399c11) menyiapkan katalog, kalkulasi checkout di server, dan pemberlakuan hak cabang dan domain sesuai awal periode berbayar. Tes terfokus 49/49 lulus. Tarif produksi masih mengikuti konfigurasi rilis aktif. Aktivasi menunggu verifikasi lintas runtime SagaBook dan Saga Platform serta validasi migrasi melalui runner produk.
+
 ## 2026-11-30 - QRIS TokoPay aktif untuk checkout baru SagaBook
 
 **CONFIRMED / PRODUCTION_ACTIVATED.** Pada rilis 20261130082014-c79627c, gateway pusat checkout SagaBook beralih ke TokoPay QRIS Simple Order melalui pengaturan Super Admin. Readback terautentikasi menunjukkan gateway produksi aktif dan terkonfigurasi. Proyeksi pembayaran semua studio dengan profil SagaDev Gateway aktif menampilkan QRIS TokoPay dan menghapus pilihan Virtual Account dari gateway pusat. Konfigurasi DOKU untuk callback transaksi lama tetap tersedia, dan provider di Saga Platform terpisah tetap DOKU. Health SagaBook merespons HTTP 200. Pembuatan QRIS telah diuji tanpa pembayaran. Pelunasan dan settlement TokoPay melalui checkout SagaBook belum diverifikasi.

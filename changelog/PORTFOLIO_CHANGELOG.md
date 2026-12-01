@@ -1,5 +1,11 @@
 # Portfolio Changelog
 
+## 2026-12-01 - Kandidat tarif tunggal SagaBook untuk perpanjangan
+
+**CONFIRMED / LOCAL_VALIDATED / IMPLEMENTED_NOT_DEPLOYED.** Andreas menetapkan satu paket SagaBook Rp400.000/bulan untuk satu cabang, Rp250.000/bulan untuk setiap cabang tambahan dan opsi custom domain Rp100.000/akun/bulan. Pelanggan membeli dan memperpanjang domain sendiri. Pelanggan lama pindah ke tarif ini mulai perpanjangan berikutnya.
+
+Kandidat [3cd0ef3e](https://github.com/notyourgas/sagabook/commit/3cd0ef3ee31d3968567fe3adf997231138399c11) menyiapkan katalog, kalkulasi checkout di server, dan pemberlakuan hak cabang dan domain sesuai awal periode berbayar. Tes terfokus 49/49 lulus. Tarif produksi masih mengikuti konfigurasi rilis aktif. Aktivasi menunggu verifikasi lintas runtime SagaBook dan Saga Platform serta validasi migrasi melalui runner produk.
+
 ## 2026-12-01 - COYABAG menutup acceptance aplikasi J&T tahap kedua
 
 **CONFIRMED / LOCAL_VALIDATED / CI_VERIFIED / IMPLEMENTED_NOT_DEPLOYED.** Mapping resmi 7.285 area diimpor ke database test; checkout, ongkir, packing, AWB, tracking dan cancel lulus dengan provider simulasi. Perbaikan snapshot mencegah kode tujuan order lama berganti bersama mapping. Source `aa7b3f2ad1080907137346533dc0187e8409fc1f`; tes terfokus 37/211 assertion dan dataset lengkap enam/78 assertion. Storefront/backend production tetap pada release sebelumnya; akses production, release dan acceptance live masih terbuka.
