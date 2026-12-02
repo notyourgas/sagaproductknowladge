@@ -1,5 +1,9 @@
 # Riwayat Keputusan Saga Product Knowledge
 
+## DEC-343 - Voucher studio dibatasi berdasarkan tanggal dan hari sesi
+
+Tanggal 2026-12-03. **CONFIRMED.** Andreas meminta voucher persentase untuk seluruh sesi pada periode kampanye tertentu, khusus Senin–Jumat. Aturan disimpan sebagai cakupan semua paket, periode penukaran, rentang tanggal sesi dan hari sesi weekdays. Mode durasi digunakan tanpa kuota tambahan yang tidak diminta. Kode, nominal dan rincian kampanye tetap restricted; pembuatan voucher tidak menjadi izin banner, pesan customer, booking atau pembayaran uji. Alternatif hanya membatasi hari saat kode dimasukkan dapat memberi diskon pada sesi akhir pekan dan tidak memenuhi maksud sesi weekdays. Konfigurasi production tersimpan dan preview aturan lulus pada runtime yang sama. Pemberi keputusan: Andreas. [SagaBook Product](products/sagabook/PRODUCT.md), [SagaBook Changelog](products/sagabook/CHANGELOG.md).
+
 ## DEC-342 - Perpanjangan Daily Dose hingga 31 Desember 2026
 
 Tanggal 2026-12-02. **CONFIRMED.** Andreas meminta aktivasi kembali Daily Dose Rp12.000 sampai 31 Desember 2026. Alasan: melanjutkan penawaran lima minuman pilihan pada 09.00–14.00 WIB. Alternatif memperpanjang promo Studio atau seluruh menu tidak diminta. Dampak: akhir kampanye menjadi 1 Januari 2027 pukul 00.00 WIB eksklusif; aturan menu, tambahan berbayar, kanal dan voucher tetap. Status: production-activated melalui publikasi katalog revisi 28 / versi 215 pada 2 Desember 2026 setelah jeda layanan yang dikonfirmasi Andreas; readback publik/Owner, quote Rp60.000 untuk lima menu, serta batas tanggal/jam lulus. Aplikasi tetap pada source `486fe3dd804aa03e221aee342e9dfa92e8fe8d39`. Pemberi keputusan: Andreas. [SagaOPS](products/sagaops/PRODUCT.md).

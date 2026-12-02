@@ -1,5 +1,11 @@
 # SagaBook Dossier
 
+## 2026-12-03 - Voucher studio untuk sesi weekdays tersimpan di production
+
+**CONFIRMED / PRODUCTION_ACTIVATED khusus konfigurasi voucher.** Atas instruksi Andreas, voucher persentase baru pada studio founder disimpan lewat API promo native dengan akses Owner terautentikasi. Cakupan seluruh paket/cabang/resource, periode penukaran dan tanggal sesi dibatasi, serta hari sesi hanya Senin–Jumat. Pembatasan mengikuti tanggal sesi, sehingga memasukkan kode pada hari kerja tidak membuat sesi akhir pekan memenuhi syarat. Mode durasi tidak menambahkan kuota pemakaian. Kode, nilai diskon dan rincian operasional kampanye disimpan restricted, bukan dipublikasikan melalui knowledge ini; banner promosi baru tidak diaktifkan.
+
+Readback memastikan seluruh aturan tersimpan. Preview voucher memverifikasi tujuh paket aktif, tanggal awal/akhir yang memenuhi syarat, penolakan Sabtu/Minggu dan tanggal di luar periode. Preview tidak membuat booking/pembayaran atau menaikkan jumlah pemakaian voucher; promo lama tetap utuh. Source runtime [1025bf87](https://github.com/notyourgas/sagabook/commit/1025bf875b29339e1e92a39e7b697d5e98ff6354), release `20261201143515-1025bf8`, diverifikasi langsung. Tidak ada perubahan kode, deployment, schema, harga SaaS atau pengaturan provider. BUSINESS_READY produk tidak dinilai ulang. Sumber: instruksi Andreas dan native API save/readback/eligibility. File terdampak: PRODUCT/DOSSIER/CHANGELOG SagaBook, portfolio/root changelog, master knowledge, sync status dan DECISIONS (DEC-343).
+
 ## 2026-12-01 - Tarif tunggal SagaBook aktif untuk perpanjangan
 
 **CONFIRMED / PRODUCTION_DEPLOYED / PRODUCTION_ACTIVATED.** Paket SagaBook Rp400.000/bulan mencakup satu cabang. Setiap cabang tambahan Rp250.000/bulan. Custom domain opsional Rp100.000/akun/bulan. Pelanggan membeli dan memperpanjang domain sendiri. Pelanggan lama mengikuti tarif baru mulai perpanjangan berikutnya. Hak pada periode yang sudah dibayar berlaku sampai akhir periodenya.
