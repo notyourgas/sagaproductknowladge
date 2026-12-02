@@ -1,8 +1,8 @@
 # Saga Product Knowledge Changelog
 
-## 2026-12-02 - Daily Dose Desember: draf tersimpan, aktivasi tertahan
+## 2026-12-02 - Daily Dose Rp12.000 aktif kembali sampai 31 Desember 2026
 
-**CONFIRMED / CONFIGURATION_DRAFT_SAVED / NOT_ACTIVATED.** Andreas memperpanjang Daily Dose Rp12.000 sampai 31 Desember 2026 dengan lima menu dan jam 09.00–14.00 WIB tetap. Draf katalog 214 tersimpan; publikasi masih revisi 27 karena timeout kunci transaksi katalog. Preview Rp60.000 untuk lima minuman dan batas tanggal/jam lulus; tanpa order/pembayaran production. Menunggu jeda singkat layanan printer untuk menerbitkan draf yang sama, lalu readback publik/quote. Runtime tetap `486fe3dd804aa03e221aee342e9dfa92e8fe8d39`; promo belum aktif kembali.
+**CONFIRMED / CONFIGURATION_PUBLISHED / PRODUCTION_ACTIVATED.** Daily Dose Rp12.000 aktif kembali sampai 31 Desember 2026, setiap hari 09.00–14.00 WIB, untuk lima menu sebelumnya di Kiosk/Kasir. Katalog revisi 28 / versi 215 pada runtime `486fe3dd804aa03e221aee342e9dfa92e8fe8d39`; aplikasi tidak dirilis ulang. Before: kampanye berakhir 30 November dan publikasi sempat tertahan. After: draf terbit setelah jeda layanan printer yang dikonfirmasi Andreas, readback publik/Owner lulus, quote lima minuman Rp60.000 dan kategori pertama Daily Dose terverifikasi dari state production. Lima batas tanggal/jam lulus; menu, harga normal, modifier, promo lain dan histori tetap, tanpa order/pembayaran uji production. Aktivasi CLOSED; perbaikan permanen kontensi kunci bukan bagian dari perubahan ini.
 
 ## 2026-12-01 - Kandidat tarif tunggal SagaBook untuk perpanjangan
 

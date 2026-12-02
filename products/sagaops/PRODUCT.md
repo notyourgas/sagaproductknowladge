@@ -1,10 +1,14 @@
 # SagaOPS Product Knowledge
 
-## 2026-12-02 - Daily Dose Desember: draf tersimpan, aktivasi tertahan
+## 2026-12-02 - Daily Dose Rp12.000 aktif kembali sampai 31 Desember 2026
 
-**CONFIRMED / CONFIGURATION_DRAFT_SAVED / NOT_ACTIVATED.** Andreas meminta Daily Dose Rp12.000 diaktifkan kembali sampai 31 Desember 2026. Lima menu, jam 09.00–14.00 WIB setiap hari, kanal Kiosk/Kasir serta dine-in/takeaway tetap mengikuti kampanye sebelumnya. Batas akhir yang diminta adalah 1 Januari 2027 pukul 00.00 WIB eksklusif.
+**CONFIRMED / CONFIGURATION_PUBLISHED / PRODUCTION_ACTIVATED.** Andreas meminta Daily Dose Rp12.000 diaktifkan kembali sampai 31 Desember 2026. Publikasi katalog revisi 28 / versi 215 sudah berhasil pada runtime `486fe3dd804aa03e221aee342e9dfa92e8fe8d39`. Sebelumnya kampanye berakhir 30 November; kini akhir kampanye 1 Januari 2027 pukul 00.00 WIB eksklusif. Setiap hari promo berlaku 09.00 inklusif sampai 14.00 eksklusif, untuk Kiosk dan Kasir, dine-in maupun takeaway.
 
-Pada runtime `486fe3dd804aa03e221aee342e9dfa92e8fe8d39`, draf aturan dan status tersimpan pada katalog versi 214, tetapi publikasi tetap revisi 27. Dua perubahan draf hanya menyentuh Daily Dose; katalog, harga dasar, modifier dan promo lain terverifikasi tetap. Preview lima minuman menghasilkan Rp60.000; lima pemeriksaan batas tanggal/jam lulus tanpa order atau pembayaran production. Publikasi tertahan timeout kunci transaksi katalog. Menunggu jeda singkat layanan printer Chromebook melalui tombol Jeda layanan, lalu menerbitkan draf yang sama dengan expected-version guard dan memulai layanan kembali. Jangan klaim harga baru aktif sebelum readback publik/quote berhasil. Source, printer, nota dan transaksi tidak dideploy ulang atau diubah untuk task ini.
+Lima menu tetap Americano, Cafe Latte, Cappuccino, Es Kopi Saga dan Saga Premium. Harga promo Rp12.000 per minuman dasar; tambahan berbayar serta aturan voucher mengikuti konfigurasi sebelumnya. Katalog, harga normal, modifier dan seluruh promo lainnya cocok dengan baseline sebelum perubahan. Draf awal versi 214 hanya berisi dua perubahan Daily Dose dan kini sudah diterbitkan; tidak ada draf tertunda.
+
+Publikasi awal tertahan kunci transaksi katalog. Setelah Andreas mengonfirmasi Jeda layanan pada Chromebook, publikasi draf yang sama dengan expected-version guard berhasil, lalu Andreas diminta memulai layanan kembali. Aplikasi dan konfigurasi printer tidak dirilis ulang. Kontensi kunci permanen tidak diklaim diperbaiki oleh perubahan konfigurasi ini.
+
+Readback Owner menyatakan PUBLISHED; respons katalog publik memuat promo aktif dengan tanggal akhir baru. Quote Kasir resmi menghasilkan Rp60.000 untuk lima minuman. Presenter kategori yang digunakan Kiosk/Kasir, dijalankan terhadap state Kasir production, menempatkan Daily Dose pertama dengan lima harga Rp12.000. Lima pemeriksaan batas tanggal/jam lulus. Tidak membuat order atau pembayaran production, tidak mengubah histori transaksi, nota, atau template printer.
 
 ## 2026-11-30 - Pemulihan printer Chromebook setelah tes tertahan
 
