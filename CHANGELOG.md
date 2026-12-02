@@ -1,5 +1,9 @@
 # Saga Product Knowledge Changelog
 
+## 2026-12-02 - Daily Dose Desember: draf tersimpan, aktivasi tertahan
+
+**CONFIRMED / CONFIGURATION_DRAFT_SAVED / NOT_ACTIVATED.** Andreas memperpanjang Daily Dose Rp12.000 sampai 31 Desember 2026 dengan lima menu dan jam 09.00–14.00 WIB tetap. Draf katalog 214 tersimpan; publikasi masih revisi 27 karena timeout kunci transaksi katalog. Preview Rp60.000 untuk lima minuman dan batas tanggal/jam lulus; tanpa order/pembayaran production. Menunggu jeda singkat layanan printer untuk menerbitkan draf yang sama, lalu readback publik/quote. Runtime tetap `486fe3dd804aa03e221aee342e9dfa92e8fe8d39`; promo belum aktif kembali.
+
 ## 2026-12-01 - Kandidat tarif tunggal SagaBook untuk perpanjangan
 
 **CONFIRMED / LOCAL_VALIDATED / IMPLEMENTED_NOT_DEPLOYED.** Andreas menetapkan satu paket SagaBook Rp400.000/bulan untuk satu cabang, Rp250.000/bulan untuk setiap cabang tambahan dan opsi custom domain Rp100.000/akun/bulan. Pelanggan membeli dan memperpanjang domain sendiri. Pelanggan lama pindah ke tarif ini mulai perpanjangan berikutnya.

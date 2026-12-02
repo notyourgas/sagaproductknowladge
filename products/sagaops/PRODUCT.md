@@ -1,5 +1,11 @@
 # SagaOPS Product Knowledge
 
+## 2026-12-02 - Daily Dose Desember: draf tersimpan, aktivasi tertahan
+
+**CONFIRMED / CONFIGURATION_DRAFT_SAVED / NOT_ACTIVATED.** Andreas meminta Daily Dose Rp12.000 diaktifkan kembali sampai 31 Desember 2026. Lima menu, jam 09.00–14.00 WIB setiap hari, kanal Kiosk/Kasir serta dine-in/takeaway tetap mengikuti kampanye sebelumnya. Batas akhir yang diminta adalah 1 Januari 2027 pukul 00.00 WIB eksklusif.
+
+Pada runtime `486fe3dd804aa03e221aee342e9dfa92e8fe8d39`, draf aturan dan status tersimpan pada katalog versi 214, tetapi publikasi tetap revisi 27. Dua perubahan draf hanya menyentuh Daily Dose; katalog, harga dasar, modifier dan promo lain terverifikasi tetap. Preview lima minuman menghasilkan Rp60.000; lima pemeriksaan batas tanggal/jam lulus tanpa order atau pembayaran production. Publikasi tertahan timeout kunci transaksi katalog. Menunggu jeda singkat layanan printer Chromebook melalui tombol Jeda layanan, lalu menerbitkan draf yang sama dengan expected-version guard dan memulai layanan kembali. Jangan klaim harga baru aktif sebelum readback publik/quote berhasil. Source, printer, nota dan transaksi tidak dideploy ulang atau diubah untuk task ini.
+
 ## 2026-11-30 - Pemulihan printer Chromebook setelah tes tertahan
 
 **CONFIRMED / PRODUCTION_DEPLOYED / PRODUCTION_ACTIVATED.** Source `486fe3dd804aa03e221aee342e9dfa92e8fe8d39` menggantikan `838ddf2bf53b98c026352eeb9cdd5297de24778c`, yang menjadi rollback. Sebelumnya satu tes koneksi yang belum pasti mengunci Mulai layanan/Tes print, tetapi mode WebUSB menyembunyikan tombol jeda yang diwajibkan untuk review. Aktivasi dashboard juga bergantung pada heartbeat layanan yang sedang dijeda. Kini Owner dapat menjeda, mencatat pemeriksaan hasil, lalu mengaktifkan kembali perangkat yang sudah commissioned dan berizin valid tanpa deadlock heartbeat. Halaman layanan menyediakan tautan langsung ke pemeriksaan hasil; pesan menggunakan istilah USB sesuai perangkat.

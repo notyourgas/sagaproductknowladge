@@ -1,5 +1,9 @@
 # Gaps dan Keputusan Founder
 
+## 2026-12-02 - Daily Dose Desember: draf tersimpan, aktivasi tertahan
+
+**CONFIRMED / CONFIGURATION_DRAFT_SAVED / NOT_ACTIVATED.** Andreas memperpanjang Daily Dose Rp12.000 sampai 31 Desember 2026 dengan lima menu dan jam 09.00–14.00 WIB tetap. Draf katalog 214 tersimpan; publikasi masih revisi 27 karena timeout kunci transaksi katalog. Preview Rp60.000 untuk lima minuman dan batas tanggal/jam lulus; tanpa order/pembayaran production. Menunggu jeda singkat layanan printer untuk menerbitkan draf yang sama, lalu readback publik/quote. Runtime tetap `486fe3dd804aa03e221aee342e9dfa92e8fe8d39`; promo belum aktif kembali.
+
 ## 2026-12-01 - Acceptance aplikasi J&T COYABAG tahap kedua ditutup
 
 **CONFIRMED.** Source `aa7b3f2ad1080907137346533dc0187e8409fc1f` menutup validasi mapping melalui checkout dan fulfillment pada database pengujian dengan provider simulasi. Import 7.285 area resmi berhasil; snapshot kode tujuan mempertahankan konsistensi order saat versi mapping berganti. Akses production J&T, impor ke runtime aktif, rilis, UAT operator dan acceptance vendor/live tetap OPEN. Hasil lokal tidak mengubah status aktivasi production.

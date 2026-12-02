@@ -1,5 +1,9 @@
 # Riwayat Keputusan Saga Product Knowledge
 
+## DEC-342 - Perpanjangan Daily Dose hingga 31 Desember 2026
+
+Tanggal 2026-12-02. **CONFIRMED.** Andreas meminta aktivasi kembali Daily Dose Rp12.000 sampai 31 Desember 2026. Alasan: melanjutkan penawaran lima minuman pilihan pada 09.00–14.00 WIB. Alternatif memperpanjang promo Studio atau seluruh menu tidak diminta. Dampak: akhir kampanye menjadi 1 Januari 2027 pukul 00.00 WIB eksklusif; aturan menu, tambahan berbayar, kanal dan voucher tetap. Status: draf tersimpan, belum dipublikasikan karena kunci transaksi katalog; menunggu jeda singkat layanan printer dan verifikasi aktivasi. Pemberi keputusan: Andreas. [SagaOPS](products/sagaops/PRODUCT.md).
+
 ## DEC-341 - Ekspor absensi custom date dalam Excel
 
 Tanggal 2026-11-29. **CONFIRMED.** Andreas menyetujui implementasi dan aktivasi production untuk laporan absensi berdasarkan rentang tanggal dengan workbook Ringkasan dan Detail Harian. Alasan: memudahkan pengambilan data tanggal tertentu dan pembacaan di Excel. Alternatif CSV rekap bulanan saja belum memenuhi rincian harian. Rilis `838ddf2bf53b98c026352eeb9cdd5297de24778c` memakai rentang inklusif maksimal 62 hari dan data penuh dari server. Status: production-activated setelah Linux 51/51, pemulihan, monitor dan unduhan Owner terverifikasi; fixture blocker checkpoint sebelumnya telah ditutup. Payroll dan fakta absensi tidak diubah. Pemberi keputusan: Andreas. [SagaOPS Product](products/sagaops/PRODUCT.md), [SagaOPS Changelog](products/sagaops/CHANGELOG.md).
