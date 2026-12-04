@@ -1,5 +1,11 @@
 # Saga Product Knowledge Changelog
 
+## 2026-12-04 - SagaPOS: pemesanan Kiosk tidak disela modal printer
+
+**CONFIRMED / PRODUCTION_DEPLOYED / PRODUCTION_ACTIVATED.** Source `a47661f847bab9b46742bd2538e026bcd99dbef2` menggantikan `486fe3dd804aa03e221aee342e9dfa92e8fe8d39` sebagai aplikasi aktif. Sebelumnya heartbeat printer terlambat menutup layar dan mengunci semua tombol Kiosk. Kini interlock tetap berlaku sebelum pesanan baru; di tengah pemesanan, perubahan kesiapan hanya memperbarui indikator tanpa merebut fokus menu, keranjang atau pembayaran. Checkout baru yang belum siap mendapat pesan di halaman dengan keranjang tersimpan; pemulihan checkout dan konfirmasi pembayaran yang sudah tercatat tetap tersedia. Format nota dan consumer printer tidak diubah.
+
+[Kualifikasi Linux 47281040307](https://github.com/notyourgas/sagaops/actions/runs/47281040307) lulus 105/105 tanpa skip. Paket dan checksum, backup terenkripsi/offsite, pemulihan kandidat/rollback/kandidat terpisah, aktivasi, monitor, source/aset production dan akses Owner diverifikasi. Tidak membuat transaksi production palsu. Uji fisik ulang pada Chromebook tidak dilakukan untuk rilis UI ini; bukan klaim seluruh produk business-ready. Rincian pada `products/sagaops/PRODUCT.md`, `DOSSIER.md`, dan `CHANGELOG.md`. Sumber keputusan: permintaan Andreas untuk menghilangkan gangguan printer saat pelanggan sedang order.
+
 ## 2026-12-04 — Arkarupa ADP-01: workspace perusahaan dan wizard proyek terbit
 
 **CONFIRMED — DEMO_PUBLIC_VERIFIED.** Arahan Andreas/DEC-344 diimplementasikan pada feature/runtime `e45cc2d466e7a3bef6915fa639cbf9ecca635396`, menggantikan `9589c551d00cc202f94f8ee7ab9e9e29ffc6a3a7`. Dokumen closure source `f2805437bb8a3ffdc1ebe6cd0e0b0e0636c4b168` terpisah dan tidak dideploy ulang. Sebelumnya submenu proyek tampil sebelum pemilihan dan identitas satu form; kini sembilan tujuan Company Workspace, submenu proyek setelah dipilih, pengelompokan Proyek/Perencanaan/Dokumen Hasil/Pelaksanaan/Administrasi dan wizard Identitas → Klasifikasi → Dokumen awal → Survei. Font Plus Jakarta Sans, logo/nama Arkarupa, monokrom/reduced motion tetap. Navigasi kembali ke perusahaan tidak membawa filter proyek lama.

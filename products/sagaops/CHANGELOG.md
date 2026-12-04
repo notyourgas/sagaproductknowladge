@@ -1,5 +1,13 @@
 # SagaOPS Changelog
 
+## 2026-12-04 - Peringatan printer tidak menyela pemesanan Kiosk
+
+**CONFIRMED / PRODUCTION_DEPLOYED / PRODUCTION_ACTIVATED.** Source `a47661f847bab9b46742bd2538e026bcd99dbef2` menggantikan `486fe3dd804aa03e221aee342e9dfa92e8fe8d39`, yang dipertahankan sebagai rollback. Sebelumnya heartbeat printer yang terlambat langsung membuka modal dan memblokir semua tombol, termasuk saat pelanggan memilih menu atau staf menangani pembayaran. Kini interlock awal tetap berlaku sebelum pesanan baru dimulai; selama pemesanan, perubahan status hanya memperbarui indikator printer dan tidak merebut fokus menu, modifier, keranjang, bantuan atau konfirmasi staf. Penilaian printer mengikuti pemulihan layar agar order yang sudah tersimpan tidak tertutup modal saat reload.
+
+Checkout baru saat printer belum siap menampilkan pesan di halaman dan mempertahankan keranjang. Pemeriksaan ulang checkout yang hasilnya belum pasti serta konfirmasi pembayaran yang sudah tersimpan tetap bisa dijalankan. Ini tidak mengklaim USB/kertas siap dari status browser dan tidak mengirim ulang nota. Consumer printer, format customer/checker, pembayaran, harga, promo, poin member dan histori tidak berubah.
+
+Kualifikasi [Linux 47281040307](https://github.com/notyourgas/sagaops/actions/runs/47281040307) lulus 105/105 tanpa skip; pengujian lokal portrait/landscape, relai lintas origin, bantuan saat pembayaran, PIN/QRIS, static/TypeScript, cache offline dan regresi format nota lulus. Paket, checksum, simulasi pemulihan kandidat/rollback/kandidat, aktivasi, monitor, source/aset production dan akses Owner diverifikasi. Tidak membuat transaksi production palsu. Penerimaan fisik printer pada Chromebook untuk rilis UI ini belum diuji ulang; status ini tidak menyatakan seluruh produk business-ready.
+
 ## 2026-12-02 - Daily Dose Rp12.000 aktif kembali sampai 31 Desember 2026
 
 **CONFIRMED / CONFIGURATION_PUBLISHED / PRODUCTION_ACTIVATED.** Andreas meminta Daily Dose Rp12.000 diaktifkan kembali sampai 31 Desember 2026. Publikasi katalog revisi 28 / versi 215 sudah berhasil pada runtime `486fe3dd804aa03e221aee342e9dfa92e8fe8d39`. Sebelumnya kampanye berakhir 30 November; kini akhir kampanye 1 Januari 2027 pukul 00.00 WIB eksklusif. Setiap hari promo berlaku 09.00 inklusif sampai 14.00 eksklusif, untuk Kiosk dan Kasir, dine-in maupun takeaway.

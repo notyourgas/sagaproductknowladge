@@ -1,5 +1,9 @@
 # Gaps dan Keputusan Founder
 
+## 2026-12-04 - SagaPOS: modal printer saat order terselesaikan, cakupan UAT dibatasi
+
+**CONFIRMED.** Gangguan modal/global click block pada Kiosk ditutup oleh source `a47661f847bab9b46742bd2538e026bcd99dbef2` yang sudah aktif dan terverifikasi di production. Kesiapan awal tetap dicek; indikator dan penolakan checkout baru yang belum siap tetap jujur. Uji fisik Chromebook untuk perubahan UI ini belum diulang, sehingga tidak diklaim sebagai penerimaan hardware atau seluruh produk. Pembacaan state dashboard lengkap sempat melampaui batas waktu saat preflight; akses Owner berhasil dibuktikan lewat login serta endpoint konfigurasi printer yang ringan. Kinerja state lengkap tidak diklaim diperbaiki oleh delta UI ini dan belum dikualifikasi terpisah di luar beban backup.
+
 ## 2026-12-04 — Arkarupa ADP-01: workspace perusahaan dan wizard proyek terbit
 
 **CONFIRMED — DEMO_PUBLIC_VERIFIED.** Arahan Andreas/DEC-344 diimplementasikan pada feature/runtime `e45cc2d466e7a3bef6915fa639cbf9ecca635396`, menggantikan `9589c551d00cc202f94f8ee7ab9e9e29ffc6a3a7`. Dokumen closure source `f2805437bb8a3ffdc1ebe6cd0e0b0e0636c4b168` terpisah dan tidak dideploy ulang. Sebelumnya submenu proyek tampil sebelum pemilihan dan identitas satu form; kini sembilan tujuan Company Workspace, submenu proyek setelah dipilih, pengelompokan Proyek/Perencanaan/Dokumen Hasil/Pelaksanaan/Administrasi dan wizard Identitas → Klasifikasi → Dokumen awal → Survei. Font Plus Jakarta Sans, logo/nama Arkarupa, monokrom/reduced motion tetap. Navigasi kembali ke perusahaan tidak membawa filter proyek lama.
