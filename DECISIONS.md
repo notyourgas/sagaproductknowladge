@@ -1,5 +1,10 @@
 # Riwayat Keputusan Saga Product Knowledge
 
+## DEC-344 — Adopsi penggunaan ON SITE dengan identitas Arkarupa tetap
+
+Tanggal 4 Desember 2026. **CONFIRMED.** Andreas meminta strategi pengadopsian dan mengikuti penggunaan website referensi ON SITE, dengan font/branding tetap. Arkarupa mempertahankan Plus Jakarta Sans/logo/nama/monokrom; alur perusahaan/proyek, wizard, editor volume dalam halaman, penawaran/baseline dan operasional mengikuti acuan tersebut. Penyesuaian harga draft dibatasi pada proyek; master/histori/approval/snapshot dan backend Laravel tetap. Alasan: menyelaraskan penggunaan dengan aplikasi referensi yang sudah dibuat. Alternatif mempertahankan alur R2/sidebar volume lama digantikan untuk bagian interaksi tersebut; DEC-336/337 dan kebutuhan data/draf pada DEC-338 tetap sepanjang tidak bertentangan. Dampak: rebaseline R2 belum dikerjakan ke strategi ADP delapan batch/32 ID, semuanya rencana; tidak ada deployment/aktivasi/izin baru. Pemberi keputusan: Andreas. Source strategi `385b7225c059a09d37e79b59a39d4c816d65462c`. Dokumen terkait: [Arkarupa](products/sagadevs/ARKARUPA.md), [Product](products/sagadevs/PRODUCT.md), [Changelog](products/sagadevs/CHANGELOG.md). Urutan batch merupakan PROPOSAL, bukan implementasi selesai.
+
+
 ## DEC-343 - Voucher studio dibatasi berdasarkan tanggal dan hari sesi
 
 Tanggal 2026-12-03. **CONFIRMED.** Andreas meminta voucher persentase untuk seluruh sesi pada periode kampanye tertentu, khusus Senin–Jumat. Aturan disimpan sebagai cakupan semua paket, periode penukaran, rentang tanggal sesi dan hari sesi weekdays. Mode durasi digunakan tanpa kuota tambahan yang tidak diminta. Kode, nominal dan rincian kampanye tetap restricted; pembuatan voucher tidak menjadi izin banner, pesan customer, booking atau pembayaran uji. Alternatif hanya membatasi hari saat kode dimasukkan dapat memberi diskon pada sesi akhir pekan dan tidak memenuhi maksud sesi weekdays. Konfigurasi production tersimpan dan preview aturan lulus pada runtime yang sama. Pemberi keputusan: Andreas. [SagaBook Product](products/sagabook/PRODUCT.md), [SagaBook Changelog](products/sagabook/CHANGELOG.md).
@@ -4668,6 +4673,8 @@ ini bukan aktivasi payment flow lain.
 
 
 ## DEC-338 — 25 November 2026 — Arkarupa RAB draf nol dan panel volume kanan
+
+Catatan 4 Desember 2026: bagian interaksi/sidebar volume dan urutan penyusunan mengikuti DEC-344. Kebutuhan sumber harga, draf, histori/izin dan snapshot tetap sepanjang tidak bertentangan; histori keputusan ini tidak dihapus.
 
 | Field | Isi |
 |---|---|
