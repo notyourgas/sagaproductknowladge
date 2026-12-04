@@ -1,5 +1,9 @@
 # Gaps dan Keputusan Founder
 
+## 2026-12-04 - SagaPOS: timeout query printer diperbaiki, browser belum mengirim permintaan baru
+
+**CONFIRMED.** Maintenance `0b9ea2f805f4ca73016cdaae4add01277ae5a90e` menutup bottleneck pencarian antrean closing (8518,781 menjadi 9,332 ms pada role aplikasi), dengan runtime `a47661f847bab9b46742bd2538e026bcd99dbef2` tetap aktif. Sesudah indeks diterapkan, belum ada permintaan printer baru dari Chromebook pada pengamatan terakhir; status browser/cetak fisik tetap menunggu konfirmasi Andreas setelah tab ditampilkan satu menit. Ini tidak menutup pemeriksaan terpisah untuk seluruh kinerja state dashboard, koneksi jaringan Chromebook, atau hardware. Jangan mengulang nota maupun mengklaim perangkat sudah pulih hanya dari health server atau query plan.
+
 ## 2026-12-04 - SagaPOS: modal printer saat order terselesaikan, cakupan UAT dibatasi
 
 **CONFIRMED.** Gangguan modal/global click block pada Kiosk ditutup oleh source `a47661f847bab9b46742bd2538e026bcd99dbef2` yang sudah aktif dan terverifikasi di production. Kesiapan awal tetap dicek; indikator dan penolakan checkout baru yang belum siap tetap jujur. Uji fisik Chromebook untuk perubahan UI ini belum diulang, sehingga tidak diklaim sebagai penerimaan hardware atau seluruh produk. Pembacaan state dashboard lengkap sempat melampaui batas waktu saat preflight; akses Owner berhasil dibuktikan lewat login serta endpoint konfigurasi printer yang ringan. Kinerja state lengkap tidak diklaim diperbaiki oleh delta UI ini dan belum dikualifikasi terpisah di luar beban backup.

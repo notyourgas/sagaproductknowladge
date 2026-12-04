@@ -1,5 +1,9 @@
 # Status Sinkronisasi Saga Product Knowledge
 
+## 2026-12-04 - SagaPOS: pencarian antrean printer dipercepat online
+
+**CONFIRMED / PRODUCTION_MAINTENANCE_APPLIED / CHROMEBOOK_CONFIRMATION_PENDING.** Maintenance source `0b9ea2f805f4ca73016cdaae4add01277ae5a90e` menambahkan indeks korelasi audit secara online setelah HTTP 499 berulang pada layanan printer. Dengan role/kebijakan aplikasi yang tetap sama, query antrean closing turun dari 8518,781 ms menjadi 9,332 ms; hasil tetap sama. Fixture scoped queue/idempotency/rollback lulus; indeks native PostgreSQL 18.6 valid/ready. Tidak ada hosted Linux CI baru atau deployment aplikasi baru: runtime tetap `a47661f847bab9b46742bd2538e026bcd99dbef2`, tanpa restart, perubahan izin, transaksi, atau format nota. Konfirmasi sambungan Chromebook setelah tab ditampilkan kembali masih ditunggu; bukan klaim hardware atau seluruh produk business-ready. Rincian: `products/sagaops/PRODUCT.md`, `DOSSIER.md`, `CHANGELOG.md`. Sumber keputusan/perbaikan: laporan Andreas dan pengukuran query production yang scoped dan read-only.
+
 ## 2026-12-04 - SagaPOS: pemesanan Kiosk tidak disela modal printer
 
 **CONFIRMED / PRODUCTION_DEPLOYED / PRODUCTION_ACTIVATED.** Source `a47661f847bab9b46742bd2538e026bcd99dbef2` menggantikan `486fe3dd804aa03e221aee342e9dfa92e8fe8d39` sebagai aplikasi aktif. Sebelumnya heartbeat printer terlambat menutup layar dan mengunci semua tombol Kiosk. Kini interlock tetap berlaku sebelum pesanan baru; di tengah pemesanan, perubahan kesiapan hanya memperbarui indikator tanpa merebut fokus menu, keranjang atau pembayaran. Checkout baru yang belum siap mendapat pesan di halaman dengan keranjang tersimpan; pemulihan checkout dan konfirmasi pembayaran yang sudah tercatat tetap tersedia. Format nota dan consumer printer tidak diubah.

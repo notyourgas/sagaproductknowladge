@@ -1,5 +1,13 @@
 # SagaOPS Dossier
 
+## 2026-12-04 - Timeout antrean printer: indeks korelasi diterapkan online
+
+**CONFIRMED / PRODUCTION_MAINTENANCE_APPLIED / CHROMEBOOK_CONFIRMATION_PENDING.** Layanan USB terotorisasi dan runtime sehat, tetapi pengambilan antrean berulang kali melewati batas client 10 detik (HTTP 499). Read-only EXPLAIN ANALYZE dengan role dan identitas organisasi aplikasi yang sebenarnya membuktikan pencarian antrean laporan closing memerlukan 8518,781 ms. Anti-join memindai audit berulang 85 kali; pengukuran superuser tidak menangkap biaya evaluasi kebijakan baris sehingga tidak dijadikan baseline penerimaan.
+
+Maintenance source `0b9ea2f805f4ca73016cdaae4add01277ae5a90e` menambahkan indeks `(organization_id, outlet_id, correlation_id, event_type)` secara CONCURRENTLY dengan batas waktu dan guard definisi/validitas. Indeks valid/ready pada PostgreSQL 18.6; kueri yang sama, dengan role dan kebijakan yang sama, menjadi 9,332 ms dan hasilnya tetap sama. Fixture PGlite membuktikan urutan antrean pending/completed, scope organisasi/outlet, idempotensi dan rollback indeks tetap mempertahankan hasil. Tidak ada hosted Linux CI baru; bukti native produksi adalah pengukuran query role sebenarnya sebelum/sesudah serta indeks valid/ready.
+
+Aplikasi tetap `a47661f847bab9b46742bd2538e026bcd99dbef2`, rollback tetap `486fe3dd804aa03e221aee342e9dfa92e8fe8d39`; proses aplikasi tidak direstart. Ini bukan deployment aplikasi baru. Izin, kebijakan baris, status perangkat, histori, transaksi dan byte nota/checker tidak diubah; tidak membuat pesanan production atau mengirim TEST. Belum ada permintaan printer baru dari Chromebook pada pengamatan setelah maintenance; Andreas diminta menampilkan tab layanan selama satu menit dan mengonfirmasi status. Pemulihan koneksi browser dan cetak fisik belum diklaim terverifikasi. Sumber: laporan Andreas tentang layanan menyambungkan kembali, log HTTP teragregasi, dan query plan dengan hak akses aplikasi.
+
 ## 2026-12-04 - Peringatan printer tidak menyela pemesanan Kiosk
 
 **CONFIRMED / PRODUCTION_DEPLOYED / PRODUCTION_ACTIVATED.** Source `a47661f847bab9b46742bd2538e026bcd99dbef2` menggantikan `486fe3dd804aa03e221aee342e9dfa92e8fe8d39`, yang dipertahankan sebagai rollback. Sebelumnya heartbeat printer yang terlambat langsung membuka modal dan memblokir semua tombol, termasuk saat pelanggan memilih menu atau staf menangani pembayaran. Kini interlock awal tetap berlaku sebelum pesanan baru dimulai; selama pemesanan, perubahan status hanya memperbarui indikator printer dan tidak merebut fokus menu, modifier, keranjang, bantuan atau konfirmasi staf. Penilaian printer mengikuti pemulihan layar agar order yang sudah tersimpan tidak tertutup modal saat reload.
