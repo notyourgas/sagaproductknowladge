@@ -1,5 +1,11 @@
 # Status Sinkronisasi Saga Product Knowledge
 
+## 2026-12-05 - SagaPOS: pesan sambung ulang printer dibuat tenang
+
+**CONFIRMED / PRODUCTION_DEPLOYED / PRODUCTION_ACTIVATED.** Source `ccc4f5d0c76815c91b6f524db406fcaf1aaea301` aktif, rollback `a47661f847bab9b46742bd2538e026bcd99dbef2`. Gangguan server printer singkat tidak menampilkan banner selama 30 detik; gangguan menetap mendapat satu pesan stabil dengan rincian retry di panel tertutup. Pemeriksaan antrean yang sukses mengakhiri episode, bukan sekadar stream tersambung. USB/izin/hasil kertas belum pasti dan kegagalan aksi eksplisit tetap langsung terlihat. Format nota, consumer/outbox, transaksi dan pembayaran dipertahankan.
+
+[Linux 47509558282](https://github.com/notyourgas/sagaops/actions/runs/47509558282) lulus 109/109 tanpa skip; paket, staging, rehearsal kandidat/rollback/kandidat, aktivasi, monitor, source/aset dan Owner terverifikasi. Log teragregasi setelah indeks 4 Desember kini menunjukkan koneksi browser aktif (ribuan HTTP 200). Cetak fisik Chromebook belum diulang untuk rilis ini; bukan klaim seluruh produk business-ready. Sumber: permintaan Andreas, source dan verifikasi produksi. Rincian: `products/sagaops/PRODUCT.md`, `DOSSIER.md`, `CHANGELOG.md`. Tidak ada perubahan pricing, trial, positioning atau produk lain.
+
 ## 2026-12-04 - SagaPOS: pencarian antrean printer dipercepat online
 
 **CONFIRMED / PRODUCTION_MAINTENANCE_APPLIED / CHROMEBOOK_CONFIRMATION_PENDING.** Maintenance source `0b9ea2f805f4ca73016cdaae4add01277ae5a90e` menambahkan indeks korelasi audit secara online setelah HTTP 499 berulang pada layanan printer. Dengan role/kebijakan aplikasi yang tetap sama, query antrean closing turun dari 8518,781 ms menjadi 9,332 ms; hasil tetap sama. Fixture scoped queue/idempotency/rollback lulus; indeks native PostgreSQL 18.6 valid/ready. Tidak ada hosted Linux CI baru atau deployment aplikasi baru: runtime tetap `a47661f847bab9b46742bd2538e026bcd99dbef2`, tanpa restart, perubahan izin, transaksi, atau format nota. Konfirmasi sambungan Chromebook setelah tab ditampilkan kembali masih ditunggu; bukan klaim hardware atau seluruh produk business-ready. Rincian: `products/sagaops/PRODUCT.md`, `DOSSIER.md`, `CHANGELOG.md`. Sumber keputusan/perbaikan: laporan Andreas dan pengukuran query production yang scoped dan read-only.

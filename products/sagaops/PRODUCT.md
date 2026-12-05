@@ -1,5 +1,15 @@
 # SagaOPS Product Knowledge
 
+## 2026-12-05 - SagaPOS: pesan sambung ulang printer dibuat tenang
+
+**CONFIRMED / PRODUCTION_DEPLOYED / PRODUCTION_ACTIVATED.** Source `ccc4f5d0c76815c91b6f524db406fcaf1aaea301` menggantikan `a47661f847bab9b46742bd2538e026bcd99dbef2`, yang menjadi rollback. Sebelumnya setiap percobaan sambung ulang mengubah banner utama dan rincian retry terlihat di halaman staf. Kini gangguan server singkat ditangani tanpa banner selama 30 detik, dengan ruang pesan tetap agar layout tidak meloncat. Gangguan berkelanjutan menampilkan satu pesan stabil; rincian percobaan tersedia di panel koneksi tertutup. Indikator kesiapan tetap mengikuti status aktual.
+
+Episode gangguan baru ditutup setelah pemeriksaan antrean berhasil, bukan hanya event stream terbuka. USB terlepas, izin tidak valid, tab printer lain, hasil cetak belum pasti, konfirmasi server tertunda dan kegagalan aksi TEST eksplisit tetap langsung ditampilkan. Backoff, otorisasi, intent jeda, consumer/outbox, byte nota customer/checker, transaksi, harga dan pembayaran tidak berubah. Tidak membuat pesanan production palsu atau TEST fisik.
+
+[Linux 47509558282](https://github.com/notyourgas/sagaops/actions/runs/47509558282) lulus 109/109 tanpa skip, termasuk koneksi singkat/persisten, warning stabil, pemulihan, single writer, drain USB, hasil belum pasti, Kiosk/PIN/QRIS dan format nota. Static/cache offline, paket immutable, staging, rehearsal kandidat/rollback/kandidat, aktivasi, monitor, source/aset publik dan akses Owner terverifikasi. Pengujian fisik di Chromebook belum diulang untuk rilis ini; bukan penerimaan seluruh produk business-ready.
+
+Tindak lanjut indeks antrean 4 Desember: log teragregasi 5 Desember menunjukkan lebih dari 7.000 pengambilan/dispatch printer HTTP 200 serta permintaan terbaru berhasil. Koneksi browser operasional sudah teramati; ini menutup status belum ada permintaan browser sesudah maintenance, tetapi tidak membuktikan kertas fisik. Indeks tetap valid/ready. Sumber: permintaan Andreas agar pesan tidak muncul berulang, commit source, kualifikasi Linux, runner produksi dan pemeriksaan baca-saja.
+
 ## 2026-12-04 - Timeout antrean printer: indeks korelasi diterapkan online
 
 **CONFIRMED / PRODUCTION_MAINTENANCE_APPLIED / CHROMEBOOK_CONFIRMATION_PENDING.** Layanan USB terotorisasi dan runtime sehat, tetapi pengambilan antrean berulang kali melewati batas client 10 detik (HTTP 499). Read-only EXPLAIN ANALYZE dengan role dan identitas organisasi aplikasi yang sebenarnya membuktikan pencarian antrean laporan closing memerlukan 8518,781 ms. Anti-join memindai audit berulang 85 kali; pengukuran superuser tidak menangkap biaya evaluasi kebijakan baris sehingga tidak dijadikan baseline penerimaan.

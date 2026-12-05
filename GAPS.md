@@ -1,5 +1,9 @@
 # Gaps dan Keputusan Founder
 
+## 2026-12-05 - SagaPOS: pesan sambung ulang printer dibuat tenang
+
+**CONFIRMED.** Source `ccc4f5d0c76815c91b6f524db406fcaf1aaea301` sudah aktif dan terverifikasi. Banner koneksi sementara diganti jeda 30 detik serta satu warning stabil untuk gangguan menetap; status USB, izin dan hasil belum pasti tetap eksplisit. Linux 109/109, rehearsal, monitor, aset dan Owner lulus. Log 5 Desember menunjukkan browser printer kembali berkomunikasi setelah indeks antrean sebelumnya, sehingga gap belum ada permintaan browser pasca-maintenance ditutup. Konfirmasi fisik Chromebook untuk UI baru, jaringan outlet, dan penerimaan hardware tetap terpisah; tidak membuat atau mengulang transaksi untuk verifikasi.
+
 ## 2026-12-04 - SagaPOS: timeout query printer diperbaiki, browser belum mengirim permintaan baru
 
 **CONFIRMED.** Maintenance `0b9ea2f805f4ca73016cdaae4add01277ae5a90e` menutup bottleneck pencarian antrean closing (8518,781 menjadi 9,332 ms pada role aplikasi), dengan runtime `a47661f847bab9b46742bd2538e026bcd99dbef2` tetap aktif. Sesudah indeks diterapkan, belum ada permintaan printer baru dari Chromebook pada pengamatan terakhir; status browser/cetak fisik tetap menunggu konfirmasi Andreas setelah tab ditampilkan satu menit. Ini tidak menutup pemeriksaan terpisah untuk seluruh kinerja state dashboard, koneksi jaringan Chromebook, atau hardware. Jangan mengulang nota maupun mengklaim perangkat sudah pulih hanya dari health server atau query plan.
