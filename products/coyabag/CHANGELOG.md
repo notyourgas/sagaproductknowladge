@@ -1,5 +1,9 @@
 # COYABAG Changelog
 
+## 2026-12-09 - COYABAG melengkapi pengujian sandbox J&T dari Madiun
+
+**CONFIRMED / SANDBOX_VERIFIED / AWAITING_JNT_REVIEW / IMPLEMENTED_NOT_DEPLOYED.** Dua belas skenario test case J&T lulus dengan respons sandbox aktual dari origin Taman–Kota Madiun, meliputi empat tujuan order, prepaid tanpa asuransi/COD, penolakan orderid duplikat, tracking valid/tidak valid, dua cek tarif dan pembatalan. Kasus 2/4 tidak berlaku sesuai scope yang dikonfirmasi Andreas; kasus 8/12 ditunda atas instruksi Andreas dan belum dianggap lulus atau mendapat waiver J&T. Enam order sintetis dibuat dan seluruhnya dibatalkan setelah tes. Source adapter aplikasi `aa7b3f2ad1080907137346533dc0187e8409fc1f`; laporan source `0260e8575b60d005d799898533e8a737796bb9d3` pada branch `codex/coyabag-jnt-account-contract`. Dokumen hasil sudah diisi dan belum dikirim ke J&T. Akses production tetap menunggu verifikasi vendor.
+
 ## 2026-12-01 - Mapping J&T diuji dari checkout hingga fulfillment
 
 **CONFIRMED / LOCAL_VALIDATED / CI_VERIFIED / IMPLEMENTED_NOT_DEPLOYED.** Source `aa7b3f2ad1080907137346533dc0187e8409fc1f` menyimpan versi/kode tujuan J&T pada snapshot ongkir/order untuk menjaga konsistensi setelah mapping berganti. Import 7.285 area resmi ke database disposable dan alur checkout–packing–resi–tracking–cancel lulus dengan provider simulasi. Tes terfokus 37/211 assertion; dataset lengkap enam/78 assertion. Kode pos pelanggan tetap wajib lima digit. Release storefront/backend production tetap `20260917-a386c42`; acceptance vendor/live dan aktivasi belum dilakukan.

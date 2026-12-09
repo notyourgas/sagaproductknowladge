@@ -1,5 +1,15 @@
 # COYABAG Dossier
 
+## 2026-12-09 - COYABAG melengkapi pengujian sandbox J&T dari Madiun
+
+**CONFIRMED / SANDBOX_VERIFIED / AWAITING_JNT_REVIEW / IMPLEMENTED_NOT_DEPLOYED.** Dua belas skenario test case J&T lulus dengan respons sandbox aktual dari origin Taman–Kota Madiun, meliputi empat tujuan order, prepaid tanpa asuransi/COD, penolakan orderid duplikat, tracking valid/tidak valid, dua cek tarif dan pembatalan. Kasus 2/4 tidak berlaku sesuai scope yang dikonfirmasi Andreas; kasus 8/12 ditunda atas instruksi Andreas dan belum dianggap lulus atau mendapat waiver J&T. Enam order sintetis dibuat dan seluruhnya dibatalkan setelah tes. Source adapter aplikasi `aa7b3f2ad1080907137346533dc0187e8409fc1f`; laporan source `0260e8575b60d005d799898533e8a737796bb9d3` pada branch `codex/coyabag-jnt-account-contract`. Dokumen hasil sudah diisi dan belum dikirim ke J&T. Akses production tetap menunggu verifikasi vendor.
+
+Pengujian menggunakan payload factory dan adapter Laravel COYABAG terhadap Testing Credentials resmi, dengan data sintetis pada database in-memory. Origin order MDN dan origin tarif MADIUN; Gondang–Bojonegoro dan Gondang–Mojokerto memakai area berbeda dari mapping resmi. Kasus negatif lulus karena penolakan yang diharapkan; pemanggilan duplicate disengaja untuk sertifikasi dan tidak mengubah guard idempotensi operasi normal. Nilai tarif sandbox bukan konfirmasi tarif production. Client Flow System serta request/response aktual telah dicatat dengan secret/signature/authentication header disamarkan. Formulir lengkap dan raw log tidak dimasukkan ke repository publik.
+
+J&T mengonfirmasi pada 1 Desember 2026 bahwa IP whitelist tidak diperlukan dan credential/endpoint production akan diaktifkan setelah test-case verification. Readback storefront/backend 9 Desember tetap release `20260917-a386c42`; tidak ada deploy atau aktivasi provider production pada scope ini.
+
+Pemeriksaan CI pada laporan source gagal pada audit dependensi backend: 28 advisori pada empat paket. Frontend QA, Cart Browser QA dan MySQL 8 Integration lulus. Ini menjadi blocker kesiapan rilis tersendiri; tidak membatalkan respons sandbox aktual, dan tidak diberi label seluruh CI lulus. Source aplikasi pada commit laporan hanya berubah pada dokumentasi.
+
 ## 2026-12-01 - Mapping J&T diuji dari checkout hingga fulfillment
 
 **CONFIRMED / LOCAL_VALIDATED / CI_VERIFIED / IMPLEMENTED_NOT_DEPLOYED.** Source `aa7b3f2ad1080907137346533dc0187e8409fc1f` pada branch `codex/coyabag-jnt-account-contract` menutup acceptance aplikasi tahap kedua. Import CLI ke database disposable berhasil dengan 7.285 area aktif, 38 provinsi, 514 kota/kabupaten dan nol baris invalid. Tes terfokus lulus 37 skenario/211 assertion; harness dengan seluruh dataset resmi lulus enam skenario/78 assertion, termasuk import CLI dan readback wilayah.

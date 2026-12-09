@@ -1,5 +1,13 @@
 # Saga Product Knowledge Changelog
 
+## 2026-12-09 - COYABAG melengkapi pengujian sandbox J&T dari Madiun
+
+**CONFIRMED / SANDBOX_VERIFIED / AWAITING_JNT_REVIEW / IMPLEMENTED_NOT_DEPLOYED.** Dua belas skenario test case J&T lulus dengan respons sandbox aktual dari origin Taman–Kota Madiun, meliputi empat tujuan order, prepaid tanpa asuransi/COD, penolakan orderid duplikat, tracking valid/tidak valid, dua cek tarif dan pembatalan. Kasus 2/4 tidak berlaku sesuai scope yang dikonfirmasi Andreas; kasus 8/12 ditunda atas instruksi Andreas dan belum dianggap lulus atau mendapat waiver J&T. Enam order sintetis dibuat dan seluruhnya dibatalkan setelah tes. Source adapter aplikasi `aa7b3f2ad1080907137346533dc0187e8409fc1f`; laporan source `0260e8575b60d005d799898533e8a737796bb9d3` pada branch `codex/coyabag-jnt-account-contract`. Dokumen hasil sudah diisi dan belum dikirim ke J&T. Akses production tetap menunggu verifikasi vendor.
+
+Pemeriksaan CI pada laporan source gagal pada audit dependensi backend: 28 advisori pada empat paket. Frontend QA, Cart Browser QA dan MySQL 8 Integration lulus. Ini menjadi blocker kesiapan rilis tersendiri; tidak membatalkan respons sandbox aktual, dan tidak diberi label seluruh CI lulus. Source aplikasi pada commit laporan hanya berubah pada dokumentasi.
+
+Alasan pembaruan: mengganti status bukti internal/simulasi menjadi hasil sandbox vendor aktual yang siap diajukan. Sumber: keputusan Andreas 9 Desember, balasan J&T 1 Desember, pelaksanaan API sandbox, commit laporan dan readback runtime. Dokumen terdampak: PRODUCT/DOSSIER/CHANGELOG COYABAG, master knowledge, portfolio changelog, GAPS, SYNC_STATUS, DECISIONS dan root changelog. Tidak ada perubahan pricing/positioning atau izin aktivasi production. Knowledge commit final dapat dilihat pada `main HEAD`.
+
 ## 2026-12-09 - SagaPOS: pemulihan Bad Gateway dan siklus database
 
 **CONFIRMED / INCIDENT_RECOVERED / PRODUCTION_MAINTENANCE_APPLIED.** Bad Gateway pada 9 Desember disebabkan aplikasi SagaPOS ikut berhenti saat pemeliharaan otomatis database dan tidak dimulai kembali ketika database kembali. Aplikasi dipulihkan pada source tetap `ccc4f5d0c76815c91b6f524db406fcaf1aaea301`; rollback tetap `a47661f847bab9b46742bd2538e026bcd99dbef2`. Maintenance source `709289f49c4a118bc54e4a408f0b41f35ce9d213` memasang propagasi restart dan dependency start khusus cluster SagaPOS. Empat tes systemd disposable lulus; penerapan konfigurasi mempertahankan identitas proses aplikasi/database dan tidak mengubah transaksi, nota, pembayaran atau credential.

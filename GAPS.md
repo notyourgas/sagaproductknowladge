@@ -1,5 +1,9 @@
 # Gaps dan Keputusan Founder
 
+## 2026-12-09 - COYABAG melengkapi pengujian sandbox J&T dari Madiun
+
+**CONFIRMED.** Bukti 12 skenario sandbox aktual COYABAG dari Madiun tersedia pada source laporan `0260e8575b60d005d799898533e8a737796bb9d3`, memakai adapter `aa7b3f2ad1080907137346533dc0187e8409fc1f`. IP whitelist bukan blocker menurut konfirmasi J&T 1 Desember. OPEN: pengiriman dan review formulir hasil, keputusan J&T atas kasus 8/12 yang ditunda, aktivasi credential/endpoint production, release serta UAT operasional. Kasus asuransi/COD di luar scope sesuai konfirmasi Andreas. Pemeriksaan CI pada laporan source gagal pada audit dependensi backend: 28 advisori pada empat paket. Frontend QA, Cart Browser QA dan MySQL 8 Integration lulus. Ini menjadi blocker kesiapan rilis tersendiri; tidak membatalkan respons sandbox aktual, dan tidak diberi label seluruh CI lulus. Source aplikasi pada commit laporan hanya berubah pada dokumentasi.
+
 ## 2026-12-09 - SagaPOS: pemulihan Bad Gateway dan siklus database
 
 **CONFIRMED.** Insiden aplikasi berhenti sesudah pemeliharaan database dipulihkan dan hubungan start/restart diperbaiki melalui maintenance `709289f49c4a118bc54e4a408f0b41f35ce9d213`; source aplikasi tetap `ccc4f5d0c76815c91b6f524db406fcaf1aaea301`. Empat tes systemd native lulus dan konfigurasi efektif terverifikasi tanpa restart database production. Health/Kasir/layanan printer pulih; Kiosk anonim mengikuti login. Checkout terautentikasi dan cetak fisik tidak diuji. Gap monitor penuh tetap OPEN: umur backup sekitar 121 jam melampaui 48 jam dan disk 85% perlu kembali di bawah 85%. Tidak menghapus cadangan, histori atau data bisnis sebagai bagian pemulihan ini.
