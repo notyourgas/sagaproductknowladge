@@ -1,5 +1,11 @@
 # Gaps dan Keputusan Founder
 
+## 2026-12-09 - COYABAG memverifikasi akses production J&T
+
+**CONFIRMED.** Gap persetujuan formulir dan ketersediaan akses production J&T ditutup oleh balasan vendor serta pemeriksaan portal 9 Desember. Credential tersimpan dan dua tarif production serta tracking negatif berhasil diperiksa tanpa transaksi pengiriman. Source `4f13f6af60a547eb60e8db273e15c10dd9fb7657` menutup salah host cancel dan audit 28 advisori menjadi nol. OPEN: deployment kandidat, mapping/secret pada runtime live, aktivasi provider serta acceptance create/cancel, tracking paket nyata dan operasi fisik. Kasus 8/12 tetap ditunda; J&T menawarkan simulasi tambahan. Akses vendor yang terbuka tidak berarti provider aplikasi aktif.
+
+[CI kandidat](https://github.com/notyourgas/coyabag/actions/runs/48275776789) lulus Backend QA, Frontend QA, Cart Browser QA dan MySQL 8 Integration pada source yang sama.
+
 ## 2026-12-09 - COYABAG melengkapi pengujian sandbox J&T dari Madiun
 
 **CONFIRMED.** Bukti 12 skenario sandbox aktual COYABAG dari Madiun tersedia pada source laporan `0260e8575b60d005d799898533e8a737796bb9d3`, memakai adapter `aa7b3f2ad1080907137346533dc0187e8409fc1f`. IP whitelist bukan blocker menurut konfirmasi J&T 1 Desember. OPEN: pengiriman dan review formulir hasil, keputusan J&T atas kasus 8/12 yang ditunda, aktivasi credential/endpoint production, release serta UAT operasional. Kasus asuransi/COD di luar scope sesuai konfirmasi Andreas. Pemeriksaan CI pada laporan source gagal pada audit dependensi backend: 28 advisori pada empat paket. Frontend QA, Cart Browser QA dan MySQL 8 Integration lulus. Ini menjadi blocker kesiapan rilis tersendiri; tidak membatalkan respons sandbox aktual, dan tidak diberi label seluruh CI lulus. Source aplikasi pada commit laporan hanya berubah pada dokumentasi.

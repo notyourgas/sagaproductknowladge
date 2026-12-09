@@ -1,5 +1,17 @@
 # COYABAG Dossier
 
+## 2026-12-09 - COYABAG memverifikasi akses production J&T
+
+**CONFIRMED / PRODUCTION_ACCESS_VERIFIED_READ_ONLY / LOCAL_VALIDATED / CI_VERIFIED / IMPLEMENTED_NOT_DEPLOYED.** J&T menyatakan pengisian test case sesuai dan membuka akses production pada 9 Desember. Menu Production Credentials serta endpoint resmi diverifikasi pada portal terautentikasi. Delapan nilai credential disimpan sebagai hidden fields di item Bitwarden tersendiri dan lolos readback. Adapter COYABAG menerima dua tarif production dari Madiun dan penolakan satu referensi tracking sintetis tidak valid. Tidak ada create/cancel production atau pembacaan AWB customer nyata. Source `4f13f6af60a547eb60e8db273e15c10dd9fb7657`, branch `codex/coyabag-jnt-account-contract`, memisahkan base URL cancel dari order dan memperbarui empat paket backend. Audit dependensi turun dari 28 advisori menjadi nol; 719 tes backend lulus, satu dilewati, dengan 6.641 assertion. Storefront/backend live tetap release `20260917-a386c42`; provider J&T aplikasi belum diaktifkan.
+
+Endpoint cancel production memakai host berbeda dari create order, sementara account/API key/signing key sama pada pemeriksaan portal. Kandidat menambahkan cancel base URL opsional, fallback ke order base URL untuk konfigurasi lama, serta pemeriksaan allowlist/readiness pada host cancel. Tes regresi memverifikasi penggunaan host cancel terpisah dan penolakan host yang tidak diizinkan. Empat pembaruan dependency tetap mengikuti constraint langsung yang sudah ada; composer.json tidak berubah.
+
+Tiga request read-only dikirim melalui adapter kandidat dengan secret dari AdminSettings terenkripsi pada SQLite in-memory: dua tarif EZ production dan satu tracking dengan referensi sintetis yang ditolak sebagai invalid AWB. Order/cancel hanya diperiksa kelengkapan konfigurasi dan endpointnya. Profil non-secret, kode origin Madiun dan pemetaan field secret sudah disiapkan; tidak ada secret pada Git, laporan, file sementara atau env persisten. Harga merchant spesifik dan identifier vault tetap privat.
+
+Formulir hasil sandbox sudah dikirim ke J&T dan dinyatakan sesuai. Kasus 8/12 tetap belum diuji; J&T menawarkan simulasi tambahan dengan dua AWB jika diperlukan. IP whitelist tidak diperlukan. Deployment, import mapping ke runtime live, injeksi secret ke AdminSettings live, rollout/rollback serta aktivasi provider dan acceptance operasional tetap merupakan tahap selanjutnya.
+
+[CI kandidat](https://github.com/notyourgas/coyabag/actions/runs/48275776789) lulus Backend QA, Frontend QA, Cart Browser QA dan MySQL 8 Integration pada source yang sama.
+
 ## 2026-12-09 - COYABAG melengkapi pengujian sandbox J&T dari Madiun
 
 **CONFIRMED / SANDBOX_VERIFIED / AWAITING_JNT_REVIEW / IMPLEMENTED_NOT_DEPLOYED.** Dua belas skenario test case J&T lulus dengan respons sandbox aktual dari origin Taman–Kota Madiun, meliputi empat tujuan order, prepaid tanpa asuransi/COD, penolakan orderid duplikat, tracking valid/tidak valid, dua cek tarif dan pembatalan. Kasus 2/4 tidak berlaku sesuai scope yang dikonfirmasi Andreas; kasus 8/12 ditunda atas instruksi Andreas dan belum dianggap lulus atau mendapat waiver J&T. Enam order sintetis dibuat dan seluruhnya dibatalkan setelah tes. Source adapter aplikasi `aa7b3f2ad1080907137346533dc0187e8409fc1f`; laporan source `0260e8575b60d005d799898533e8a737796bb9d3` pada branch `codex/coyabag-jnt-account-contract`. Dokumen hasil sudah diisi dan belum dikirim ke J&T. Akses production tetap menunggu verifikasi vendor.
