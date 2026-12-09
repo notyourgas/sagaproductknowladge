@@ -1,5 +1,11 @@
 # Saga Product Knowledge Changelog
 
+## 2026-12-09 - SagaPOS: pemulihan Bad Gateway dan siklus database
+
+**CONFIRMED / INCIDENT_RECOVERED / PRODUCTION_MAINTENANCE_APPLIED.** Bad Gateway pada 9 Desember disebabkan aplikasi SagaPOS ikut berhenti saat pemeliharaan otomatis database dan tidak dimulai kembali ketika database kembali. Aplikasi dipulihkan pada source tetap `ccc4f5d0c76815c91b6f524db406fcaf1aaea301`; rollback tetap `a47661f847bab9b46742bd2538e026bcd99dbef2`. Maintenance source `709289f49c4a118bc54e4a408f0b41f35ce9d213` memasang propagasi restart dan dependency start khusus cluster SagaPOS. Empat tes systemd disposable lulus; penerapan konfigurasi mempertahankan identitas proses aplikasi/database dan tidak mengubah transaksi, nota, pembayaran atau credential.
+
+Health ready=true, Kasir/layanan printer HTTP 200, serta jalur login Kiosk tersedia; ini bukan checkout atau UAT printer fisik. Monitor keseluruhan masih OPEN karena backup sekitar 121 jam melebihi 48 jam dan disk 85% melampaui batas media kurang dari 85%. Pemeliharaan backup/kapasitas tetap terpisah; backup/data bisnis dipertahankan. Sumber: Andreas, journal, tes systemd, source dan verifikasi produksi. Rincian: `products/sagaops/PRODUCT.md`, `DOSSIER.md`, `CHANGELOG.md`.
+
 ## 2026-12-05 - SagaPOS: pesan sambung ulang printer dibuat tenang
 
 **CONFIRMED / PRODUCTION_DEPLOYED / PRODUCTION_ACTIVATED.** Source `ccc4f5d0c76815c91b6f524db406fcaf1aaea301` aktif, rollback `a47661f847bab9b46742bd2538e026bcd99dbef2`. Gangguan server printer singkat tidak menampilkan banner selama 30 detik; gangguan menetap mendapat satu pesan stabil dengan rincian retry di panel tertutup. Pemeriksaan antrean yang sukses mengakhiri episode, bukan sekadar stream tersambung. USB/izin/hasil kertas belum pasti dan kegagalan aksi eksplisit tetap langsung terlihat. Format nota, consumer/outbox, transaksi dan pembayaran dipertahankan.

@@ -1,5 +1,9 @@
 # Gaps dan Keputusan Founder
 
+## 2026-12-09 - SagaPOS: pemulihan Bad Gateway dan siklus database
+
+**CONFIRMED.** Insiden aplikasi berhenti sesudah pemeliharaan database dipulihkan dan hubungan start/restart diperbaiki melalui maintenance `709289f49c4a118bc54e4a408f0b41f35ce9d213`; source aplikasi tetap `ccc4f5d0c76815c91b6f524db406fcaf1aaea301`. Empat tes systemd native lulus dan konfigurasi efektif terverifikasi tanpa restart database production. Health/Kasir/layanan printer pulih; Kiosk anonim mengikuti login. Checkout terautentikasi dan cetak fisik tidak diuji. Gap monitor penuh tetap OPEN: umur backup sekitar 121 jam melampaui 48 jam dan disk 85% perlu kembali di bawah 85%. Tidak menghapus cadangan, histori atau data bisnis sebagai bagian pemulihan ini.
+
 ## 2026-12-05 - SagaPOS: pesan sambung ulang printer dibuat tenang
 
 **CONFIRMED.** Source `ccc4f5d0c76815c91b6f524db406fcaf1aaea301` sudah aktif dan terverifikasi. Banner koneksi sementara diganti jeda 30 detik serta satu warning stabil untuk gangguan menetap; status USB, izin dan hasil belum pasti tetap eksplisit. Linux 109/109, rehearsal, monitor, aset dan Owner lulus. Log 5 Desember menunjukkan browser printer kembali berkomunikasi setelah indeks antrean sebelumnya, sehingga gap belum ada permintaan browser pasca-maintenance ditutup. Konfirmasi fisik Chromebook untuk UI baru, jaringan outlet, dan penerimaan hardware tetap terpisah; tidak membuat atau mengulang transaksi untuk verifikasi.

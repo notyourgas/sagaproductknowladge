@@ -1,5 +1,15 @@
 # SagaOPS Product Knowledge
 
+## 2026-12-09 - SagaPOS: pemulihan Bad Gateway dan siklus database
+
+**CONFIRMED / INCIDENT_RECOVERED / PRODUCTION_MAINTENANCE_APPLIED.** Pemeliharaan paket otomatis pada 9 Desember menghentikan cluster PostgreSQL dan aplikasi SagaPOS yang bergantung padanya. Database kembali aktif, tetapi hubungan Requires saja tidak memulai ulang aplikasi yang sebelumnya ikut dihentikan; Restart=on-failure tidak menangani penghentian yang diminta systemd. Akibatnya upstream aplikasi tidak berjalan dan pengguna menerima Bad Gateway. Aplikasi aktif yang sama dipulihkan dengan start terjaga kedua release lock, tanpa mengganti rilis atau memulihkan database di atas production.
+
+Maintenance source `709289f49c4a118bc54e4a408f0b41f35ce9d213` menambahkan PartOf untuk propagasi restart dan WantedBy cluster khusus SagaPOS untuk memulai kembali aplikasi setelah database kembali. Konfigurasi dipasang sebagai drop-in dan link dependency yang ditinjau; daemon-reload/enable tidak me-restart proses aplikasi maupun database. Empat pemeriksaan systemd native pada layanan disposable lulus: restart database, stop/start database, penghentian aplikasi eksplisit, dan isolasi restart aplikasi dari database. Fixture dibersihkan; tidak ada hosted CI aplikasi atau build di VPS production.
+
+Source aplikasi tetap `ccc4f5d0c76815c91b6f524db406fcaf1aaea301`, rollback `a47661f847bab9b46742bd2538e026bcd99dbef2`. Public health ready=true, Kasir dan layanan printer HTTP 200. Permintaan Kiosk tanpa sesi mengikuti jalur login dashboard yang tersedia; pemeriksaan ini tidak mengklaim checkout Kiosk terautentikasi atau cetak fisik. Tidak membuat transaksi production, mengubah transaksi, layout nota, konfigurasi pembayaran atau credential.
+
+**OPEN / MAINTENANCE_REQUIRED.** Monitor penuh belum lulus: cadangan terenkripsi terbaru berumur sekitar 121 jam, melewati batas 48 jam; penggunaan disk 85% juga melewati batas monitor media yang harus kurang dari 85%. Ini pekerjaan pemeliharaan terpisah dari insiden upstream berhenti; jangan mengklaim seluruh monitor hijau atau produk business-ready. Tidak menghapus backup maupun data bisnis untuk menutup indikator. Sumber: laporan Andreas, journal systemd/pemeliharaan paket, empat tes native, konfigurasi efektif dan pemeriksaan HTTP baca-saja.
+
 ## 2026-12-05 - SagaPOS: pesan sambung ulang printer dibuat tenang
 
 **CONFIRMED / PRODUCTION_DEPLOYED / PRODUCTION_ACTIVATED.** Source `ccc4f5d0c76815c91b6f524db406fcaf1aaea301` menggantikan `a47661f847bab9b46742bd2538e026bcd99dbef2`, yang menjadi rollback. Sebelumnya setiap percobaan sambung ulang mengubah banner utama dan rincian retry terlihat di halaman staf. Kini gangguan server singkat ditangani tanpa banner selama 30 detik, dengan ruang pesan tetap agar layout tidak meloncat. Gangguan berkelanjutan menampilkan satu pesan stabil; rincian percobaan tersedia di panel koneksi tertutup. Indikator kesiapan tetap mengikuti status aktual.
