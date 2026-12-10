@@ -1,5 +1,9 @@
 # Gaps dan Keputusan Founder
 
+## 2026-12-10 - Uji create dan cancel J&T production berhasil
+
+**CONFIRMED.** Gap create/cancel API J&T production ditutup oleh satu kiriman sintetis yang memperoleh AWB lalu dikonfirmasi batal pada referensi yang sama. Tracking AWB uji belum tersedia saat dua pemeriksaan; tidak dianggap tracking PASS. OPEN: pilot paket fisik/dropoff/delivery, tracking AWB yang tersedia, alur operator end-to-end dan kasus perubahan berat/cancel setelah pickup. COD/asuransi tetap tidak diaktifkan. Seller identity/legal-tax serta batas layanan final tetap residual. Runtime source `4f13f6af60a547eb60e8db273e15c10dd9fb7657`, readiness 45/45; BUSINESS_READY=false.
+
 ## 2026-12-10 - COYABAG mengaktifkan J&T production dari Kartoharjo Madiun
 
 **CONFIRMED.** Deployment kandidat, import mapping, penyimpanan secret terenkripsi dan aktivasi J&T pada aplikasi live ditutup oleh release `20261210-4f13f6a` / source `4f13f6af60a547eb60e8db273e15c10dd9fb7657`. Gudang production adalah Kartoharjo–Kota Madiun sesuai pilihan Andreas. Ongkir publik, konfigurasi order/tracking dan checkout aktif terverifikasi. OPEN: pilot paket fisik prepaid, create/cancel production serta tracking AWB nyata. Kasus 8/12 masih ditunda dan belum dianggap PASS. COD/asuransi tidak dibuka; pengiriman otomatis tetap mengikuti review/aksi operator. BUSINESS_READY=false; residual legal seller dan batas shipping operasional tetap perlu penutupan.
@@ -7758,8 +7762,10 @@ GAP-004, bukan gap implementasi warna komponen.
   `20261210-4f13f6a`, rollback `20260917-a386c42`. J&T EZ production,
   7.285 mapping, origin Kartoharjo–Kota Madiun, encrypted credential dan
   checkout aktif terverifikasi. Gap deploy/mapping/aktivasi ditutup.
-- `NEEDS CONFIRMATION`: pilot paket fisik, create/cancel production,
-  tracking AWB nyata, SLA/rate limit final dan scope operasional terverifikasi.
+- `CONFIRMED`: satu create/cancel API production lulus dengan AWB dan
+  referensi yang sama; kiriman uji selesai dibatalkan.
+- `NEEDS CONFIRMATION`: pilot fisik dan alur operator end-to-end, tracking
+  AWB nyata yang tersedia, SLA/rate limit final dan scope operasional.
   Kasus 8/12 tetap ditunda; COD/asuransi tidak dibuka. Seller identity/legal-tax
   dan batas shipping final tetap residual bisnis. BUSINESS_READY=false.
 

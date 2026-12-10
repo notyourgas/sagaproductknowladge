@@ -1,5 +1,9 @@
 # COYABAG Product Knowledge
 
+## 2026-12-10 - Uji create dan cancel J&T production berhasil
+
+**CONFIRMED / PRODUCTION_CREATE_CANCEL_VERIFIED / PRODUCTION_ACTIVATED; BUSINESS_READY=false.** Atas instruksi Andreas, adapter live COYABAG membuat satu kiriman API sintetis di J&T production dan langsung membatalkannya sebelum dropoff. Create mengembalikan HTTP 200, status Sukses serta AWB; cancel mengembalikan HTTP 200 dan Sukses untuk referensi order yang sama. Hanya satu request create dan satu cancel dikirim. Origin dan tujuan menggunakan gudang COYABAG sendiri di Kartoharjo–Kota Madiun, prepaid EZ/dropoff tanpa COD/asuransi. Payload memakai model transient di memori dan factory/client aplikasi yang sedang aktif; tidak membuat pesanan belanja customer atau row shipment operasional pada database COYABAG, tidak mengubah inventory/pembayaran dan tidak meminta pickup. Tracking AWB uji belum tersedia saat diperiksa sebelum maupun sesudah cancel; kelulusan pembatalan berasal dari respons cancel vendor yang cocok, bukan riwayat tracking. Runtime tetap release `20261210-4f13f6a`, source `4f13f6af60a547eb60e8db273e15c10dd9fb7657`; health, dua worker dan readiness 45/45 tetap lulus. Pilot paket fisik, tracking AWB nyata yang tersedia, alur operator end-to-end serta kasus 8/12 masih terbuka.
+
 ## 2026-12-10 - COYABAG mengaktifkan J&T production dari Kartoharjo Madiun
 
 **CONFIRMED / CI_VERIFIED / PRODUCTION_DEPLOYED / PRODUCTION_ACTIVATED / COMMERCE_ACTIVE; BUSINESS_READY=false.** Storefront, API dan admin kini memakai immutable release `20261210-4f13f6a`, source `4f13f6af60a547eb60e8db273e15c10dd9fb7657` pada branch `codex/coyabag-jnt-account-contract`. J&T EZ menjadi sumber ongkir checkout serta provider order/tracking; delapan field credential tersimpan terenkripsi pada AdminSettings live. Sebanyak 7.285 area resmi versi `mapped-20261123` aktif, mencakup 38 provinsi dan 514 kota/kabupaten. Andreas memilih gudang live Kartoharjo–Kota Madiun untuk production, menggantikan origin Taman khusus pengujian; kode origin `MDN / MDN001`, origin tarif `MADIUN`. Scope tetap prepaid tanpa COD/asuransi, dengan dropoff. Pencarian tujuan bertanda tangan dan dua cek ongkir melalui API publik berhasil memakai J&T; tracking negatif menolak referensi sintetis tidak valid. Tidak ada order, AWB, create/cancel shipment production atau pembayaran nyata dibuat saat verifikasi. Readiness software 45/45 dan checkout aktif; uji paket fisik, create/cancel production dan tracking paket nyata masih pending. Rollback dipertahankan pada release `20260917-a386c42`, source `a386c427090fe882d884a1da495249613061196b`.
@@ -174,8 +178,9 @@ COMMERCE_ACTIVE / READY_FOR_PUBLIC_ORDERS`. Business readiness:
   Scope prepaid/dropoff tanpa COD/asuransi. Credential tersimpan terenkripsi.
 - Dua probe ongkir API publik dan tracking negatif lulus. Tampilan J&T dan
   total ongkir diperiksa di checkout desktop/mobile tanpa membuat pesanan.
-  Create/cancel production, tracking AWB nyata dan pilot paket fisik tetap
-  pending; kasus perubahan berat dan cancel setelah pickup tetap ditunda.
+  Uji satu create/cancel API production sintetis kini lulus dengan referensi
+  sama dan AWB diterima. Tracking AWB uji belum tersedia. Alur operator
+  end-to-end dan paket fisik masih pending; kasus 8/12 tetap ditunda.
 - Soft Gallery Wave 1-6 aktif pada storefront. Katalog memakai komposisi editorial
   yang responsif, filter drawer mobile, Quick View, dan status stok per warna.
   Quick View membaca label stok dari selection server-authoritative sehingga
@@ -1199,7 +1204,8 @@ COMMERCE_ACTIVE / READY_FOR_PUBLIC_ORDERS`. Business readiness:
   auditable tanpa mengubah stok atau mengubah payment menjadi berhasil.
 - J&T EZ production aktif untuk mapping 7.285 area, dengan tarif yang
   dikonfirmasi provider. Scope prepaid/dropoff tanpa COD/asuransi; pilot paket
-  fisik, create/cancel production dan tracking paket nyata masih pending.
+  fisik dan tracking paket nyata masih pending. Create/cancel API production
+  sudah terverifikasi melalui satu kiriman sintetis yang dibatalkan.
   Mapping nasional bukan jaminan coverage atau SLA semua tujuan.
 - Seller identity, legal/tax, serta batas layanan pengiriman perlu disahkan
   sebagai informasi bisnis final sebelum status dinaikkan menjadi

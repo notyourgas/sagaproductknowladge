@@ -1,5 +1,11 @@
 # COYABAG Dossier
 
+## 2026-12-10 - Uji create dan cancel J&T production berhasil
+
+**CONFIRMED / PRODUCTION_CREATE_CANCEL_VERIFIED / PRODUCTION_ACTIVATED; BUSINESS_READY=false.** Atas instruksi Andreas, adapter live COYABAG membuat satu kiriman API sintetis di J&T production dan langsung membatalkannya sebelum dropoff. Create mengembalikan HTTP 200, status Sukses serta AWB; cancel mengembalikan HTTP 200 dan Sukses untuk referensi order yang sama. Hanya satu request create dan satu cancel dikirim. Origin dan tujuan menggunakan gudang COYABAG sendiri di Kartoharjo–Kota Madiun, prepaid EZ/dropoff tanpa COD/asuransi. Payload memakai model transient di memori dan factory/client aplikasi yang sedang aktif; tidak membuat pesanan belanja customer atau row shipment operasional pada database COYABAG, tidak mengubah inventory/pembayaran dan tidak meminta pickup. Tracking AWB uji belum tersedia saat diperiksa sebelum maupun sesudah cancel; kelulusan pembatalan berasal dari respons cancel vendor yang cocok, bukan riwayat tracking. Runtime tetap release `20261210-4f13f6a`, source `4f13f6af60a547eb60e8db273e15c10dd9fb7657`; health, dua worker dan readiness 45/45 tetap lulus. Pilot paket fisik, tracking AWB nyata yang tersedia, alur operator end-to-end serta kasus 8/12 masih terbuka.
+
+Pengujian memakai `JntDeliveryPayloadFactory`, `JntDeliveryClient` dan credential AdminSettings live terenkripsi. Pengirim memakai data gudang existing; penerima diberi label API TEST dengan alamat/kontak gudang yang sama. Journal terenkripsi ditulis sebelum request create; replay create ditolak setelah attempt pertama dan cancel menargetkan referensi yang sama. Middleware membatasi endpoint resmi, satu create, satu cancel dan tracking hanya untuk AWB uji ini; query SQL mutation diblokir pada proses probe. Verifikasi terpisah memeriksa business-level Sukses, AWB dan kecocokan referensi create/cancel. Identifier, kontak, credential dan raw response tetap restricted. Ini menguji kontrak API production, bukan transaksi customer atau bukti admin fulfillment/packing/pengantaran fisik.
+
 ## 2026-12-10 - COYABAG mengaktifkan J&T production dari Kartoharjo Madiun
 
 **CONFIRMED / CI_VERIFIED / PRODUCTION_DEPLOYED / PRODUCTION_ACTIVATED / COMMERCE_ACTIVE; BUSINESS_READY=false.** Storefront, API dan admin kini memakai immutable release `20261210-4f13f6a`, source `4f13f6af60a547eb60e8db273e15c10dd9fb7657` pada branch `codex/coyabag-jnt-account-contract`. J&T EZ menjadi sumber ongkir checkout serta provider order/tracking; delapan field credential tersimpan terenkripsi pada AdminSettings live. Sebanyak 7.285 area resmi versi `mapped-20261123` aktif, mencakup 38 provinsi dan 514 kota/kabupaten. Andreas memilih gudang live Kartoharjo–Kota Madiun untuk production, menggantikan origin Taman khusus pengujian; kode origin `MDN / MDN001`, origin tarif `MADIUN`. Scope tetap prepaid tanpa COD/asuransi, dengan dropoff. Pencarian tujuan bertanda tangan dan dua cek ongkir melalui API publik berhasil memakai J&T; tracking negatif menolak referensi sintetis tidak valid. Tidak ada order, AWB, create/cancel shipment production atau pembayaran nyata dibuat saat verifikasi. Readiness software 45/45 dan checkout aktif; uji paket fisik, create/cancel production dan tracking paket nyata masih pending. Rollback dipertahankan pada release `20260917-a386c42`, source `a386c427090fe882d884a1da495249613061196b`.
@@ -1315,9 +1321,10 @@ release `20260824-94a54b4`. Ini tidak mengaktifkan checkout atau provider.
 
 Per 10 Desember 2026 readiness software `45/45`, `ready=true`, dan checkout
 `COMMERCE_ACTIVE` pada release `20261210-4f13f6a`. J&T EZ production memakai
-origin Kartoharjo–Kota Madiun dan mapping 7.285 area. Pilot paket fisik,
-create/cancel production serta tracking AWB nyata belum dilakukan; acceptance
-software dan sandbox tidak menggantikannya. Seller identity/legal-tax serta
+origin Kartoharjo–Kota Madiun dan mapping 7.285 area. Satu create/cancel API
+production sintetis telah lulus. Tracking AWB uji belum tersedia; pilot fisik
+dan alur operator end-to-end masih pending. Bukti API tidak menggantikan
+physical UAT. Seller identity/legal-tax serta
 batas layanan final tetap residual; `BUSINESS_READY=false`.
 
 ## KPI dan success metrics
