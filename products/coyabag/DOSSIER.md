@@ -1,5 +1,11 @@
 # COYABAG Dossier
 
+## 2026-12-10 - Tracking resi uji J&T production mengonfirmasi pembatalan
+
+**CONFIRMED / PRODUCTION_TRACKING_CREATED_CANCELLED_VERIFIED / PRODUCTION_ACTIVATED; BUSINESS_READY=false.** Pemeriksaan ulang pukul 18.08 WIB terhadap AWB sintetis yang sama kini menerima riwayat tracking production. Dua event terbaca: resi dibuat pukul 17.41.06 WIB dan pengiriman dibatalkan di J&T pukul 17.41.07 WIB. Dengan demikian pembatalan terkonfirmasi melalui respons cancel API sebelumnya serta riwayat tracking vendor. Satu request tracking dikirim; tidak ada create/cancel ulang, pickup atau mutasi data bisnis. Runtime tetap `20261210-4f13f6a`, source `4f13f6af60a547eb60e8db273e15c10dd9fb7657`. Bukti ini terbatas pada event created/cancelled untuk kiriman API uji prepaid/dropoff; pilot paket fisik, alur operator end-to-end, tracking perjalanan/delivery dan kasus 8/12 tetap terbuka. Waktu pemeriksaan tidak dipakai sebagai ukuran pasti keterlambatan propagasi tracking.
+
+Pemeriksaan memakai JntTrackingClient runtime live dengan AWB dari journal terenkripsi pengujian sebelumnya. HTTP 200, AWB cocok dan response mapper menerima kedua event; event pembatalan dikenali dari pesan normalisasi Pengiriman dibatalkan di J&T. Status internal exception merupakan kategori normalisasi event pembatalan pada adapter, bukan bukti request tracking gagal. Nomor resi, referensi, kontak, credential dan raw response tetap restricted.
+
 ## 2026-12-10 - Uji create dan cancel J&T production berhasil
 
 **CONFIRMED / PRODUCTION_CREATE_CANCEL_VERIFIED / PRODUCTION_ACTIVATED; BUSINESS_READY=false.** Atas instruksi Andreas, adapter live COYABAG membuat satu kiriman API sintetis di J&T production dan langsung membatalkannya sebelum dropoff. Create mengembalikan HTTP 200, status Sukses serta AWB; cancel mengembalikan HTTP 200 dan Sukses untuk referensi order yang sama. Hanya satu request create dan satu cancel dikirim. Origin dan tujuan menggunakan gudang COYABAG sendiri di Kartoharjo–Kota Madiun, prepaid EZ/dropoff tanpa COD/asuransi. Payload memakai model transient di memori dan factory/client aplikasi yang sedang aktif; tidak membuat pesanan belanja customer atau row shipment operasional pada database COYABAG, tidak mengubah inventory/pembayaran dan tidak meminta pickup. Tracking AWB uji belum tersedia saat diperiksa sebelum maupun sesudah cancel; kelulusan pembatalan berasal dari respons cancel vendor yang cocok, bukan riwayat tracking. Runtime tetap release `20261210-4f13f6a`, source `4f13f6af60a547eb60e8db273e15c10dd9fb7657`; health, dua worker dan readiness 45/45 tetap lulus. Pilot paket fisik, tracking AWB nyata yang tersedia, alur operator end-to-end serta kasus 8/12 masih terbuka.
@@ -1322,8 +1328,9 @@ release `20260824-94a54b4`. Ini tidak mengaktifkan checkout atau provider.
 Per 10 Desember 2026 readiness software `45/45`, `ready=true`, dan checkout
 `COMMERCE_ACTIVE` pada release `20261210-4f13f6a`. J&T EZ production memakai
 origin Kartoharjo–Kota Madiun dan mapping 7.285 area. Satu create/cancel API
-production sintetis telah lulus. Tracking AWB uji belum tersedia; pilot fisik
-dan alur operator end-to-end masih pending. Bukti API tidak menggantikan
+production sintetis telah lulus. Tracking AWB uji mengonfirmasi created dan
+cancelled; pilot fisik dan alur operator end-to-end masih pending. Bukti API
+tidak menggantikan
 physical UAT. Seller identity/legal-tax serta
 batas layanan final tetap residual; `BUSINESS_READY=false`.
 

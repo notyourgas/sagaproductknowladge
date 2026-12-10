@@ -1,5 +1,9 @@
 # COYABAG Product Knowledge
 
+## 2026-12-10 - Tracking resi uji J&T production mengonfirmasi pembatalan
+
+**CONFIRMED / PRODUCTION_TRACKING_CREATED_CANCELLED_VERIFIED / PRODUCTION_ACTIVATED; BUSINESS_READY=false.** Pemeriksaan ulang pukul 18.08 WIB terhadap AWB sintetis yang sama kini menerima riwayat tracking production. Dua event terbaca: resi dibuat pukul 17.41.06 WIB dan pengiriman dibatalkan di J&T pukul 17.41.07 WIB. Dengan demikian pembatalan terkonfirmasi melalui respons cancel API sebelumnya serta riwayat tracking vendor. Satu request tracking dikirim; tidak ada create/cancel ulang, pickup atau mutasi data bisnis. Runtime tetap `20261210-4f13f6a`, source `4f13f6af60a547eb60e8db273e15c10dd9fb7657`. Bukti ini terbatas pada event created/cancelled untuk kiriman API uji prepaid/dropoff; pilot paket fisik, alur operator end-to-end, tracking perjalanan/delivery dan kasus 8/12 tetap terbuka. Waktu pemeriksaan tidak dipakai sebagai ukuran pasti keterlambatan propagasi tracking.
+
 ## 2026-12-10 - Uji create dan cancel J&T production berhasil
 
 **CONFIRMED / PRODUCTION_CREATE_CANCEL_VERIFIED / PRODUCTION_ACTIVATED; BUSINESS_READY=false.** Atas instruksi Andreas, adapter live COYABAG membuat satu kiriman API sintetis di J&T production dan langsung membatalkannya sebelum dropoff. Create mengembalikan HTTP 200, status Sukses serta AWB; cancel mengembalikan HTTP 200 dan Sukses untuk referensi order yang sama. Hanya satu request create dan satu cancel dikirim. Origin dan tujuan menggunakan gudang COYABAG sendiri di Kartoharjo–Kota Madiun, prepaid EZ/dropoff tanpa COD/asuransi. Payload memakai model transient di memori dan factory/client aplikasi yang sedang aktif; tidak membuat pesanan belanja customer atau row shipment operasional pada database COYABAG, tidak mengubah inventory/pembayaran dan tidak meminta pickup. Tracking AWB uji belum tersedia saat diperiksa sebelum maupun sesudah cancel; kelulusan pembatalan berasal dari respons cancel vendor yang cocok, bukan riwayat tracking. Runtime tetap release `20261210-4f13f6a`, source `4f13f6af60a547eb60e8db273e15c10dd9fb7657`; health, dua worker dan readiness 45/45 tetap lulus. Pilot paket fisik, tracking AWB nyata yang tersedia, alur operator end-to-end serta kasus 8/12 masih terbuka.
@@ -179,8 +183,9 @@ COMMERCE_ACTIVE / READY_FOR_PUBLIC_ORDERS`. Business readiness:
 - Dua probe ongkir API publik dan tracking negatif lulus. Tampilan J&T dan
   total ongkir diperiksa di checkout desktop/mobile tanpa membuat pesanan.
   Uji satu create/cancel API production sintetis kini lulus dengan referensi
-  sama dan AWB diterima. Tracking AWB uji belum tersedia. Alur operator
-  end-to-end dan paket fisik masih pending; kasus 8/12 tetap ditunda.
+  sama dan AWB diterima. Tracking AWB uji kini mengonfirmasi event created
+  dan cancelled. Alur operator end-to-end dan paket fisik masih pending;
+  kasus 8/12 tetap ditunda.
 - Soft Gallery Wave 1-6 aktif pada storefront. Katalog memakai komposisi editorial
   yang responsif, filter drawer mobile, Quick View, dan status stok per warna.
   Quick View membaca label stok dari selection server-authoritative sehingga
@@ -1204,8 +1209,8 @@ COMMERCE_ACTIVE / READY_FOR_PUBLIC_ORDERS`. Business readiness:
   auditable tanpa mengubah stok atau mengubah payment menjadi berhasil.
 - J&T EZ production aktif untuk mapping 7.285 area, dengan tarif yang
   dikonfirmasi provider. Scope prepaid/dropoff tanpa COD/asuransi; pilot paket
-  fisik dan tracking paket nyata masih pending. Create/cancel API production
-  sudah terverifikasi melalui satu kiriman sintetis yang dibatalkan.
+  fisik serta tracking perjalanan/delivery masih pending. Create/cancel API
+  dan tracking created/cancelled sudah terverifikasi untuk kiriman sintetis.
   Mapping nasional bukan jaminan coverage atau SLA semua tujuan.
 - Seller identity, legal/tax, serta batas layanan pengiriman perlu disahkan
   sebagai informasi bisnis final sebelum status dinaikkan menjadi

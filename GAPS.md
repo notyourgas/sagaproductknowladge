@@ -1,5 +1,9 @@
 # Gaps dan Keputusan Founder
 
+## 2026-12-10 - Tracking resi uji J&T production mengonfirmasi pembatalan
+
+**CONFIRMED.** Gap ketersediaan tracking AWB uji ditutup: pemeriksaan 18.08 WIB menerima event created dan cancelled pada resi yang sama. Pembatalan kini cocok pada cancel API dan tracking production. OPEN: pilot paket fisik/dropoff/delivery, alur operator end-to-end, tracking perjalanan paket serta kasus perubahan berat dan cancel setelah pickup. COD/asuransi tetap tidak dibuka; seller/legal-tax serta batas layanan final tetap residual. BUSINESS_READY=false.
+
 ## 2026-12-10 - Uji create dan cancel J&T production berhasil
 
 **CONFIRMED.** Gap create/cancel API J&T production ditutup oleh satu kiriman sintetis yang memperoleh AWB lalu dikonfirmasi batal pada referensi yang sama. Tracking AWB uji belum tersedia saat dua pemeriksaan; tidak dianggap tracking PASS. OPEN: pilot paket fisik/dropoff/delivery, tracking AWB yang tersedia, alur operator end-to-end dan kasus perubahan berat/cancel setelah pickup. COD/asuransi tetap tidak diaktifkan. Seller identity/legal-tax serta batas layanan final tetap residual. Runtime source `4f13f6af60a547eb60e8db273e15c10dd9fb7657`, readiness 45/45; BUSINESS_READY=false.
@@ -7763,9 +7767,9 @@ GAP-004, bukan gap implementasi warna komponen.
   7.285 mapping, origin Kartoharjo–Kota Madiun, encrypted credential dan
   checkout aktif terverifikasi. Gap deploy/mapping/aktivasi ditutup.
 - `CONFIRMED`: satu create/cancel API production lulus dengan AWB dan
-  referensi yang sama; kiriman uji selesai dibatalkan.
+  referensi yang sama; tracking AWB uji kini mengonfirmasi created/cancelled.
 - `NEEDS CONFIRMATION`: pilot fisik dan alur operator end-to-end, tracking
-  AWB nyata yang tersedia, SLA/rate limit final dan scope operasional.
+  perjalanan/delivery paket, SLA/rate limit final dan scope operasional.
   Kasus 8/12 tetap ditunda; COD/asuransi tidak dibuka. Seller identity/legal-tax
   dan batas shipping final tetap residual bisnis. BUSINESS_READY=false.
 
