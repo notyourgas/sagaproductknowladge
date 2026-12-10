@@ -1,5 +1,9 @@
 # Saga Product — Master Knowledge for ChatGPT
 
+## 2026-12-10 - COYABAG mengaktifkan J&T production dari Kartoharjo Madiun
+
+**CONFIRMED / CI_VERIFIED / PRODUCTION_DEPLOYED / PRODUCTION_ACTIVATED / COMMERCE_ACTIVE; BUSINESS_READY=false.** Storefront, API dan admin kini memakai immutable release `20261210-4f13f6a`, source `4f13f6af60a547eb60e8db273e15c10dd9fb7657` pada branch `codex/coyabag-jnt-account-contract`. J&T EZ menjadi sumber ongkir checkout serta provider order/tracking; delapan field credential tersimpan terenkripsi pada AdminSettings live. Sebanyak 7.285 area resmi versi `mapped-20261123` aktif, mencakup 38 provinsi dan 514 kota/kabupaten. Andreas memilih gudang live Kartoharjo–Kota Madiun untuk production, menggantikan origin Taman khusus pengujian; kode origin `MDN / MDN001`, origin tarif `MADIUN`. Scope tetap prepaid tanpa COD/asuransi, dengan dropoff. Pencarian tujuan bertanda tangan dan dua cek ongkir melalui API publik berhasil memakai J&T; tracking negatif menolak referensi sintetis tidak valid. Tidak ada order, AWB, create/cancel shipment production atau pembayaran nyata dibuat saat verifikasi. Readiness software 45/45 dan checkout aktif; uji paket fisik, create/cancel production dan tracking paket nyata masih pending. Rollback dipertahankan pada release `20260917-a386c42`, source `a386c427090fe882d884a1da495249613061196b`.
+
 ## 2026-12-09 - COYABAG memverifikasi akses production J&T
 
 **CONFIRMED / PRODUCTION_ACCESS_VERIFIED_READ_ONLY / LOCAL_VALIDATED / CI_VERIFIED / IMPLEMENTED_NOT_DEPLOYED.** J&T menyatakan pengisian test case sesuai dan membuka akses production pada 9 Desember. Menu Production Credentials serta endpoint resmi diverifikasi pada portal terautentikasi. Delapan nilai credential disimpan sebagai hidden fields di item Bitwarden tersendiri dan lolos readback. Adapter COYABAG menerima dua tarif production dari Madiun dan penolakan satu referensi tracking sintetis tidak valid. Tidak ada create/cancel production atau pembacaan AWB customer nyata. Source `4f13f6af60a547eb60e8db273e15c10dd9fb7657`, branch `codex/coyabag-jnt-account-contract`, memisahkan base URL cancel dari order dan memperbarui empat paket backend. Audit dependensi turun dari 28 advisori menjadi nol; 719 tes backend lulus, satu dilewati, dengan 6.641 assertion. Storefront/backend live tetap release `20260917-a386c42`; provider J&T aplikasi belum diaktifkan.
@@ -17822,8 +17826,9 @@ pernah dilaporkan. Pricing final belum dikunci.
 
 Ecommerce tas streetwear dengan storefront React/Vite dan backend
 Laravel/Inertia. Storefront, API, dan admin live. Payment gateway terhubung;
-pengiriman memakai tarif manual sesuai wilayah yang ditampilkan saat checkout
-dan bukan klaim coverage nasional. Customer care resmi adalah DM Instagram
+pengiriman memakai J&T EZ production dari Kartoharjo–Kota Madiun sesuai mapping
+aktif dan tarif provider. Pilot fisik masih pending; ini bukan jaminan SLA
+seluruh area. Customer care resmi adalah DM Instagram
 `@coyabag` pada hari kerja 09.00-17.00 WIB; ekspektasi publiknya adalah DM
 dibalas pada jam kerja.
 

@@ -1,5 +1,9 @@
 # COYABAG Product Knowledge
 
+## 2026-12-10 - COYABAG mengaktifkan J&T production dari Kartoharjo Madiun
+
+**CONFIRMED / CI_VERIFIED / PRODUCTION_DEPLOYED / PRODUCTION_ACTIVATED / COMMERCE_ACTIVE; BUSINESS_READY=false.** Storefront, API dan admin kini memakai immutable release `20261210-4f13f6a`, source `4f13f6af60a547eb60e8db273e15c10dd9fb7657` pada branch `codex/coyabag-jnt-account-contract`. J&T EZ menjadi sumber ongkir checkout serta provider order/tracking; delapan field credential tersimpan terenkripsi pada AdminSettings live. Sebanyak 7.285 area resmi versi `mapped-20261123` aktif, mencakup 38 provinsi dan 514 kota/kabupaten. Andreas memilih gudang live Kartoharjo–Kota Madiun untuk production, menggantikan origin Taman khusus pengujian; kode origin `MDN / MDN001`, origin tarif `MADIUN`. Scope tetap prepaid tanpa COD/asuransi, dengan dropoff. Pencarian tujuan bertanda tangan dan dua cek ongkir melalui API publik berhasil memakai J&T; tracking negatif menolak referensi sintetis tidak valid. Tidak ada order, AWB, create/cancel shipment production atau pembayaran nyata dibuat saat verifikasi. Readiness software 45/45 dan checkout aktif; uji paket fisik, create/cancel production dan tracking paket nyata masih pending. Rollback dipertahankan pada release `20260917-a386c42`, source `a386c427090fe882d884a1da495249613061196b`.
+
 ## 2026-12-09 - COYABAG memverifikasi akses production J&T
 
 **CONFIRMED / PRODUCTION_ACCESS_VERIFIED_READ_ONLY / LOCAL_VALIDATED / CI_VERIFIED / IMPLEMENTED_NOT_DEPLOYED.** J&T menyatakan pengisian test case sesuai dan membuka akses production pada 9 Desember. Menu Production Credentials serta endpoint resmi diverifikasi pada portal terautentikasi. Delapan nilai credential disimpan sebagai hidden fields di item Bitwarden tersendiri dan lolos readback. Adapter COYABAG menerima dua tarif production dari Madiun dan penolakan satu referensi tracking sintetis tidak valid. Tidak ada create/cancel production atau pembacaan AWB customer nyata. Source `4f13f6af60a547eb60e8db273e15c10dd9fb7657`, branch `codex/coyabag-jnt-account-contract`, memisahkan base URL cancel dari order dan memperbarui empat paket backend. Audit dependensi turun dari 28 advisori menjadi nol; 719 tes backend lulus, satu dilewati, dengan 6.641 assertion. Storefront/backend live tetap release `20260917-a386c42`; provider J&T aplikasi belum diaktifkan.
@@ -76,8 +80,9 @@ berada di [GAPS](../../GAPS.md#coyabag).
 Storefront, API, admin, dan checkout publik live. Release 16 September 2026
 menetapkan DM Instagram `@coyabag` sebagai customer care resmi dengan jam
 layanan hari kerja 09.00-17.00 WIB dan ekspektasi balasan pada jam kerja.
-Pengiriman tetap memakai tarif manual dengan cakupan yang ditampilkan saat
-checkout; status ini bukan klaim coverage nasional atau Delivery API otomatis.
+Per 10 Desember 2026, ongkir checkout dan otomasi order/tracking memakai J&T EZ
+dari gudang Kartoharjo–Kota Madiun. Cakupan mengikuti mapping aktif dan tarif
+yang dikonfirmasi provider; pilot paket fisik production masih pending.
 
 ## Ringkasan
 
@@ -117,7 +122,7 @@ payment, bukti, atau status pesanan sudah berubah. Exact source
 - Admin: `https://admin.coyabag.com`
 
 Semua surface live. Checkout publik aktif melalui SagaDev Managed Gateway dan
-shipping manual; health/readiness tetap fail-closed bila provider atau gate
+shipping J&T EZ; health/readiness tetap fail-closed bila provider atau gate
 produksi turun.
 
 ## Fitur storefront
@@ -160,21 +165,17 @@ COMMERCE_ACTIVE / READY_FOR_PUBLIC_ORDERS`. Business readiness:
 
 - Storefront, API, dan admin sudah live di Hostinger.
 - Runtime aktif memakai exact source
-  `a386c427090fe882d884a1da495249613061196b` pada immutable release
-  `20260917-a386c42`; rollback langsung `20260917-d472d01` memakai source
-  `d472d01ebb7e7c2ae69dd17f667903960fcc3edb`.
-- Kandidat J&T Express Wave 0-5 tersedia pada source
-  `24e65ee4b0977c59966eab9bc5ffc64c3e3cce8a` dengan status
-  `IMPLEMENTED_NOT_DEPLOYED`. Pemilihan provider tarif, pembuatan kiriman, dan
-  tracking dipisahkan; adapter order/cancel/tracking, capability matrix,
-  versioned area mapping, readiness CLI, secret masking, dan kontrol operator
-  sudah dibuat. J&T tetap default-off dan tidak ada request vendor, credential,
-  migration production, order, shipment, atau inventory yang dimutasi.
-- Kandidat J&T lulus 711 test backend dengan 710 pass, satu expected skip, dan
-  6.557 assertion; build, dependency audit, readiness fail-closed, serta browser
-  integration dan fulfillment pada desktop/mobile lulus. Aktivasi masih
-  menunggu kontrak endpoint/credential resmi, area mapping resmi, sandbox UAT,
-  controlled-live UAT, dan guarded immutable deploy.
+  `4f13f6af60a547eb60e8db273e15c10dd9fb7657` pada immutable release
+  `20261210-4f13f6a`; rollback langsung `20260917-a386c42` memakai source
+  `a386c427090fe882d884a1da495249613061196b`.
+- J&T EZ production aktif sebagai sumber tarif checkout dan provider
+  order/tracking. Mapping resmi versi `mapped-20261123` memuat 7.285 area aktif;
+  gudang production Kartoharjo–Kota Madiun memakai `MDN / MDN001`.
+  Scope prepaid/dropoff tanpa COD/asuransi. Credential tersimpan terenkripsi.
+- Dua probe ongkir API publik dan tracking negatif lulus. Tampilan J&T dan
+  total ongkir diperiksa di checkout desktop/mobile tanpa membuat pesanan.
+  Create/cancel production, tracking AWB nyata dan pilot paket fisik tetap
+  pending; kasus perubahan berat dan cancel setelah pickup tetap ditunda.
 - Soft Gallery Wave 1-6 aktif pada storefront. Katalog memakai komposisi editorial
   yang responsif, filter drawer mobile, Quick View, dan status stok per warna.
   Quick View membaca label stok dari selection server-authoritative sehingga
@@ -199,16 +200,18 @@ COMMERCE_ACTIVE / READY_FOR_PUBLIC_ORDERS`. Business readiness:
 - Kanal customer care resmi adalah DM Instagram `@coyabag`. Jam layanan adalah
   hari kerja 09.00-17.00 WIB; ekspektasi publiknya adalah DM dibalas pada jam
   kerja. Storefront tidak menjanjikan SLA maksimum yang belum disetujui.
-- Readiness exact release `45/45`, Launch UAT `15/15`, dan sign-off operations,
-  security, serta UAT `3/3`. SagaDev Managed Gateway berstatus verified, dua
-  worker dan scheduler aktif, seluruh policy endpoint 200, dan browser
-  desktop/mobile lulus tanpa overflow atau error.
-- Full RC exact release lulus 336 storefront test, 695 Laravel test dengan
-  694 pass dan satu expected skip, 6.495 assertion, 151 kombinasi responsive,
-  serta 22 pemeriksaan route production pada dua viewport mobile. Build,
-  contract/routes/security, performance, backup/restore, checksum, asset parity,
-  worker, dan public smoke lulus. Tidak ada migrasi, perubahan credential atau
-  provider selection, order/payment baru, maupun mutasi inventory saat release.
+- Readiness software exact release `45/45`, acceptance software `15/15`,
+  dan tiga sign-off legacy release tercatat dengan basis regression exact
+  candidate, sandbox, probe read-only dan domain base yang tidak berubah.
+  Catatan evidence membedakan software acceptance dari physical UAT yang
+  belum dijalankan. Pemeriksaan keamanan hanya baseline delta; audit mendalam
+  tidak diminta. SagaDev Managed Gateway verified; dua worker dan scheduler aktif.
+- Native Linux/PHP 8.5 lulus 719 tes backend, satu expected skip, 6.641
+  assertion; empat job CI exact source lulus termasuk MySQL 8 integration.
+  Build source/storefront/admin, 2.496 file/aset, encrypted backup/offsite,
+  isolated MySQL restore, migration additive serta impor area terverifikasi.
+  Rilis mengubah schema mapping dan provider configuration, tanpa membuat
+  order/payment/shipment production atau mengubah inventory customer.
 - Operator dapat mengganti foto produk atau varian pada posisi media yang sama.
   File baru divalidasi dan staged sebelum transaksi; variant, urutan, serta
   primary state dipertahankan, sedangkan storefront tetap memakai snapshot
@@ -1188,14 +1191,16 @@ COMMERCE_ACTIVE / READY_FOR_PUBLIC_ORDERS`. Business readiness:
 
 ## Residual business readiness
 
-- Commerce sudah aktif dengan readiness 42/42, owner 2FA, kebijakan privasi dan
+- Commerce sudah aktif dengan readiness software 45/45, owner 2FA, kebijakan privasi dan
   retensi, Launch UAT, release sign-off, email Resend, serta storage VPS yang
   terverifikasi.
 - Exception pembayaran high/critical terbuka berjumlah nol. Satu kasus historis
   payment gagal dengan barang sudah diserahkan telah ditutup sebagai write-off
   auditable tanpa mengubah stok atau mengubah payment menjadi berhasil.
-- Pengiriman masih memakai tarif manual untuk sembilan kota. Coverage nasional
-  atau Delivery API belum aktif dan tidak boleh diklaim.
+- J&T EZ production aktif untuk mapping 7.285 area, dengan tarif yang
+  dikonfirmasi provider. Scope prepaid/dropoff tanpa COD/asuransi; pilot paket
+  fisik, create/cancel production dan tracking paket nyata masih pending.
+  Mapping nasional bukan jaminan coverage atau SLA semua tujuan.
 - Seller identity, legal/tax, serta batas layanan pengiriman perlu disahkan
   sebagai informasi bisnis final sebelum status dinaikkan menjadi
   `BUSINESS_READY`.

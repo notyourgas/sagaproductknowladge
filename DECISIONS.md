@@ -1,5 +1,9 @@
 # Riwayat Keputusan Saga Product Knowledge
 
+## DEC-346 - Aktivasi J&T COYABAG dengan origin gudang live
+
+Tanggal 10 Desember 2026. **CONFIRMED / PRODUCTION_ACTIVATED.** Andreas mengotorisasi deployment dan aktivasi J&T, lalu secara eksplisit memilih gudang live Kartoharjo–Kota Madiun untuk production. Alasan: origin harus konsisten dengan alamat warehouse tersimpan. Alternatif mempertahankan Taman dari pengujian tidak dipilih untuk production; histori sandbox Taman tetap valid untuk scope lamanya. Dampak: source `4f13f6af60a547eb60e8db273e15c10dd9fb7657`, release `20261210-4f13f6a`, memakai origin `MDN / MDN001`; alamat warehouse existing dipertahankan. Scope prepaid/dropoff tanpa COD/asuransi tetap. Ini bukan klaim physical UAT selesai atau waiver kasus 8/12. Pemberi keputusan: Andreas. Rujukan: [Product](products/coyabag/PRODUCT.md), [Dossier](products/coyabag/DOSSIER.md), [Gaps](GAPS.md).
+
 ## DEC-345 - Scope UAT J&T COYABAG dari Madiun
 
 Tanggal 9 Desember 2026. **CONFIRMED.** Andreas menetapkan origin Taman–Kota Madiun, mengonfirmasi scope tanpa COD/asuransi sudah disetujui, dan meminta kasus perubahan berat serta pembatalan setelah pickup (8/12) dilewati sementara. Alasan: melanjutkan pengisian test case untuk verifikasi akses production. Alternatif mengikuti origin Jakarta pada template atau menunggu dua kasus berbantuan J&T tidak dipilih untuk putaran ini. Dampak: 12 skenario lain dijalankan dan lulus di sandbox; kasus 2/4 NOT_APPLICABLE, 8/12 DEFERRED_BY_OWNER. Penundaan bukan waiver atau PASS dari J&T dan bukan izin aktivasi production. Pemberi keputusan: Andreas. Status: scope diterapkan, dokumen hasil menunggu pengajuan/review J&T. Source laporan `0260e8575b60d005d799898533e8a737796bb9d3`, adapter aplikasi `aa7b3f2ad1080907137346533dc0187e8409fc1f`. Dokumen terkait: [COYABAG Product](products/coyabag/PRODUCT.md), [COYABAG Changelog](products/coyabag/CHANGELOG.md), [Gaps](GAPS.md).
