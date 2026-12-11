@@ -2,6 +2,8 @@
 
 ## 2026-12-11 - COYABAG tahap 0–1: acuan terkoreksi dan fondasi admin
 
+**CONFIRMED — CI_RELEASE_BLOCKED.** CI exact code `5e21b14c11f6190024789e4e18870f5ca604d796`: Frontend QA, Cart Browser QA dan MySQL lulus (646 tests / 6.075 assertions); Backend QA berhenti pada audit dependency Composer existing sebelum build/suite SQLite. Lockfile tidak berubah pada fondasi ini. Seluruh CI belum hijau; perlu dependency remediation dan pengujian ulang sebelum release. Laporan final source [`e679a73cfc643b00193ed8df65a7e2bc7921c332`](https://github.com/notyourgas/coyabag/commit/e679a73cfc643b00193ed8df65a7e2bc7921c332) hanya menambah hasil CI, tanpa perubahan runtime. Production tetap tidak berubah.
+
 **CONFIRMED / accepted.** Sembilan dokumen disinkronkan untuk koreksi acuan dan fondasi admin tahap 0–1; sumber keputusan Andreas, source dan pengujian lokal. Source [`5e21b14c11f6190024789e4e18870f5ca604d796`](https://github.com/notyourgas/coyabag/commit/5e21b14c11f6190024789e4e18870f5ca604d796), branch `codex/coyabag-admin-foundation-20261211` (pushed); baseline aplikasi `4f13f6af60a547eb60e8db273e15c10dd9fb7657`.
 
 Build admin, 5 tes navigasi, 13 tes fitur/189 assertions dan smoke browser desktop/mobile/tablet lulus. Status IMPLEMENTED / LOCAL_VALIDATED / NOT_DEPLOYED menggantikan snapshot IMPLEMENTATION_NOT_STARTED sebelumnya untuk fondasi saja. Production dan BUSINESS_READY tidak dinaikkan; tahap 2–5 dan UAT checkout/pilot fisik tetap terbuka. Tidak ada konflik informasi baru; blueprint lanjutan tetap proposal. Validator, pemeriksaan link/public-safety dan diff dijalankan sebelum commit/push main; SHA knowledge akhir dilaporkan setelah push. Tidak menyalin project identifier, raw export, kredensial atau evidence privat.

@@ -2,6 +2,8 @@
 
 ## 2026-12-11 - COYABAG tahap 0–1: acuan terkoreksi dan fondasi admin
 
+**CONFIRMED — CI_RELEASE_BLOCKED.** CI exact code `5e21b14c11f6190024789e4e18870f5ca604d796`: Frontend QA, Cart Browser QA dan MySQL lulus (646 tests / 6.075 assertions); Backend QA berhenti pada audit dependency Composer existing sebelum build/suite SQLite. Lockfile tidak berubah pada fondasi ini. Seluruh CI belum hijau; perlu dependency remediation dan pengujian ulang sebelum release. Laporan final source [`e679a73cfc643b00193ed8df65a7e2bc7921c332`](https://github.com/notyourgas/coyabag/commit/e679a73cfc643b00193ed8df65a7e2bc7921c332) hanya menambah hasil CI, tanpa perubahan runtime. Production tetap tidak berubah.
+
 **CONFIRMED.** Gap belum ada implementasi ditutup terbatas pada fondasi tahap 1; acuan tahap 0 dikoreksi dan dibekukan. Source [`5e21b14c11f6190024789e4e18870f5ca604d796`](https://github.com/notyourgas/coyabag/commit/5e21b14c11f6190024789e4e18870f5ca604d796), branch `codex/coyabag-admin-foundation-20261211` (pushed); baseline aplikasi `4f13f6af60a547eb60e8db273e15c10dd9fb7657`.
 
 **OPEN.** Tahap 2–5, full regression/UAT operator, review visual client bila diperlukan, dependency build tooling dan rencana rilis tetap terbuka. Koreksi 14 layar dilaporkan Stitch; hanya S19 dan Silver S06 diperiksa mandiri, bukan audit seluruh interaksi. LOCAL_VALIDATED bukan PRODUCTION_DEPLOYED atau BUSINESS_READY. Checkout/pilot fisik J&T tetap terbuka. Tidak ada deploy, data bisnis atau aktivasi provider yang berubah; runtime live tidak diverifikasi ulang pada task redesign.

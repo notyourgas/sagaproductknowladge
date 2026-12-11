@@ -16,6 +16,8 @@
 
 Melanjutkan DEC-348; persetujuan implementasi hanya scope tahap 0–1. Detail tahap selanjutnya tetap mengikuti strategi dan otorisasi yang relevan.
 
+Catatan validasi: **CONFIRMED — CI_RELEASE_BLOCKED.** CI exact code `5e21b14c11f6190024789e4e18870f5ca604d796`: Frontend QA, Cart Browser QA dan MySQL lulus (646 tests / 6.075 assertions); Backend QA berhenti pada audit dependency Composer existing sebelum build/suite SQLite. Lockfile tidak berubah pada fondasi ini. Seluruh CI belum hijau; perlu dependency remediation dan pengujian ulang sebelum release. Laporan final source [`e679a73cfc643b00193ed8df65a7e2bc7921c332`](https://github.com/notyourgas/coyabag/commit/e679a73cfc643b00193ed8df65a7e2bc7921c332) hanya menambah hasil CI, tanpa perubahan runtime. Production tetap tidak berubah.
+
 ## DEC-348 - Menyiapkan redesign admin produk COYABAG melalui Stitch
 
 | Field | Isi |
