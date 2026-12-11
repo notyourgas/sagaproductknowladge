@@ -1,5 +1,11 @@
 # Gaps dan Keputusan Founder
 
+## 2026-12-11 - COYABAG tahap 0–1: acuan terkoreksi dan fondasi admin
+
+**CONFIRMED.** Gap belum ada implementasi ditutup terbatas pada fondasi tahap 1; acuan tahap 0 dikoreksi dan dibekukan. Source [`5e21b14c11f6190024789e4e18870f5ca604d796`](https://github.com/notyourgas/coyabag/commit/5e21b14c11f6190024789e4e18870f5ca604d796), branch `codex/coyabag-admin-foundation-20261211` (pushed); baseline aplikasi `4f13f6af60a547eb60e8db273e15c10dd9fb7657`.
+
+**OPEN.** Tahap 2–5, full regression/UAT operator, review visual client bila diperlukan, dependency build tooling dan rencana rilis tetap terbuka. Koreksi 14 layar dilaporkan Stitch; hanya S19 dan Silver S06 diperiksa mandiri, bukan audit seluruh interaksi. LOCAL_VALIDATED bukan PRODUCTION_DEPLOYED atau BUSINESS_READY. Checkout/pilot fisik J&T tetap terbuka. Tidak ada deploy, data bisnis atau aktivasi provider yang berubah; runtime live tidak diverifikasi ulang pada task redesign.
+
 ## 2026-12-11 - Hasil Stitch COYABAG direview dan strategi implementasi disiapkan
 
 **CONFIRMED.** Hasil Stitch tersedia; gap belum adanya desain hasil generate pada paket awal telah berkembang menjadi review dengan temuan. Belum ada implementasi. Koreksi utama: batch atomik/eligibility, selection scope, saldo karantina dan approval inventory. **PROPOSAL.** Perbaiki pada slice terkait sebelum perilaku dirilis; data demo, aset, a11y serta section mobile juga perlu diselaraskan. Provenance strategi [`9fd89ac92e94848f8f06a402c3d1d73755769620`](https://github.com/notyourgas/coyabag/tree/9fd89ac92e94848f8f06a402c3d1d73755769620/docs/admin-stitch-implementation-strategy-20261211), branch `codex/coyabag-stitch-implementation-strategy-20261211`; kontrak aplikasi dibaca pada `4f13f6af60a547eb60e8db273e15c10dd9fb7657`. Status DESIGN_REVIEWED_WITH_FINDINGS / IMPLEMENTATION_NOT_STARTED. Tidak ada edit/generation Stitch baru, implementasi aplikasi, deploy, perubahan data bisnis atau aktivasi provider pada review ini. Tidak mengklaim seluruh layar lolos QA, source27 layar tersedia, atau runtime diverifikasi ulang. UAT checkout/operator serta pilot fisik J&T tetap terbuka; BUSINESS_READY tidak dinaikkan. OPEN: koreksi kontrak pada slice terkait, review visual client bila diperlukan, lalu implementation branch dan pengujian terikat kandidat saat pekerjaan implementasi diminta.

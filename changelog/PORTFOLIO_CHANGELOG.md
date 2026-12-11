@@ -1,5 +1,11 @@
 # Portfolio Changelog
 
+## 2026-12-11 - COYABAG tahap 0–1: acuan terkoreksi dan fondasi admin
+
+**CONFIRMED.** COYABAG beralih dari strategi ke fondasi admin produk yang diimplementasikan dan divalidasi lokal: koreksi acuan tahap 0, reusable components, skin katalog dan navigasi editor desktop/mobile tahap 1. Source [`5e21b14c11f6190024789e4e18870f5ca604d796`](https://github.com/notyourgas/coyabag/commit/5e21b14c11f6190024789e4e18870f5ca604d796), branch `codex/coyabag-admin-foundation-20261211` (pushed); baseline aplikasi `4f13f6af60a547eb60e8db273e15c10dd9fb7657`.
+
+Build, 5 tes navigasi dan 13 tes fitur/189 assertions lulus, disertai smoke browser responsive/keyboard. Tidak ada perubahan production, pricing, permission server, provider J&T atau pembayaran. Tahap 2–5 serta UAT checkout/pilot fisik tetap terbuka; BUSINESS_READY tidak dinaikkan. Detail pada products/coyabag/PRODUCT.md dan DOSSIER.md.
+
 ## 2026-12-11 - Hasil Stitch COYABAG direview dan strategi implementasi disiapkan
 
 **CONFIRMED.** COYABAG beralih dari paket persiapan Stitch ke hasil desain yang sudah tersedia dan direview terbatas. **PROPOSAL.** Strategi implementasi berisi koreksi perilaku serta24 pekerjaan pada stack existing. Provenance strategi [`9fd89ac92e94848f8f06a402c3d1d73755769620`](https://github.com/notyourgas/coyabag/tree/9fd89ac92e94848f8f06a402c3d1d73755769620/docs/admin-stitch-implementation-strategy-20261211), branch `codex/coyabag-stitch-implementation-strategy-20261211`; kontrak aplikasi dibaca pada `4f13f6af60a547eb60e8db273e15c10dd9fb7657`. Status DESIGN_REVIEWED_WITH_FINDINGS / IMPLEMENTATION_NOT_STARTED. Tidak ada edit/generation Stitch baru, implementasi aplikasi, deploy, perubahan data bisnis atau aktivasi provider pada review ini. Tidak mengklaim seluruh layar lolos QA, source27 layar tersedia, atau runtime diverifikasi ulang. UAT checkout/operator serta pilot fisik J&T tetap terbuka; BUSINESS_READY tidak dinaikkan. OPEN: koreksi kontrak pada slice terkait, review visual client bila diperlukan, lalu implementation branch dan pengujian terikat kandidat saat pekerjaan implementasi diminta.

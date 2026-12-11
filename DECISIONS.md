@@ -1,5 +1,21 @@
 # Riwayat Keputusan Saga Product Knowledge
 
+## DEC-349 - Mengimplementasikan tahap 0–1 redesign admin COYABAG
+
+| Field | Isi |
+|---|---|
+| Tanggal | 2026-12-11 |
+| Topik | Koreksi acuan dan fondasi implementasi admin produk |
+| Keputusan | Andreas meminta tahap 0 koreksi acuan dilanjutkan tahap 1 fondasi komponen/navigasi. |
+| Alasan | Menyelaraskan desain dengan kontrak aplikasi sebelum melanjutkan perubahan layar produk. |
+| Alternatif | Langsung mengganti seluruh admin atau mengadopsi perilaku prototype yang menyimpang; tidak dipilih. |
+| Dampak | Fondasi pada branch terpisah, menu berizin tetap tersedia, implementasi tahap berikutnya masih terpisah. Instruksi ini tidak mengotorisasi deployment redesign. |
+| Pemberi keputusan | Andreas / founder |
+| Status | CONFIRMED; IMPLEMENTED / LOCAL_VALIDATED / NOT_DEPLOYED. Source 5e21b14c11f6190024789e4e18870f5ca604d796. BUSINESS_READY tidak dinaikkan. |
+| Dokumen terkait | [Product](products/coyabag/PRODUCT.md), [Dossier](products/coyabag/DOSSIER.md), [Gaps](GAPS.md) |
+
+Melanjutkan DEC-348; persetujuan implementasi hanya scope tahap 0–1. Detail tahap selanjutnya tetap mengikuti strategi dan otorisasi yang relevan.
+
 ## DEC-348 - Menyiapkan redesign admin produk COYABAG melalui Stitch
 
 | Field | Isi |
