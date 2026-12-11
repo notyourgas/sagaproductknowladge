@@ -1,5 +1,9 @@
 # Gaps dan Keputusan Founder
 
+## 2026-12-11 - SagaPOS: tiga menu diarsipkan, Magnosiyum reguler tetap
+
+**CONFIRMED / CLOSED untuk permintaan menu ini.** Publikasi katalog 219 / revisi 29 mengarsipkan Matcha Premium, Coklat Premium dan Burnt Cheesecake. Ketiganya absen dari katalog publik dan ditolak quote Kasir; histori tidak dihapus. Andreas mengonfirmasi Magnosiyum reguler dipertahankan: tetap aktif Rp20.000, tidak ikut Daily Dose, dan SKU Magnosiyum Promo tidak ditemukan. Draf bersih; menu/konfigurasi lain cocok baseline. Source aplikasi tetap `ccc4f5d0c76815c91b6f524db406fcaf1aaea301`. Lock timeout awal tidak menyimpan perubahan dan satu retry terverifikasi berhasil. Gap backup/kapasitas dan UAT printer fisik terdahulu tidak ditutup oleh perubahan katalog ini.
+
 ## 2026-12-10 - Tracking resi uji J&T production mengonfirmasi pembatalan
 
 **CONFIRMED.** Gap ketersediaan tracking AWB uji ditutup: pemeriksaan 18.08 WIB menerima event created dan cancelled pada resi yang sama. Pembatalan kini cocok pada cancel API dan tracking production. OPEN: pilot paket fisik/dropoff/delivery, alur operator end-to-end, tracking perjalanan paket serta kasus perubahan berat dan cancel setelah pickup. COD/asuransi tetap tidak dibuka; seller/legal-tax serta batas layanan final tetap residual. BUSINESS_READY=false.

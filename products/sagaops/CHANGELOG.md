@@ -1,5 +1,15 @@
 # SagaOPS Changelog
 
+## 2026-12-11 - SagaPOS: tiga menu diarsipkan, Magnosiyum reguler tetap
+
+**CONFIRMED / CONFIGURATION_PUBLISHED / PRODUCTION_ACTIVATED.** Permintaan Andreas 11 Desember 2026 diterbitkan sebagai katalog versi 219, publikasi revisi 29: Matcha Premium, Coklat Premium dan Burnt Cheesecake diarsipkan dari penjualan. Ketiganya tidak lagi muncul di katalog publik yang dipakai e-menu/Kiosk; quote Kasir menolak ketiganya dengan active_product_required. Produk tetap tersimpan untuk referensi historis; tidak menghapus transaksi atau laporan lama.
+
+Andreas mengklarifikasi bahwa Magnosiyum reguler harus tetap ada, hanya versi promonya yang ingin dihapus. Tidak ditemukan SKU terpisah Magnosiyum Promo pada katalog atau aturan promo aktif untuk menu itu. Magnosiyum reguler tetap aktif; quote Kasir Rp20.000 dan tidak termasuk lima menu Daily Dose. Matcha dan Chocolate reguler serta menu lainnya dipertahankan.
+
+Verifikasi Owner setelah publikasi menunjukkan tidak ada draf tertunda, tepat tiga perubahan arsip, serta seluruh produk lain, harga, varian, modifier, promo dan pengaturan order sama dengan baseline. Pemeriksaan quote tidak membuat pesanan atau pembayaran production. Percobaan simpan pertama mengalami lock timeout; readback membuktikan rollback penuh sebelum satu percobaan ulang yang berhasil. Tidak ada bypass lock, perubahan printer atau transaksi palsu.
+
+Source aplikasi tetap `ccc4f5d0c76815c91b6f524db406fcaf1aaea301`; tidak ada deployment aplikasi, perubahan schema atau hosted CI baru. Snapshot publikasi `7ed2c50e714b930b7fa426cd0d6c71cc2e66468083ef026440d93b67ca0f9e2a`. Sumber: instruksi dan klarifikasi Andreas, readback Owner, katalog publik dan quote Kasir. Ini verifikasi konfigurasi menu, bukan klaim business-ready seluruh produk atau uji cetak fisik. Pemeliharaan backup/kapasitas yang sebelumnya terbuka tidak diselesaikan oleh publikasi menu ini.
+
 ## 2026-12-09 - SagaPOS: pemulihan Bad Gateway dan siklus database
 
 **CONFIRMED / INCIDENT_RECOVERED / PRODUCTION_MAINTENANCE_APPLIED.** Pemeliharaan paket otomatis pada 9 Desember menghentikan cluster PostgreSQL dan aplikasi SagaPOS yang bergantung padanya. Database kembali aktif, tetapi hubungan Requires saja tidak memulai ulang aplikasi yang sebelumnya ikut dihentikan; Restart=on-failure tidak menangani penghentian yang diminta systemd. Akibatnya upstream aplikasi tidak berjalan dan pengguna menerima Bad Gateway. Aplikasi aktif yang sama dipulihkan dengan start terjaga kedua release lock, tanpa mengganti rilis atau memulihkan database di atas production.

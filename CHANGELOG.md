@@ -1,5 +1,11 @@
 # Saga Product Knowledge Changelog
 
+## 2026-12-11 - SagaPOS: tiga menu diarsipkan, Magnosiyum reguler tetap
+
+**CONFIRMED / CONFIGURATION_PUBLISHED / PRODUCTION_ACTIVATED.** Katalog SagaPOS versi 219 / revisi 29 mengarsipkan Matcha Premium, Coklat Premium dan Burnt Cheesecake dari penjualan sesuai permintaan Andreas. Tidak tampil di katalog publik dan quote Kasir menolak pesanan baru; data produk serta histori transaksi/laporan tetap disimpan. Sesuai klarifikasi Andreas, Magnosiyum reguler tetap tersedia Rp20.000. Tidak ada SKU terpisah Magnosiyum Promo atau keterlibatan menu itu dalam Daily Dose.
+
+Readback Owner, katalog publik dan empat quote lulus tanpa membuat transaksi: tiga produk ditolak, Magnosiyum reguler tetap Rp20.000. Produk lain, harga, modifier, promo serta order settings cocok baseline. Source aplikasi tetap `ccc4f5d0c76815c91b6f524db406fcaf1aaea301`; ini publikasi konfigurasi tanpa deployment kode, perubahan schema, printer atau histori. Sumber: permintaan/klarifikasi Andreas dan publikasi revisi 29. Rincian: `products/sagaops/PRODUCT.md`, `DOSSIER.md`, `CHANGELOG.md`. Pemeliharaan backup/kapasitas sebelumnya tetap terpisah.
+
 ## 2026-12-10 - Tracking resi uji J&T production mengonfirmasi pembatalan
 
 **CONFIRMED / PRODUCTION_TRACKING_CREATED_CANCELLED_VERIFIED / PRODUCTION_ACTIVATED; BUSINESS_READY=false.** Pemeriksaan ulang pukul 18.08 WIB terhadap AWB sintetis yang sama kini menerima riwayat tracking production. Dua event terbaca: resi dibuat pukul 17.41.06 WIB dan pengiriman dibatalkan di J&T pukul 17.41.07 WIB. Dengan demikian pembatalan terkonfirmasi melalui respons cancel API sebelumnya serta riwayat tracking vendor. Satu request tracking dikirim; tidak ada create/cancel ulang, pickup atau mutasi data bisnis. Runtime tetap `20261210-4f13f6a`, source `4f13f6af60a547eb60e8db273e15c10dd9fb7657`. Bukti ini terbatas pada event created/cancelled untuk kiriman API uji prepaid/dropoff; pilot paket fisik, alur operator end-to-end, tracking perjalanan/delivery dan kasus 8/12 tetap terbuka. Waktu pemeriksaan tidak dipakai sebagai ukuran pasti keterlambatan propagasi tracking.
