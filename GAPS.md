@@ -1,5 +1,15 @@
 # Gaps dan Keputusan Founder
 
+## 2026-12-11 - COYABAG tahap 2: katalog, preview varian dan selection massal
+
+**CONFIRMED — CI_RELEASE_BLOCKED.** [CI exact d6b3317](https://github.com/notyourgas/coyabag/actions/runs/48830582962) selesai: Frontend QA, Cart Browser QA dan MySQL lulus; MySQL 651 tests / 6.172 assertions. Backend QA berhenti pada audit dependency Composer existing sebelum build/suite SQLite. Gate tidak diabaikan; seluruh CI belum hijau dan kandidat belum siap rilis. Detail dependency tidak dimuat di knowledge publik.
+
+**CONFIRMED.** Gap katalog/ekspansi/filter/selection B02 ditutup terbatas pada implementasi lokal tahap2: preview6 page-bound, filter/sort/page URL, selection aksi/page-scoped dan review atomik. Batas performa dataset77produk/616varian lulus tanpa N+1. Summary/readiness existing masih memuat seluruh katalog; belum menjadi SQL page-only.
+
+**OPEN.** Tahap3–5, migrasi seluruh tautan lama dalam isi editor, full regression/UAT checkout/operator serta pilot fisik J&T; dependency remediation sebelum rilis. Gate CI dependency sebelumnya tidak diabaikan. Tidak ada perubahan production atau BUSINESS_READY; runtime tidak diperiksa ulang. Tidak ada konflik keputusan baru. Browser memakai Owner sintetis; view-only diverifikasi melalui PHP/DTO dan helper, bukan login viewer browser.
+
+Source [`d6b3317b11c7231f16bd9fd864982f857e0cf4db`](https://github.com/notyourgas/coyabag/commit/d6b3317b11c7231f16bd9fd864982f857e0cf4db), branch `codex/coyabag-admin-catalog-20261211`, pushed. Laporan pada `docs/admin-catalog-stage2-20261211/README.md`; baseline tahap0–1 `e679a73cfc643b00193ed8df65a7e2bc7921c332`.
+
 ## 2026-12-11 - COYABAG tahap 0–1: acuan terkoreksi dan fondasi admin
 
 **CONFIRMED — CI_RELEASE_BLOCKED.** CI exact code `5e21b14c11f6190024789e4e18870f5ca604d796`: Frontend QA, Cart Browser QA dan MySQL lulus (646 tests / 6.075 assertions); Backend QA berhenti pada audit dependency Composer existing sebelum build/suite SQLite. Lockfile tidak berubah pada fondasi ini. Seluruh CI belum hijau; perlu dependency remediation dan pengujian ulang sebelum release. Laporan final source [`e679a73cfc643b00193ed8df65a7e2bc7921c332`](https://github.com/notyourgas/coyabag/commit/e679a73cfc643b00193ed8df65a7e2bc7921c332) hanya menambah hasil CI, tanpa perubahan runtime. Production tetap tidak berubah.

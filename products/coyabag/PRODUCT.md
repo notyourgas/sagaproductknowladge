@@ -1,5 +1,19 @@
 # COYABAG Product Knowledge
 
+## 2026-12-11 - COYABAG tahap 2: katalog, preview varian dan selection massal
+
+**CONFIRMED — CI_RELEASE_BLOCKED.** [CI exact d6b3317](https://github.com/notyourgas/coyabag/actions/runs/48830582962) selesai: Frontend QA, Cart Browser QA dan MySQL lulus; MySQL 651 tests / 6.172 assertions. Backend QA berhenti pada audit dependency Composer existing sebelum build/suite SQLite. Gate tidak diabaikan; seluruh CI belum hijau dan kandidat belum siap rilis. Detail dependency tidak dimuat di knowledge publik.
+
+**CONFIRMED — IMPLEMENTED / LOCAL_VALIDATED / NOT_DEPLOYED.** Andreas meminta tahap 2 daftar produk, ekspansi varian, filter dan selection massal. Katalog kini memakai tabel parent/preview desktop dan kartu mobile dengan satu sumber props server. Preview maksimal enam varian per parent memperlihatkan SKU, status, harga/berat efektif dan saldo fisik/reservasi/karantina/tersedia; sisa varian melalui tautan existing. Search nama/slug/SKU, antrean status/perlu-tindakan, empat sort existing dan paginasi15 tetap terikat URL. Konteks filter/page/ekspansi kembali dari header editor/varian; navigasi lama di isi form belum seluruhnya dimigrasi.
+
+Selection mengikuti aksi terpilih dan eligibility server, terbatas item eligible terlihat pada halaman aktif, native indeterminate dan maksimum25 menurut kontrak. Filter/page/aksi berubah membersihkan pilihan dengan feedback. Dialog membekukan revision/context yang ditinjau; satu POST memakai transaksi bulk existing. Stale/error mempertahankan pilihan, fokus error di dialog dan wajib review ulang, tanpa retry otomatis atau partial success client. View-only tidak memperoleh selection/CTA write/context mutasi; error katalog menampilkan hitungan tidak tersedia.
+
+Build, 10 tes Node serta 18 tes fitur/286 assertions lulus. Smoke browser desktop,360/390/1024px mencakup search/select-all/indeterminate, pagination reset, expand6/8, return context, no-results, stale rejection lalu review ulang dan publish/archive pada database sintetis. Dataset77 produk/616 varian memverifikasi service query<=8 dan payload read-model page15/90preview<100KB. Service katalog masih membaca seluruh katalog untuk summary/readiness sebelum paginasi; DTO baru page-bound dan tanpa N+1, bukan klaim arsitektur SQL page-only.
+
+Tidak ada deploy, migration, perubahan endpoint/permission server, kode write bulk, provider J&T atau payment flag. Production tidak diverifikasi ulang dan BUSINESS_READY tidak dinaikkan. Tahap2 selesai terbatas scope di atas; tahap3–5, full UAT checkout/operator dan pilot fisik tetap terbuka. Dependency release blocker tahap1 belum diremediasi; lockfile tetap.
+
+Source [`d6b3317b11c7231f16bd9fd864982f857e0cf4db`](https://github.com/notyourgas/coyabag/commit/d6b3317b11c7231f16bd9fd864982f857e0cf4db), branch `codex/coyabag-admin-catalog-20261211`, pushed. Laporan pada `docs/admin-catalog-stage2-20261211/README.md`; baseline tahap0–1 `e679a73cfc643b00193ed8df65a7e2bc7921c332`.
+
 ## 2026-12-11 - COYABAG tahap 0–1: acuan terkoreksi dan fondasi admin
 
 **CONFIRMED — CI_RELEASE_BLOCKED.** CI exact code `5e21b14c11f6190024789e4e18870f5ca604d796`: Frontend QA, Cart Browser QA dan MySQL lulus (646 tests / 6.075 assertions); Backend QA berhenti pada audit dependency Composer existing sebelum build/suite SQLite. Lockfile tidak berubah pada fondasi ini. Seluruh CI belum hijau; perlu dependency remediation dan pengujian ulang sebelum release. Laporan final source [`e679a73cfc643b00193ed8df65a7e2bc7921c332`](https://github.com/notyourgas/coyabag/commit/e679a73cfc643b00193ed8df65a7e2bc7921c332) hanya menambah hasil CI, tanpa perubahan runtime. Production tetap tidak berubah.

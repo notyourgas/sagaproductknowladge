@@ -1,5 +1,13 @@
 # Status Sinkronisasi Saga Product Knowledge
 
+## 2026-12-11 - COYABAG tahap 2: katalog, preview varian dan selection massal
+
+**CONFIRMED — CI_RELEASE_BLOCKED.** [CI exact d6b3317](https://github.com/notyourgas/coyabag/actions/runs/48830582962) selesai: Frontend QA, Cart Browser QA dan MySQL lulus; MySQL 651 tests / 6.172 assertions. Backend QA berhenti pada audit dependency Composer existing sebelum build/suite SQLite. Gate tidak diabaikan; seluruh CI belum hijau dan kandidat belum siap rilis. Detail dependency tidak dimuat di knowledge publik.
+
+**CONFIRMED / accepted.** Sinkronisasi sembilan dokumen untuk tahap2 yang diotorisasi Andreas; provenance source/pengujian terikat kandidat. Build, 10 tes Node, 18 tes fitur/286 assertions dan smoke browser desktop/mobile/tablet lulus; DB browser disposable tanpa pesanan/pembayaran/vendor. LOCAL_VALIDATED / NOT_DEPLOYED. Tahap3–5 dan UAT masih terbuka; production dan BUSINESS_READY tidak dinaikkan. Dependency blocker belum ditutup. Validator, link/public-safety serta diff diperiksa sebelum commit/push main. Tidak menyalin kredensial, akun fixture, merchant identifier atau evidence privat.
+
+Source [`d6b3317b11c7231f16bd9fd864982f857e0cf4db`](https://github.com/notyourgas/coyabag/commit/d6b3317b11c7231f16bd9fd864982f857e0cf4db), branch `codex/coyabag-admin-catalog-20261211`, pushed. Laporan pada `docs/admin-catalog-stage2-20261211/README.md`; baseline tahap0–1 `e679a73cfc643b00193ed8df65a7e2bc7921c332`.
+
 ## 2026-12-11 - COYABAG tahap 0–1: acuan terkoreksi dan fondasi admin
 
 **CONFIRMED — CI_RELEASE_BLOCKED.** CI exact code `5e21b14c11f6190024789e4e18870f5ca604d796`: Frontend QA, Cart Browser QA dan MySQL lulus (646 tests / 6.075 assertions); Backend QA berhenti pada audit dependency Composer existing sebelum build/suite SQLite. Lockfile tidak berubah pada fondasi ini. Seluruh CI belum hijau; perlu dependency remediation dan pengujian ulang sebelum release. Laporan final source [`e679a73cfc643b00193ed8df65a7e2bc7921c332`](https://github.com/notyourgas/coyabag/commit/e679a73cfc643b00193ed8df65a7e2bc7921c332) hanya menambah hasil CI, tanpa perubahan runtime. Production tetap tidak berubah.

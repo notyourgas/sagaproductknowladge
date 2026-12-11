@@ -1,5 +1,23 @@
 # Riwayat Keputusan Saga Product Knowledge
 
+## DEC-350 - Melanjutkan katalog admin COYABAG tahap 2
+
+| Field | Isi |
+|---|---|
+| Tanggal | 2026-12-11 |
+| Topik | Daftar produk, ekspansi varian, filter dan selection massal |
+| Keputusan | Andreas meminta melanjutkan tahap2 setelah fondasi tahap0–1 selesai lokal. |
+| Alasan | Mengubah acuan katalog menjadi alur pengelolaan produk yang terhubung kontrak server. |
+| Alternatif | Mengambil seluruh varian ke payload, selection lintas halaman atau melewati eligibility/atomicity; tidak dipilih. |
+| Dampak | Preview6/page15, filter/sort existing, selection current-page sesuai aksi dan review revisi; tidak memberi izin deployment redesign. |
+| Pemberi keputusan | Andreas / founder |
+| Status | CONFIRMED; IMPLEMENTED / LOCAL_VALIDATED / NOT_DEPLOYED. Source d6b3317b11c7231f16bd9fd864982f857e0cf4db; tahap3–5 dan UAT tetap terbuka. |
+| Dokumen terkait | [Product](products/coyabag/PRODUCT.md), [Dossier](products/coyabag/DOSSIER.md), [Gaps](GAPS.md) |
+
+Melanjutkan DEC-349 tanpa perubahan pricing, permission server, aktivasi provider atau BUSINESS_READY.
+
+Catatan validasi: **CONFIRMED — CI_RELEASE_BLOCKED.** [CI exact d6b3317](https://github.com/notyourgas/coyabag/actions/runs/48830582962) selesai: Frontend QA, Cart Browser QA dan MySQL lulus; MySQL 651 tests / 6.172 assertions. Backend QA berhenti pada audit dependency Composer existing sebelum build/suite SQLite. Gate tidak diabaikan; seluruh CI belum hijau dan kandidat belum siap rilis. Detail dependency tidak dimuat di knowledge publik.
+
 ## DEC-349 - Mengimplementasikan tahap 0–1 redesign admin COYABAG
 
 | Field | Isi |
