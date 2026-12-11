@@ -1,5 +1,19 @@
 # Riwayat Keputusan Saga Product Knowledge
 
+## DEC-348 - Menyiapkan redesign admin produk COYABAG melalui Stitch
+
+| Field | Isi |
+|---|---|
+| Tanggal | 2026-12-11 |
+| Topik | Paket UI/UX pengelolaan produk admin COYABAG |
+| Keputusan | Menyiapkan paket redesign untuk Stitch berdasarkan video referensi Seller Center dari client; fokus saat ini pengelolaan produk. |
+| Alasan | Operator/client meminta pengalaman admin yang mengikuti pola referensi. |
+| Alternatif | Meneruskan uji checkout pada turn ini; fokus dialihkan ke paket desain sesuai arahan terbaru. |
+| Dampak | Brief lengkap dan tiga layar utama menjadi bahan review; kontrak stok, publikasi dan permission existing dipertahankan. Tidak mengotorisasi deploy atau seluruh fitur marketplace. |
+| Pemberi keputusan | Andreas, meneruskan masukan client |
+| Status | CONFIRMED untuk permintaan paket; keputusan visual rinci PROPOSAL, implementasi belum dimulai. |
+| Dokumen terkait | [COYABAG Product](products/coyabag/PRODUCT.md), [Dossier](products/coyabag/DOSSIER.md), [Gaps](GAPS.md) |
+
 ## DEC-347 - Uji create/cancel J&T production terkontrol
 
 Tanggal 10 Desember 2026. **CONFIRMED.** Andreas meminta uji create dan cancel production setelah integrasi diaktifkan. Scope pelaksanaan satu kiriman sintetis prepaid/dropoff berlabel API TEST, dari dan ke gudang COYABAG sendiri di Kartoharjo–Kota Madiun, langsung dibatalkan sebelum handoff. Alasan: memverifikasi kontrak API dengan credential production aktual. Alternatif berhenti pada sandbox/read-only tidak memenuhi permintaan baru ini. Dampak: satu AWB production diterima dan referensi yang sama dikonfirmasi batal; tidak membuat transaksi customer, pickup atau paket fisik. Tidak mengubah keputusan penundaan kasus 8/12 atau mengklaim tracking dan physical UAT selesai. Pemberi keputusan: Andreas. Status: PRODUCTION_CREATE_CANCEL_VERIFIED, physical UAT pending. Rujukan: [Product](products/coyabag/PRODUCT.md), [Dossier](products/coyabag/DOSSIER.md), [Gaps](GAPS.md).
