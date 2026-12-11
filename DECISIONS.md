@@ -14,6 +14,8 @@
 | Status | CONFIRMED untuk permintaan paket; keputusan visual rinci PROPOSAL, implementasi belum dimulai. |
 | Dokumen terkait | [COYABAG Product](products/coyabag/PRODUCT.md), [Dossier](products/coyabag/DOSSIER.md), [Gaps](GAPS.md) |
 
+Catatan 11 Desember 2026: **CONFIRMED**, Andreas meminta review hasil Stitch dan strategi implementasi. Desain sudah tersedia dan review terbatas selesai; blueprint rinci tetap **PROPOSAL**, bukan persetujuan seluruh detail visual atau izin implementasi/deploy. Strategi source `9fd89ac92e94848f8f06a402c3d1d73755769620`; lihat [COYABAG Product](products/coyabag/PRODUCT.md).
+
 ## DEC-347 - Uji create/cancel J&T production terkontrol
 
 Tanggal 10 Desember 2026. **CONFIRMED.** Andreas meminta uji create dan cancel production setelah integrasi diaktifkan. Scope pelaksanaan satu kiriman sintetis prepaid/dropoff berlabel API TEST, dari dan ke gudang COYABAG sendiri di Kartoharjo–Kota Madiun, langsung dibatalkan sebelum handoff. Alasan: memverifikasi kontrak API dengan credential production aktual. Alternatif berhenti pada sandbox/read-only tidak memenuhi permintaan baru ini. Dampak: satu AWB production diterima dan referensi yang sama dikonfirmasi batal; tidak membuat transaksi customer, pickup atau paket fisik. Tidak mengubah keputusan penundaan kasus 8/12 atau mengklaim tracking dan physical UAT selesai. Pemberi keputusan: Andreas. Status: PRODUCTION_CREATE_CANCEL_VERIFIED, physical UAT pending. Rujukan: [Product](products/coyabag/PRODUCT.md), [Dossier](products/coyabag/DOSSIER.md), [Gaps](GAPS.md).
