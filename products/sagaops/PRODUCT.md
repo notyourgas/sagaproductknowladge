@@ -1,5 +1,15 @@
 # SagaOPS Product Knowledge
 
+## 2026-12-11 - SagaPOS: audit cakupan laporan penjualan periode
+
+**CONFIRMED / PRODUCTION_AUDIT / OPEN_DATA_COVERAGE_DEFECT.** Pemeriksaan baca-saja atas permintaan Andreas membedakan Ringkasan Harian (`sales/summary`) dari laporan rentang tanggal (`reports/sales`). API laporan periode mengembalikan HTTP 200 tetapi laporan kosong pada satu hari historis, rentang beberapa hari dan satu bulan. Filter BUSINESS_DATE, PAID_AT dan ORDERED_AT sama-sama kosong; CSV berhasil diunduh dan terikat fingerprint snapshot kosong yang sama. Filter tanggal terbalik dan parameter outlet tambahan ditolak 422.
+
+Dashboard harian dan agregat SQL scoped mengonfirmasi ada transaksi lunas pada hari historis yang sama. Perhitungan subtotal dikurangi diskon cocok dengan tagihan dan penjualan menu pada dashboard. Tren minggu/bulan dashboard juga memuat nilai, sehingga temuan ini bukan pernyataan bahwa semua ringkasan penjualan kosong. Nilai omzet, jumlah transaksi aktual dan detail pelanggan tidak diterbitkan dalam knowledge publik.
+
+Penyebab terverifikasi: `createPostgresReportSourcePort` pada `src/services/esb-reporting/runtime-api.mjs` membaca `esb_bills` PAID dan detail alokasinya, sedangkan transaksi operasional tersimpan di `orders`/pembayaran existing. Tidak ada bill pada sumber ESB untuk rentang historis yang diuji. Tidak ada deteksi cakupan transaksi operasional yang belum terproyeksi; akibatnya UI menampilkan kosong dengan metadata Lengkap. Laporan periode dan CSV belum layak menjadi acuan penjualan production sampai cakupan sumber disatukan dan direkonsiliasi.
+
+Source aktif tetap `ccc4f5d0c76815c91b6f524db406fcaf1aaea301`; audit tidak mengubah kode, data transaksi, konfigurasi atau deployment. Tes fokus lokal: 7 lulus, 1 browser gagal saat menunggu judul lama Ringkasan penjualan setelah navigasi ke Ringkasan Harian; kegagalan itu tidak diubah atau diklaim lulus. Snapshot laporan dan ekspor memakai API Owner, SQL hanya aggregate READ ONLY. Tidak membuat transaksi production. Berikutnya: integrasikan sumber operasional pada laporan periode tanpa hitung ganda, lalu buktikan rekonsiliasi harian/rentang, batas tanggal bisnis, refund, benefit, pembayaran dan CSV. Ini temuan audit, belum perbaikan production. Sumber: permintaan Andreas, source aktif, API Owner, CSV snapshot dan agregat database scoped.
+
 ## 2026-12-11 - SagaPOS: tiga menu diarsipkan, Magnosiyum reguler tetap
 
 **CONFIRMED / CONFIGURATION_PUBLISHED / PRODUCTION_ACTIVATED.** Permintaan Andreas 11 Desember 2026 diterbitkan sebagai katalog versi 219, publikasi revisi 29: Matcha Premium, Coklat Premium dan Burnt Cheesecake diarsipkan dari penjualan. Ketiganya tidak lagi muncul di katalog publik yang dipakai e-menu/Kiosk; quote Kasir menolak ketiganya dengan active_product_required. Produk tetap tersimpan untuk referensi historis; tidak menghapus transaksi atau laporan lama.
