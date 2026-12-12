@@ -1,6 +1,12 @@
 # Saga Product Knowledge Changelog
 
-## 2026-12-13 — COYABAG tahap 6, regresi dan UAT sintetis
+## 2026-12-13 — COYABAG, penutupan regresi browser produk dan varian
+
+**CONFIRMED / LOCAL_VALIDATED / CI_VERIFIED.** Kedua tes browser produk dan varian lulus dengan data sintetis di desktop dan seluler. Empat job CI lulus pada commit yang sama. Sesuai prioritas Andreas, celah regresi tahap 6 ditutup dengan memperbarui dua skrip pengujian ke kontrol terbaru. Delapan dokumen knowledge diselaraskan, meliputi produk, dossier, riwayat produk, master, gaps, status sinkronisasi dan dua changelog.
+
+Kandidat lokal `v1.0.0-rc.2026121307` lulus pemeriksaan manifest dan checksum. Perubahan mencakup dua skrip pengujian dan satu laporan. Sidik digital build dan lockfile sama dengan kandidat tahap 6 sebelumnya. UAT operator bisnis, pemeriksaan rilis aktif dan pemulihan sebelum rollout, serta pilot fisik J&T masih terbuka. Kandidat belum dideploy. [Source bf515ee](https://github.com/notyourgas/coyabag/commit/bf515eedd83820b7f9cfb1ee6560861f02d215fc). [CI kandidat](https://github.com/notyourgas/coyabag/actions/runs/49012244454).
+
+## 2026-12-13 — COYABAG tahap 6, checkpoint awal regresi dan UAT sintetis
 
 **CONFIRMED / CI_VERIFIED / NOT_DEPLOYED.** Empat job kandidat lulus, termasuk audit Composer di Backend QA serta 666 tes MySQL dengan 6.362 assertions. [CI commit 60938d5](https://github.com/notyourgas/coyabag/actions/runs/49010035364).
 
