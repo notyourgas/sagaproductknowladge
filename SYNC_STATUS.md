@@ -1,5 +1,18 @@
 # Status Sinkronisasi Saga Product Knowledge
 
+## 2026-12-13 — COYABAG tahap 6, regresi dan UAT sintetis
+
+**CONFIRMED / CI_VERIFIED / NOT_DEPLOYED.** Empat job kandidat lulus, termasuk audit Composer di Backend QA serta 666 tes MySQL dengan 6.362 assertions. [CI commit 60938d5](https://github.com/notyourgas/coyabag/actions/runs/49010035364).
+
+Kandidat lokal `v1.0.0-rc.2026121306` memiliki manifest dan checksum yang terverifikasi. Pemeriksaan browser tambahan untuk pesanan, pembayaran dan pengaturan integrasi lulus pada fixture. Rujukan rollback pada manifest berasal dari release production terakhir yang tercatat dan perlu verifikasi sebelum promotion.
+
+**CONFIRMED / LOCAL_VALIDATED.** Atas instruksi Andreas, regresi tahap 6 memverifikasi alur katalog hingga foto warna tampil di API storefront lokal, konflik dan ledger stok, persetujuan, opname serta pelepasan karantina. Checkout dan fulfillment diuji dengan fixture sintetis. Aksi edit tetap tersedia saat stok habis, sedangkan tautan inventori mengikuti izin dan SKU yang habis. Pembaruan Composer terfokus membersihkan audit lokal.
+
+Dua skrip browser lama untuk produk dan varian masih menunggu kontrol sebelum redesign. Suite fitur dan alur lintas layar memberikan cakupan tambahan. UAT operator bisnis, verifikasi release aktif dan recovery sebelum rollout, serta pilot fisik J&T masih terbuka. Status kandidat belum dideploy.
+
+[Source 60938d5](https://github.com/notyourgas/coyabag/commit/60938d5dd794b51c54e8a3fc61f98fca8881c80f) pada branch `codex/coyabag-admin-regression-20261213`. [Laporan tahap 6](https://github.com/notyourgas/coyabag/blob/60938d5dd794b51c54e8a3fc61f98fca8881c80f/docs/admin-regression-stage6-20261213/README.md).
+
+
 ## 2026-12-13 - COYABAG tahap 5: publikasi, stok dan persetujuan
 
 **CONFIRMED — CI_RELEASE_BLOCKED.** [CI exact 4a76cd8](https://github.com/notyourgas/coyabag/actions/runs/49008461189) selesai: Frontend QA, Cart Browser QA dan MySQL lulus; MySQL 665 tests / 6.350 assertions. Backend QA berhenti pada audit dependency di lockfile existing sebelum build/Node/suite SQLite. Lockfile tidak diubah dan gate tidak diabaikan; seluruh CI belum hijau dan kandidat belum siap rilis.
