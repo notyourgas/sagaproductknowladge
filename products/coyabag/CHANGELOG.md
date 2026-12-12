@@ -1,5 +1,16 @@
 # COYABAG Changelog
 
+## 2026-12-12 - COYABAG tahap 4: varian dan media
+
+**CONFIRMED — CI_RELEASE_BLOCKED.** [CI exact b2a1f0e](https://github.com/notyourgas/coyabag/actions/runs/48978231120) selesai: Frontend QA, Cart Browser QA dan MySQL lulus; MySQL 659 tests / 6.251 assertions. Backend QA berhenti pada audit dependency Composer existing sebelum build/Node/suite SQLite. Lockfile tidak berubah, gate tidak diabaikan; seluruh CI belum hijau dan kandidat belum siap rilis.
+
+**CONFIRMED — IMPLEMENTED / LOCAL_VALIDATED / NOT_DEPLOYED.** Atas instruksi Andreas, tahap4 menyediakan drawer varian dengan override/revisi/status, kelompok media per warna, ALT/penempatan, upload berurutan dan receipt pemrosesan terpisah, replacement snapshot serta reorder atomic per kelompok. Build/23 Node/69 tes fitur/833 assertions lulus; browser sintetis menguji alur inti desktop/mobile dan stale rejection. Kontrol browser berhenti karena URL jendela tidak dapat dipastikan; pembatalan dialog native/console akhir/visual ulang header antrean masih terbuka. Tidak ada deploy atau perubahan production/pricing/permission/provider/BUSINESS_READY; lockfile tetap. Tahap5, dependency remediation serta full UAT tetap terbuka.
+
+Alasan/sumber: Andreas meminta kelanjutan tahap4 untuk pengelolaan varian/foto; implementasi dan pengujian terikat kandidat. Riwayat tahap0–3 tetap dipertahankan.
+
+Source [`b2a1f0e496e8923019a0b8e169139a9264f657a8`](https://github.com/notyourgas/coyabag/commit/b2a1f0e496e8923019a0b8e169139a9264f657a8), branch `codex/coyabag-admin-variants-media-20261212`, pushed. Baseline tahap3 `fa369d31ab457287c86c4e36658829a1c6dccfda`; laporan `docs/admin-variants-media-stage4-20261212/README.md`.
+
+
 ## 2026-12-12 - COYABAG tahap 3: editor, penyimpanan dan konflik revisi
 
 **CONFIRMED — CI_RELEASE_BLOCKED.** [CI exact fa369d3](https://github.com/notyourgas/coyabag/actions/runs/48973169149) selesai: Frontend QA, Cart Browser QA dan MySQL lulus; MySQL 655 tests / 6.204 assertions. Backend QA berhenti pada audit dependency Composer existing sebelum build/suite SQLite. Lockfile tidak diubah; gate tidak diabaikan. Keseluruhan CI belum hijau dan kandidat belum siap rilis.

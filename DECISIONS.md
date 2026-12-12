@@ -1,5 +1,28 @@
 # Riwayat Keputusan Saga Product Knowledge
 
+## DEC-352 - Melanjutkan varian dan media COYABAG tahap 4
+
+**CONFIRMED — CI_RELEASE_BLOCKED.** [CI exact b2a1f0e](https://github.com/notyourgas/coyabag/actions/runs/48978231120) selesai: Frontend QA, Cart Browser QA dan MySQL lulus; MySQL 659 tests / 6.251 assertions. Backend QA berhenti pada audit dependency Composer existing sebelum build/Node/suite SQLite. Lockfile tidak berubah, gate tidak diabaikan; seluruh CI belum hijau dan kandidat belum siap rilis.
+
+| Field | Isi |
+|---|---|
+| Tanggal | 2026-12-12 |
+| Topik | Varian dan media produk |
+| Keputusan | Andreas meminta kelanjutan tahap4 setelah editor tahap3. |
+| Alasan | Menghubungkan pengelolaan warna, harga/berat khusus dan foto ke guard server existing. |
+| Alternatif | Bulk write varian, upload paralel atau mengganti snapshot langsung; tidak dipilih. |
+| Dampak | Drawer varian, media per warna, upload satu file/request dan reorder atomic; tidak memberi izin deployment redesign. |
+| Pemberi keputusan | Andreas / founder |
+| Status | CONFIRMED; IMPLEMENTED / LOCAL_VALIDATED / NOT_DEPLOYED; tahap5/UAT dan batas browser tetap terbuka. |
+| Dokumen terkait | [Product](products/coyabag/PRODUCT.md), [Dossier](products/coyabag/DOSSIER.md), [Gaps](GAPS.md) |
+
+Melanjutkan DEC-351 tanpa perubahan pricing, permission, aktivasi provider atau BUSINESS_READY.
+Build/23 Node/69 fitur/833 assertions lulus. Dialog native/console akhir serta
+visual ulang header antrean belum terverifikasi setelah kontrol browser berhenti
+karena URL jendela tidak dapat dipastikan.
+
+Source [`b2a1f0e496e8923019a0b8e169139a9264f657a8`](https://github.com/notyourgas/coyabag/commit/b2a1f0e496e8923019a0b8e169139a9264f657a8), branch `codex/coyabag-admin-variants-media-20261212`, pushed. Baseline tahap3 `fa369d31ab457287c86c4e36658829a1c6dccfda`; laporan `docs/admin-variants-media-stage4-20261212/README.md`.
+
 ## DEC-351 - Melanjutkan editor produk COYABAG tahap 3
 
 | Field | Isi |

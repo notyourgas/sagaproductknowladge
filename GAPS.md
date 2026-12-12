@@ -1,5 +1,16 @@
 # Gaps dan Keputusan Founder
 
+## 2026-12-12 - COYABAG tahap 4: varian dan media
+
+**CONFIRMED — CI_RELEASE_BLOCKED.** [CI exact b2a1f0e](https://github.com/notyourgas/coyabag/actions/runs/48978231120) selesai: Frontend QA, Cart Browser QA dan MySQL lulus; MySQL 659 tests / 6.251 assertions. Backend QA berhenti pada audit dependency Composer existing sebelum build/Node/suite SQLite. Lockfile tidak berubah, gate tidak diabaikan; seluruh CI belum hijau dan kandidat belum siap rilis.
+
+**CONFIRMED.** Implementasi lokal tahap4 menutup matriks/drawer varian dan alur media pada scope laporan. Build/23 Node/69 fitur/833 assertions lulus.
+
+**OPEN.** Visual ulang header antrean setelah koreksi, pembatalan dialog native dan console akhir belum terverifikasi setelah kontrol browser berhenti karena URL jendela tidak dapat dipastikan. Drag fisik, browser read-only persona, native history/keyboard perangkat dan audit a11y penuh belum diuji. Tahap5 publikasi/inventori menyeluruh, dependency remediation serta regression checkout/operator dan pilot fisik J&T tetap terbuka. Production tidak berubah/diperiksa ulang; BUSINESS_READY tetap false. Tidak ada konflik keputusan baru.
+
+Source [`b2a1f0e496e8923019a0b8e169139a9264f657a8`](https://github.com/notyourgas/coyabag/commit/b2a1f0e496e8923019a0b8e169139a9264f657a8), branch `codex/coyabag-admin-variants-media-20261212`, pushed. Baseline tahap3 `fa369d31ab457287c86c4e36658829a1c6dccfda`; laporan `docs/admin-variants-media-stage4-20261212/README.md`.
+
+
 ## 2026-12-12 - COYABAG tahap 3: editor, penyimpanan dan konflik revisi
 
 **CONFIRMED — CI_RELEASE_BLOCKED.** [CI exact fa369d3](https://github.com/notyourgas/coyabag/actions/runs/48973169149) selesai: Frontend QA, Cart Browser QA dan MySQL lulus; MySQL 655 tests / 6.204 assertions. Backend QA berhenti pada audit dependency Composer existing sebelum build/suite SQLite. Lockfile tidak diubah; gate tidak diabaikan. Keseluruhan CI belum hijau dan kandidat belum siap rilis.

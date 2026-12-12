@@ -1,5 +1,20 @@
 # COYABAG Product Knowledge
 
+## 2026-12-12 - COYABAG tahap 4: varian dan media
+
+**CONFIRMED — CI_RELEASE_BLOCKED.** [CI exact b2a1f0e](https://github.com/notyourgas/coyabag/actions/runs/48978231120) selesai: Frontend QA, Cart Browser QA dan MySQL lulus; MySQL 659 tests / 6.251 assertions. Backend QA berhenti pada audit dependency Composer existing sebelum build/Node/suite SQLite. Lockfile tidak berubah, gate tidak diabaikan; seluruh CI belum hijau dan kandidat belum siap rilis.
+
+**CONFIRMED — IMPLEMENTED / LOCAL_VALIDATED / NOT_DEPLOYED.** Andreas meminta kelanjutan tahap4. Matriks/drawer varian menampilkan harga/berat efektif, nullable override serta saldo fisik/reservasi/karantina/tersedia. Varian baru tetap nonaktif/stok0; status mengikuti eligibility server. Media dikelompokkan per ID warna/galeri dengan ALT, penempatan, cover dan urutan. Antrean multiple-file tetap satu file/request berurutan; JSON201 mengakui penyimpanan serta status pemrosesan secara terpisah. Policy MIME/byte dari server. Hasil jaringan tidak pasti menjeda antrean tanpa auto-retry; ObjectURL dibersihkan. Replacement menjaga warna/urutan dan file snapshot aktif; reorder mengirim full set ID/revisi atomic dalam kelompok. Badge cover memakai sequence penuh meskipun filter parsial.
+
+Drawer mempertahankan revisi asal dan input validasi/konflik, memfokuskan field error dan meminta keputusan sebelum membuang input. Tidak ada bulk write varian, Save All, edit ledger atau perluasan permission. Route/schema tetap; endpoint upload existing menambah receipt JSON dengan redirect fallback. Filter/konteks katalog dipertahankan setelah write.
+
+Build, 23 tes Node dan 69 tes fitur/833 assertions lulus. Browser sintetis memverifikasi clearing override/saldo tetap, SKU duplikat/fokus, varian baru nonaktif0, ALT kosong, dua upload dengan penempatan berbeda, replacement snapshot, metadata/reorder dan stale rejection dengan input tetap. Desktop1440, varian390 dan media360 diperiksa tanpa overflow horizontal pada state yang dibaca. Kontrol browser berhenti karena URL jendela tidak dapat dipastikan; pembatalan dialog native, console akhir dan visual ulang koreksi header antrean belum terverifikasi. Drag fisik, browser read-only persona, native history/keyboard perangkat dan audit a11y penuh belum diuji.
+
+Production tidak dideploy/diperiksa ulang; tidak ada perubahan data bisnis, pricing produk, aktivasi J&T/payment atau BUSINESS_READY. Lockfile tidak diubah. Tahap5 publikasi/inventori, dependency remediation, regression checkout/operator dan pilot fisik J&T tetap terbuka; local PASS bukan full UAT/siap rilis.
+
+Source [`b2a1f0e496e8923019a0b8e169139a9264f657a8`](https://github.com/notyourgas/coyabag/commit/b2a1f0e496e8923019a0b8e169139a9264f657a8), branch `codex/coyabag-admin-variants-media-20261212`, pushed. Baseline tahap3 `fa369d31ab457287c86c4e36658829a1c6dccfda`; laporan `docs/admin-variants-media-stage4-20261212/README.md`.
+
+
 ## 2026-12-12 - COYABAG tahap 3: editor, penyimpanan dan konflik revisi
 
 **CONFIRMED — CI_RELEASE_BLOCKED.** [CI exact fa369d3](https://github.com/notyourgas/coyabag/actions/runs/48973169149) selesai: Frontend QA, Cart Browser QA dan MySQL lulus; MySQL 655 tests / 6.204 assertions. Backend QA berhenti pada audit dependency Composer existing sebelum build/suite SQLite. Lockfile tidak diubah; gate tidak diabaikan. Keseluruhan CI belum hijau dan kandidat belum siap rilis.
