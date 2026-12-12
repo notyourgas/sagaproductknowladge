@@ -1,5 +1,23 @@
 # Riwayat Keputusan Saga Product Knowledge
 
+## DEC-351 - Melanjutkan editor produk COYABAG tahap 3
+
+| Field | Isi |
+|---|---|
+| Tanggal | 2026-12-12 |
+| Topik | Editor produk dan penyimpanan data kerja |
+| Keputusan | Andreas meminta melanjutkan tahap3 setelah katalog tahap2 selesai lokal. |
+| Alasan | Memperjelas pengelolaan field, acknowledgement save dan konflik tanpa mencampurkan publikasi. |
+| Alternatif | Autosave/Save All lintas media-varian atau mengadopsi revisi baru di atas input dirty; tidak dipilih. |
+| Dampak | Editor berbagian dengan revisi baseline, validasi, review konflik dan guard navigasi; tidak memberi izin deployment redesign. |
+| Pemberi keputusan | Andreas / founder |
+| Status | CONFIRMED; IMPLEMENTED / LOCAL_VALIDATED / NOT_DEPLOYED. Source fa369d31ab457287c86c4e36658829a1c6dccfda; tahap4–5 dan UAT tetap terbuka. |
+| Dokumen terkait | [Product](products/coyabag/PRODUCT.md), [Dossier](products/coyabag/DOSSIER.md), [Gaps](GAPS.md) |
+
+Melanjutkan DEC-350 tanpa perubahan pricing, permission server, aktivasi provider atau BUSINESS_READY.
+
+Catatan validasi: **CONFIRMED — CI_RELEASE_BLOCKED.** [CI exact fa369d3](https://github.com/notyourgas/coyabag/actions/runs/48973169149) selesai: Frontend QA, Cart Browser QA dan MySQL lulus; MySQL 655 tests / 6.204 assertions. Backend QA berhenti pada audit dependency Composer existing sebelum build/suite SQLite. Lockfile tidak diubah; gate tidak diabaikan. Keseluruhan CI belum hijau dan kandidat belum siap rilis.
+
 ## DEC-350 - Melanjutkan katalog admin COYABAG tahap 2
 
 | Field | Isi |

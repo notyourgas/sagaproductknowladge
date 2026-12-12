@@ -1,5 +1,21 @@
 # Saga Product — Master Knowledge for ChatGPT
 
+## 2026-12-12 - COYABAG tahap 3: editor, penyimpanan dan konflik revisi
+
+**CONFIRMED — CI_RELEASE_BLOCKED.** [CI exact fa369d3](https://github.com/notyourgas/coyabag/actions/runs/48973169149) selesai: Frontend QA, Cart Browser QA dan MySQL lulus; MySQL 655 tests / 6.204 assertions. Backend QA berhenti pada audit dependency Composer existing sebelum build/suite SQLite. Lockfile tidak diubah; gate tidak diabaikan. Keseluruhan CI belum hijau dan kandidat belum siap rilis.
+
+**CONFIRMED — IMPLEMENTED / LOCAL_VALIDATED / NOT_DEPLOYED.** Andreas meminta melanjutkan tahap3 editor/penyimpanan. Form kini memakai fondasi komponen untuk informasi dasar, harga, detail/spesifikasi, pengiriman, SEO dan varian awal. Badge tersedia; kategori/koleksi memakai saran string distinct bounded100 tanpa taxonomy baru. Fits/scenes mempertahankan teks berkoma selama mengetik dan diproses saat submit tanpa silent truncation. Slug produk tersimpan tetap ketika nama diedit.
+
+Dirty/saving/saved/conflict ditampilkan dengan bilah simpan responsive. Editor mempertahankan baseline revision/context sendiri; partial props baru tidak menimpa input dirty atau menaikkan expected revision diam-diam. Validasi menghubungkan error/fokus ke field; konflik menampilkan perbandingan snapshot no-store dan memerlukan keputusan eksplisit sebelum membuang input. Navigasi aplikasi memberi pilihan tetap mengedit/keluar; native reload/close memakai beforeunload. Simpan hanya mengonfirmasi informasi produk, bukan universal Save All varian/media.
+
+Review publikasi/pengarsipan memuat ulang product/checklist dan membekukan revisi/context untuk konfirmasi. Incomplete publish disabled, error tidak auto-retry. Preview tersimpan memakai layout/navigasi sama; create redirect dan tautan editor mempertahankan konteks katalog. Save active tidak mengubah snapshot publik, varian atau stok; write/revision/permission existing dipertahankan. Anchor readiness mengikuti bagian baru.
+
+Build, 15 tes Node dan 42 tes fitur/462 assertions lulus. Browser sintetis mencakup edit/save, invalid input/focus, comma list, slug, dirty leave/stay, stale comparison/reload, publish current, incomplete block, create/return context serta desktop1440/mobile360/390. Uji konflik awal yang terkena rebuild manifest tidak dihitung PASS dan diulang pada build tetap; perlindungan input melintasi pergantian release belum divalidasi. Virtual keyboard fisik/native history menyeluruh dan full a11y audit belum diuji.
+
+Production tidak dideploy atau diperiksa ulang. Tidak ada schema/route/permission, provider J&T atau payment flag baru; semua mutasi browser hanya DB disposable tanpa pesanan/pembayaran/vendor. Lockfile dan dependency blocker sebelumnya tetap. Tahap3 selesai pada scope di atas; tahap4 varian/media, tahap5 publikasi/inventori menyeluruh serta UAT checkout/operator/pilot fisik J&T masih terbuka; BUSINESS_READY tidak dinaikkan.
+
+Source [`fa369d31ab457287c86c4e36658829a1c6dccfda`](https://github.com/notyourgas/coyabag/commit/fa369d31ab457287c86c4e36658829a1c6dccfda), branch `codex/coyabag-admin-editor-20261212`, pushed. Baseline tahap2 `d6b3317b11c7231f16bd9fd864982f857e0cf4db`. Laporan `docs/admin-editor-stage3-20261212/README.md`.
+
 ## 2026-12-11 - COYABAG tahap 2: katalog, preview varian dan selection massal
 
 **CONFIRMED — CI_RELEASE_BLOCKED.** [CI exact d6b3317](https://github.com/notyourgas/coyabag/actions/runs/48830582962) selesai: Frontend QA, Cart Browser QA dan MySQL lulus; MySQL 651 tests / 6.172 assertions. Backend QA berhenti pada audit dependency Composer existing sebelum build/suite SQLite. Gate tidak diabaikan; seluruh CI belum hijau dan kandidat belum siap rilis. Detail dependency tidak dimuat di knowledge publik.

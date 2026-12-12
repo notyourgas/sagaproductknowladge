@@ -1,5 +1,15 @@
 # Gaps dan Keputusan Founder
 
+## 2026-12-12 - COYABAG tahap 3: editor, penyimpanan dan konflik revisi
+
+**CONFIRMED — CI_RELEASE_BLOCKED.** [CI exact fa369d3](https://github.com/notyourgas/coyabag/actions/runs/48973169149) selesai: Frontend QA, Cart Browser QA dan MySQL lulus; MySQL 655 tests / 6.204 assertions. Backend QA berhenti pada audit dependency Composer existing sebelum build/suite SQLite. Lockfile tidak diubah; gate tidak diabaikan. Keseluruhan CI belum hijau dan kandidat belum siap rilis.
+
+**CONFIRMED.** Scope editor tahap3 ditutup terbatas implementasi lokal: form/metadata, CSV editing, revisi baseline, validasi/fokus, konflik/perbandingan dan guard navigasi; create context serta preview konsisten. 15 tes Node/42 tes fitur dan smoke browser relevan lulus. Save active tidak mengganti snapshot publik atau stok.
+
+**OPEN.** Tahap4 varian/media dan tahap5 publikasi/inventori menyeluruh, dependency remediation, full regression/checkout/operator serta pilot fisik J&T. Perlindungan dirty input melewati pergantian build/release, seluruh native history/back dan keyboard perangkat fisik belum divalidasi. Tidak ada perubahan production atau peningkatan BUSINESS_READY. Tidak ada konflik keputusan baru; rincian lanjutan tetap proposal.
+
+Source [`fa369d31ab457287c86c4e36658829a1c6dccfda`](https://github.com/notyourgas/coyabag/commit/fa369d31ab457287c86c4e36658829a1c6dccfda), branch `codex/coyabag-admin-editor-20261212`, pushed. Baseline tahap2 `d6b3317b11c7231f16bd9fd864982f857e0cf4db`. Laporan `docs/admin-editor-stage3-20261212/README.md`.
+
 ## 2026-12-11 - COYABAG tahap 2: katalog, preview varian dan selection massal
 
 **CONFIRMED — CI_RELEASE_BLOCKED.** [CI exact d6b3317](https://github.com/notyourgas/coyabag/actions/runs/48830582962) selesai: Frontend QA, Cart Browser QA dan MySQL lulus; MySQL 651 tests / 6.172 assertions. Backend QA berhenti pada audit dependency Composer existing sebelum build/suite SQLite. Gate tidak diabaikan; seluruh CI belum hijau dan kandidat belum siap rilis. Detail dependency tidak dimuat di knowledge publik.
