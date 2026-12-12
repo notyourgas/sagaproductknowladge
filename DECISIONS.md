@@ -1,5 +1,27 @@
 # Riwayat Keputusan Saga Product Knowledge
 
+## DEC-353 - Melanjutkan publikasi dan inventori COYABAG tahap 5
+
+**CONFIRMED — CI_RELEASE_BLOCKED.** [CI exact 4a76cd8](https://github.com/notyourgas/coyabag/actions/runs/49008461189) selesai: Frontend QA, Cart Browser QA dan MySQL lulus; MySQL 665 tests / 6.350 assertions. Backend QA berhenti pada audit dependency di lockfile existing sebelum build/Node/suite SQLite. Lockfile tidak diubah dan gate tidak diabaikan; seluruh CI belum hijau dan kandidat belum siap rilis.
+
+| Field | Isi |
+|---|---|
+| Tanggal | 2026-12-13 |
+| Topik | Review publikasi, penyesuaian stok dan persetujuan |
+| Keputusan | Andreas meminta tahap5 setelah tahap4 dan melanjutkan pengerjaan. |
+| Alasan | Memperjelas snapshot publik serta dampak stok langsung/pending dalam alur operator. |
+| Alternatif | Mengubah stok dari editor produk sebagai absolute set atau menganggap pending sudah diterapkan; tidak dipilih. |
+| Dampak | Perbandingan publikasi dan dialog adjustment bersama dengan policy/receipt/revisi serta approval maker-checker; tidak memberi izin deployment redesign. |
+| Pemberi keputusan | Andreas / founder |
+| Status | CONFIRMED; IMPLEMENTED / LOCAL_VALIDATED / NOT_DEPLOYED; tahap6/regression/UAT dan dependency remediation tetap terbuka. |
+| Dokumen terkait | [Product](products/coyabag/PRODUCT.md), [Dossier](products/coyabag/DOSSIER.md), [Gaps](GAPS.md) |
+
+Melanjutkan DEC-352 tanpa mengubah pricing bisnis, permission server, aktivasi
+J&T/payment atau BUSINESS_READY. Build/27 Node/87 fitur/951 assertions dan smoke
+browser sintetis lulus pada scope laporan; production tidak diperiksa ulang.
+
+Source [`4a76cd83b6cfcaeaa500f04e27abbcf0f917d423`](https://github.com/notyourgas/coyabag/commit/4a76cd83b6cfcaeaa500f04e27abbcf0f917d423), branch `codex/coyabag-admin-publication-inventory-20261212`, pushed. Baseline tahap4 `b2a1f0e496e8923019a0b8e169139a9264f657a8`; laporan `docs/admin-publication-inventory-stage5-20261213/README.md`.
+
 ## DEC-352 - Melanjutkan varian dan media COYABAG tahap 4
 
 **CONFIRMED — CI_RELEASE_BLOCKED.** [CI exact b2a1f0e](https://github.com/notyourgas/coyabag/actions/runs/48978231120) selesai: Frontend QA, Cart Browser QA dan MySQL lulus; MySQL 659 tests / 6.251 assertions. Backend QA berhenti pada audit dependency Composer existing sebelum build/Node/suite SQLite. Lockfile tidak berubah, gate tidak diabaikan; seluruh CI belum hijau dan kandidat belum siap rilis.

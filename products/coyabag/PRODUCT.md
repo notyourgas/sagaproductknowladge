@@ -1,5 +1,22 @@
 # COYABAG Product Knowledge
 
+## 2026-12-13 - COYABAG tahap 5: publikasi, stok dan persetujuan
+
+**CONFIRMED — CI_RELEASE_BLOCKED.** [CI exact 4a76cd8](https://github.com/notyourgas/coyabag/actions/runs/49008461189) selesai: Frontend QA, Cart Browser QA dan MySQL lulus; MySQL 665 tests / 6.350 assertions. Backend QA berhenti pada audit dependency di lockfile existing sebelum build/Node/suite SQLite. Lockfile tidak diubah dan gate tidak diabaikan; seluruh CI belum hijau dan kandidat belum siap rilis.
+
+**CONFIRMED — IMPLEMENTED / LOCAL_VALIDATED / NOT_DEPLOYED.** Andreas meminta tahap5 dan melanjutkan pengerjaan. Review publish memuat ulang checklist/warning, revision/context dan perbandingan data kerja tersimpan dengan snapshot publik terakhir; produk arsip dibedakan dari snapshot yang sedang tayang. Cover retired diabaikan pada data kerja, staging memakai URL privat dengan identitas record terjaga; harga/berat efektif varian diperlihatkan tanpa menganggap stok snapshot sebagai saldo live. Publisher individual dan bulk existing tetap dipakai: active individual, bulk draft/arsip eligible, max25 satu transaksi/all-or-none.
+
+Dialog stok bersama tersedia dari matriks varian, kelompok media warna dan Inventory/alert, membaca saldo no-store serta policy server terbaru. Quantity adalah delta, bukan set saldo akhir; reason sesuai arah, unit bulat, catatan5–240 dan ambang approval tetap mengikuti server. Endpoint existing menambah receipt applied200/pending202 dengan redirect lama; hasil ditentukan server, bukan threshold client. Handler JSON scoped mempertahankan validation422 untuk adjustment/snapshot. Key/revisi dibekukan; submit/close ditahan saat request. Stale mempertahankan input, memperlihatkan saldo terbaru dan membutuhkan adopsi eksplisit sebelum operasi baru; hasil transport tidak pasti tidak di-retry atau direkey otomatis.
+
+Antrean approval memperlihatkan impact stok scoped dan konflik revisi, tanpa raw payload/key operasi. Note/ack, busy/error dan maker-checker/recent-auth/expiry/ledger guard tetap. Pending belum mengubah saldo. Shell Inventory/approval konsisten; ledger, reversal, retur, opname, import/export dan karantina tetap workflow masing-masing.
+
+Build, 27 tes Node dan 87 tes fitur/951 assertions lulus. Browser sintetis desktop1440/mobile360 mencakup validasi/fokus, adjustment kecil, konflik dua tab/input tetap/adopsi eksplisit, pending tanpa saldo berubah, pemohon tanpa keputusan, checker berbeda approve lalu ledger/saldo, konteks varian/media/Inventory dan publish arsip ke tayang. Reservasi/karantina tetap; request konflik tidak menambah movement. URL cover staging dan pemanggilan form approval diperbaiki setelah ditemukan browser, kemudian alur terkait diulang. Console aplikasi akhir tidak mendapat error baru, viewport direset dan tab/server uji ditutup. Header antrean360px tahap4 diverifikasi ulang tidak terpecah per karakter.
+
+Tidak ada deploy, perubahan data production, pricing bisnis, route/schema/permission atau aktivasi J&T/payment. Lockfile tetap; BUSINESS_READY tidak dinaikkan dan production tidak diperiksa ulang. Tahap6 regression/UAT, dependency remediation, checkout/operator production dan pilot fisik J&T tetap terbuka. Browser belum menguji seluruh role/back/history/keyboard perangkat, double click fisik, timeout jaringan, mutasi retur/opname/karantina atau full a11y. Ini implementasi lokal dengan batas uji, bukan full regression/siap rilis.
+
+Source [`4a76cd83b6cfcaeaa500f04e27abbcf0f917d423`](https://github.com/notyourgas/coyabag/commit/4a76cd83b6cfcaeaa500f04e27abbcf0f917d423), branch `codex/coyabag-admin-publication-inventory-20261212`, pushed. Baseline tahap4 `b2a1f0e496e8923019a0b8e169139a9264f657a8`; laporan `docs/admin-publication-inventory-stage5-20261213/README.md`.
+
+
 ## 2026-12-12 - COYABAG tahap 4: varian dan media
 
 **CONFIRMED — CI_RELEASE_BLOCKED.** [CI exact b2a1f0e](https://github.com/notyourgas/coyabag/actions/runs/48978231120) selesai: Frontend QA, Cart Browser QA dan MySQL lulus; MySQL 659 tests / 6.251 assertions. Backend QA berhenti pada audit dependency Composer existing sebelum build/Node/suite SQLite. Lockfile tidak berubah, gate tidak diabaikan; seluruh CI belum hijau dan kandidat belum siap rilis.

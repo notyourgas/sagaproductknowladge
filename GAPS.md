@@ -1,5 +1,16 @@
 # Gaps dan Keputusan Founder
 
+## 2026-12-13 - COYABAG tahap 5: publikasi, stok dan persetujuan
+
+**CONFIRMED — CI_RELEASE_BLOCKED.** [CI exact 4a76cd8](https://github.com/notyourgas/coyabag/actions/runs/49008461189) selesai: Frontend QA, Cart Browser QA dan MySQL lulus; MySQL 665 tests / 6.350 assertions. Backend QA berhenti pada audit dependency di lockfile existing sebelum build/Node/suite SQLite. Lockfile tidak diubah dan gate tidak diabaikan; seluruh CI belum hijau dan kandidat belum siap rilis.
+
+**CONFIRMED.** Scope implementasi tahap5 ditutup lokal dengan build/27 Node/87 fitur/951 assertions dan smoke sintetis untuk publish/adjustment/approval. Header antrean360px yang tertunda pada tahap4 telah diperiksa ulang. Pending approval tidak mengubah saldo dan konflik tidak membuat movement.
+
+**OPEN.** Tahap6 regression/UAT dan dependency remediation sebelum rilis; checkout/operator production serta pilot fisik J&T. Seluruh role/native history/keyboard perangkat, double click fisik, pemutusan jaringan/timeout, mutasi retur/opname/karantina via browser dan full a11y belum diuji turn ini. Workflow domain terkait mendapat regresi backend; bukan klaim full suite browser. Tidak ada perubahan production atau BUSINESS_READY. Tidak ada konflik keputusan baru.
+
+Source [`4a76cd83b6cfcaeaa500f04e27abbcf0f917d423`](https://github.com/notyourgas/coyabag/commit/4a76cd83b6cfcaeaa500f04e27abbcf0f917d423), branch `codex/coyabag-admin-publication-inventory-20261212`, pushed. Baseline tahap4 `b2a1f0e496e8923019a0b8e169139a9264f657a8`; laporan `docs/admin-publication-inventory-stage5-20261213/README.md`.
+
+
 ## 2026-12-12 - COYABAG tahap 4: varian dan media
 
 **CONFIRMED — CI_RELEASE_BLOCKED.** [CI exact b2a1f0e](https://github.com/notyourgas/coyabag/actions/runs/48978231120) selesai: Frontend QA, Cart Browser QA dan MySQL lulus; MySQL 659 tests / 6.251 assertions. Backend QA berhenti pada audit dependency Composer existing sebelum build/Node/suite SQLite. Lockfile tidak berubah, gate tidak diabaikan; seluruh CI belum hijau dan kandidat belum siap rilis.
