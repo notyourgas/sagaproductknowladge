@@ -1,5 +1,9 @@
 # Saga Product Knowledge Changelog
 
+## 2026-12-13 — COYABAG, aktivasi tertunda
+
+**CONFIRMED.** Pemeriksaan production sebelum deploy menunjukkan checkout terblokir pada rilis aktif `20261210-4f13f6a`. Rekonsiliasi pembayaran masih terbuka. Paket `bf515ee` sudah terverifikasi di direktori staging server. Pergantian rilis belum dilakukan. Verifikasi ulang kesiapan production setelah rekonsiliasi, lalu lengkapi UAT dan persetujuan untuk rilis baru. Delapan dokumen diperbarui meliputi profil, dossier, riwayat produk, master, gaps, status sinkronisasi dan dua changelog.
+
 ## 2026-12-13 — COYABAG, penutupan regresi browser produk dan varian
 
 **CONFIRMED / LOCAL_VALIDATED / CI_VERIFIED.** Kedua tes browser produk dan varian lulus dengan data sintetis di desktop dan seluler. Empat job CI lulus pada commit yang sama. Sesuai prioritas Andreas, celah regresi tahap 6 ditutup dengan memperbarui dua skrip pengujian ke kontrol terbaru. Delapan dokumen knowledge diselaraskan, meliputi produk, dossier, riwayat produk, master, gaps, status sinkronisasi dan dua changelog.

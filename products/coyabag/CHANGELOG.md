@@ -1,5 +1,9 @@
 # COYABAG Changelog
 
+## 2026-12-13 — COYABAG, aktivasi tertunda
+
+**CONFIRMED.** Pemeriksaan production sebelum deploy menunjukkan checkout terblokir pada rilis aktif `20261210-4f13f6a`. Rekonsiliasi pembayaran masih terbuka. Paket `bf515ee` sudah terverifikasi di direktori staging server. Pergantian rilis belum dilakukan. Verifikasi ulang kesiapan production setelah rekonsiliasi, lalu lengkapi UAT dan persetujuan untuk rilis baru.
+
 ## 2026-12-13 — COYABAG, penutupan regresi browser produk dan varian
 
 **CONFIRMED / LOCAL_VALIDATED / CI_VERIFIED.** Kedua tes browser produk dan varian lulus dengan data sintetis di desktop dan seluler. Empat job CI lulus pada commit yang sama. Sesuai prioritas Andreas, dua tes diperbarui ke kontrol terbaru untuk menutup celah regresi tahap 6. Cakupan meliputi antrean dan filter, publikasi dan pengarsipan massal, konflik revisi produk, validasi SKU, aktivasi varian, pemulihan edit, serta akun baca saja dan editor tanpa akses inventori.

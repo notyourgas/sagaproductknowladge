@@ -1,5 +1,9 @@
 # Gaps dan Keputusan Founder
 
+## 2026-12-13 — COYABAG, aktivasi tertunda
+
+**CONFIRMED.** Pemeriksaan production sebelum deploy menunjukkan checkout terblokir pada rilis aktif `20261210-4f13f6a`. Rekonsiliasi pembayaran masih terbuka. Paket `bf515ee` sudah terverifikasi di direktori staging server. Pergantian rilis belum dilakukan. Verifikasi ulang kesiapan production setelah rekonsiliasi, lalu lengkapi UAT dan persetujuan untuk rilis baru.
+
 ## 2026-12-13 — COYABAG, penutupan regresi browser produk dan varian
 
 **CONFIRMED.** Celah dua tes browser lama sudah ditutup pada kandidat `v1.0.0-rc.2026121307`. Cakupan meliputi antrean dan filter, publikasi dan pengarsipan massal, konflik revisi produk, validasi SKU, aktivasi varian, pemulihan edit, serta akun baca saja dan editor tanpa akses inventori. UAT operator bisnis, pemeriksaan rilis aktif dan pemulihan sebelum rollout, serta pilot fisik J&T masih terbuka. Kandidat belum dideploy. [Source bf515ee](https://github.com/notyourgas/coyabag/commit/bf515eedd83820b7f9cfb1ee6560861f02d215fc). [CI kandidat](https://github.com/notyourgas/coyabag/actions/runs/49012244454).
