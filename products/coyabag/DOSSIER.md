@@ -1,5 +1,9 @@
 # COYABAG Dossier
 
+## 2026-12-14 — COYABAG, dashboard produk aktif
+
+**CONFIRMED / PRODUCTION_ACTIVATED.** Empat pekerjaan CI lulus. Pengujian server menghasilkan 739 tes lulus, satu dilewati dan 6.929 asersi. Pemulihan terisolasi dan salinan terenkripsi terverifikasi. Rilis tanpa migrasi mempertahankan versi 4f13f6a untuk rollback. Persetujuan mencakup regresi sintetis dan bukti versi lama untuk alur yang tidak berubah. Dua worker aktif dan halaman produk terverifikasi pada lebar 390 dan 1920 piksel. Produksi menjalankan [20261213-bf515ee](https://github.com/notyourgas/coyabag/commit/bf515eedd83820b7f9cfb1ee6560861f02d215fc). Checkout aktif dengan 45/45 pemeriksaan lulus. Uji pembayaran QR baru dan pilot pengiriman fisik J&T masih terbuka.
+
 ## 2026-12-13 — COYABAG, checkout kembali aktif
 
 **CONFIRMED.** Rekonsiliasi pembayaran selesai dan reservasi stok dilepas. API publik mengonfirmasi `COMMERCE_ACTIVE` pada rilis `20261210-4f13f6a` dengan kesiapan 45/45. Konfigurasi host QRIS diperbarui. Uji pembayaran baru masih terbuka. Kandidat admin `bf515ee` sudah terpasang di direktori rilis terpisah, dengan 739 tes lulus, satu dilewati dan pemulihan database terverifikasi. Pemeriksaan kandidat mencapai 43/45. Aktivasi menunggu bukti UAT dan persetujuan rilis yang terikat ke kandidat.

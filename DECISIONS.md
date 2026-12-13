@@ -1,5 +1,9 @@
 # Riwayat Keputusan Saga Product Knowledge
 
+## DEC-355 — Aktivasi dashboard produk COYABAG
+
+**CONFIRMED / PRODUCTION_ACTIVATED.** Pada 13 Desember 2026, Owner menyetujui UAT perangkat lunak dan mengarahkan aktivasi dashboard yang terlaksana pada 14 Desember 2026 supaya operator dapat mengelola varian dari katalog. Alternatifnya adalah mempertahankan dashboard lama. Keputusan berlaku untuk rilis admin dan tidak memperluas lingkup pilot operasional. Lihat products/coyabag/PRODUCT.md dan GAPS.md. Produksi menjalankan [20261213-bf515ee](https://github.com/notyourgas/coyabag/commit/bf515eedd83820b7f9cfb1ee6560861f02d215fc). Checkout aktif dengan 45/45 pemeriksaan lulus. Uji pembayaran QR baru dan pilot pengiriman fisik J&T masih terbuka.
+
 ## DEC-354 — Melanjutkan regresi dan UAT COYABAG tahap 6
 
 **CONFIRMED / CI_VERIFIED / NOT_DEPLOYED.** Empat job kandidat lulus, termasuk audit Composer di Backend QA serta 666 tes MySQL dengan 6.362 assertions. [CI commit 60938d5](https://github.com/notyourgas/coyabag/actions/runs/49010035364).
