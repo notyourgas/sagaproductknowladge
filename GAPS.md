@@ -1,5 +1,9 @@
 # Gaps dan Keputusan Founder
 
+## 2026-12-14 — COYABAG, perbaikan media editor tahap 1
+
+**CONFIRMED / LOCAL_VALIDATED / NOT_DEPLOYED.** Uji lokal menggunakan aset repositori dan origin toko simulasi. Setelah rilis, periksa gambar asli lewat domain admin, perbandingan sampul serta penyimpanan draf. Pilot pembayaran dan pengiriman nyata tetap terpisah. [Kandidat 5a69537](https://github.com/notyourgas/coyabag/commit/5a695371cba2a17418d41ad03a6d79eb3f58ba55). [Empat pemeriksaan CI lulus](https://github.com/notyourgas/coyabag/actions/runs/49142109805). Produksi belum berubah. Aktivasi dan verifikasi langsung masih diperlukan.
+
 ## 2026-12-14 — COYABAG, dashboard produk aktif
 
 **CONFIRMED / PRODUCTION_ACTIVATED.** Kendala persetujuan rilis telah ditutup. Tes checkout sintetis dan verifikasi gateway tidak membuktikan bahwa gambar QR baru dapat dibayar. Produksi menjalankan [20261213-bf515ee](https://github.com/notyourgas/coyabag/commit/bf515eedd83820b7f9cfb1ee6560861f02d215fc). Checkout aktif dengan 45/45 pemeriksaan lulus. Uji pembayaran QR baru dan pilot pengiriman fisik J&T masih terbuka.

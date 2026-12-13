@@ -1,5 +1,9 @@
 # Status Sinkronisasi Saga Product Knowledge
 
+## 2026-12-14 — COYABAG, perbaikan media editor tahap 1
+
+**CONFIRMED / LOCAL_VALIDATED / NOT_DEPLOYED.** Pemeriksaan lokal lulus untuk 101 tes backend terarah, 27 tes admin berbasis Node, build admin dan regresi browser desktop serta seluler. [Kandidat 5a69537](https://github.com/notyourgas/coyabag/commit/5a695371cba2a17418d41ad03a6d79eb3f58ba55). [Empat pemeriksaan CI lulus](https://github.com/notyourgas/coyabag/actions/runs/49142109805). Produksi belum berubah. Aktivasi dan verifikasi langsung masih diperlukan.
+
 ## 2026-12-14 — COYABAG, dashboard produk aktif
 
 **CONFIRMED / PRODUCTION_ACTIVATED.** Persetujuan produksi untuk kandidat sudah tercatat. Pemeriksaan langsung mencakup status checkout, aset admin, kontrol akses, daftar produk, varian, dan worker. Produksi menjalankan [20261213-bf515ee](https://github.com/notyourgas/coyabag/commit/bf515eedd83820b7f9cfb1ee6560861f02d215fc). Checkout aktif dengan 45/45 pemeriksaan lulus. Uji pembayaran QR baru dan pilot pengiriman fisik J&T masih terbuka.

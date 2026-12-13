@@ -1,5 +1,9 @@
 # Saga Product — Master Knowledge for ChatGPT
 
+## 2026-12-14 — COYABAG, perbaikan media editor tahap 1
+
+**CONFIRMED / LOCAL_VALIDATED / NOT_DEPLOYED.** Perbaikan lokal memungkinkan operator memeriksa foto per warna tanpa keluar dari editor. Dashboard produksi sebelumnya masih menggunakan halaman media terpisah. [Kandidat 5a69537](https://github.com/notyourgas/coyabag/commit/5a695371cba2a17418d41ad03a6d79eb3f58ba55). [Empat pemeriksaan CI lulus](https://github.com/notyourgas/coyabag/actions/runs/49142109805). Produksi belum berubah. Aktivasi dan verifikasi langsung masih diperlukan.
+
 ## 2026-12-14 — COYABAG, dashboard produk aktif
 
 **CONFIRMED / PRODUCTION_ACTIVATED.** Dashboard admin katalog dan varian tersedia di produksi. Persetujuan UAT perangkat lunak telah tercatat. Alur publikasi dan inventori tetap dibatasi sesuai peran. Produksi menjalankan [20261213-bf515ee](https://github.com/notyourgas/coyabag/commit/bf515eedd83820b7f9cfb1ee6560861f02d215fc). Checkout aktif dengan 45/45 pemeriksaan lulus. Uji pembayaran QR baru dan pilot pengiriman fisik J&T masih terbuka.

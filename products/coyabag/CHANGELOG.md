@@ -1,5 +1,9 @@
 # COYABAG Changelog
 
+## 2026-12-14 — COYABAG, perbaikan media editor tahap 1
+
+**CONFIRMED / LOCAL_VALIDATED / NOT_DEPLOYED.** Tahap pertama menambahkan galeri di formulir, pintasan dari draf baru ke media dan pemisahan arsip. Perubahan nomor urut yang mempertahankan posisi visual tidak dihitung sebagai suntingan. [Kandidat 5a69537](https://github.com/notyourgas/coyabag/commit/5a695371cba2a17418d41ad03a6d79eb3f58ba55). [Empat pemeriksaan CI lulus](https://github.com/notyourgas/coyabag/actions/runs/49142109805). Produksi belum berubah. Aktivasi dan verifikasi langsung masih diperlukan.
+
 ## 2026-12-14 — COYABAG, dashboard produk aktif
 
 **CONFIRMED / PRODUCTION_ACTIVATED.** Dashboard baru menggantikan 4f13f6a untuk mempermudah pengelolaan katalog. Tes langsung akun Owner memverifikasi tampilan desktop dan seluler serta buka-tutup varian tanpa mengubah stok. Produksi menjalankan [20261213-bf515ee](https://github.com/notyourgas/coyabag/commit/bf515eedd83820b7f9cfb1ee6560861f02d215fc). Checkout aktif dengan 45/45 pemeriksaan lulus. Uji pembayaran QR baru dan pilot pengiriman fisik J&T masih terbuka.

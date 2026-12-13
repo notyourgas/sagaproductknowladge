@@ -1,5 +1,9 @@
 # COYABAG Dossier
 
+## 2026-12-14 — COYABAG, perbaikan media editor tahap 1
+
+**CONFIRMED / LOCAL_VALIDATED / NOT_DEPLOYED.** Foto katalog lama menggunakan alamat etalase yang dikonfigurasi. Unggahan privat tetap dilayani lewat rute admin. Pemeriksaan membedakan berkas yang hilang dari galeri kosong. Urutan dibandingkan per kelompok warna dan galeri umum. Pengujian browser lokal memakai data uji dan 372 WebP dari repositori untuk 504 penempatan pada 11 produk. [Kandidat 5a69537](https://github.com/notyourgas/coyabag/commit/5a695371cba2a17418d41ad03a6d79eb3f58ba55). [Empat pemeriksaan CI lulus](https://github.com/notyourgas/coyabag/actions/runs/49142109805). Produksi belum berubah. Aktivasi dan verifikasi langsung masih diperlukan.
+
 ## 2026-12-14 — COYABAG, dashboard produk aktif
 
 **CONFIRMED / PRODUCTION_ACTIVATED.** Empat pekerjaan CI lulus. Pengujian server menghasilkan 739 tes lulus, satu dilewati dan 6.929 asersi. Pemulihan terisolasi dan salinan terenkripsi terverifikasi. Rilis tanpa migrasi mempertahankan versi 4f13f6a untuk rollback. Persetujuan mencakup regresi sintetis dan bukti versi lama untuk alur yang tidak berubah. Dua worker aktif dan halaman produk terverifikasi pada lebar 390 dan 1920 piksel. Produksi menjalankan [20261213-bf515ee](https://github.com/notyourgas/coyabag/commit/bf515eedd83820b7f9cfb1ee6560861f02d215fc). Checkout aktif dengan 45/45 pemeriksaan lulus. Uji pembayaran QR baru dan pilot pengiriman fisik J&T masih terbuka.
