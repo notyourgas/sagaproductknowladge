@@ -1,5 +1,9 @@
 # Portfolio Changelog
 
+## 2026-12-13 — COYABAG, checkout kembali aktif
+
+**CONFIRMED.** Rekonsiliasi pembayaran selesai dan reservasi stok dilepas. API publik mengonfirmasi `COMMERCE_ACTIVE` pada rilis `20261210-4f13f6a` dengan kesiapan 45/45. Konfigurasi host QRIS diperbarui. Uji pembayaran baru masih terbuka. Kandidat admin `bf515ee` sudah terpasang di direktori rilis terpisah, dengan 739 tes lulus, satu dilewati dan pemulihan database terverifikasi. Pemeriksaan kandidat mencapai 43/45. Aktivasi menunggu bukti UAT dan persetujuan rilis yang terikat ke kandidat.
+
 ## 2026-12-13 — COYABAG, aktivasi tertunda
 
 **CONFIRMED.** Pemeriksaan production sebelum deploy menunjukkan checkout terblokir pada rilis aktif `20261210-4f13f6a`. Rekonsiliasi pembayaran masih terbuka. Paket `bf515ee` sudah terverifikasi di direktori staging server. Pergantian rilis belum dilakukan. Verifikasi ulang kesiapan production setelah rekonsiliasi, lalu lengkapi UAT dan persetujuan untuk rilis baru.
