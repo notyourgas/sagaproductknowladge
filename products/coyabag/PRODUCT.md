@@ -1,5 +1,9 @@
 # COYABAG Product Knowledge
 
+## 2026-12-14 — COYABAG, editor produk ponsel tahap 2
+
+**CONFIRMED / LOCAL_VALIDATED / NOT_DEPLOYED.** Di ponsel, operator melihat foto atau contoh warna, SKU, harga, berat dan saldo per varian. Tautan media membuka warna yang dipilih. Tinjauan publikasi mengarahkan operator ke bagian yang perlu diperbaiki. [Kandidat 08fb465](https://github.com/notyourgas/coyabag/commit/08fb46581b592cf0b9939cf5f79c2fa344ffcf66). [CI lulus](https://github.com/notyourgas/coyabag/actions/runs/49220488074). Produksi belum berubah. Langkah berikutnya adalah uji penerimaan di ponsel.
+
 ## 2026-12-14 — COYABAG, perbaikan media editor tahap 1
 
 **CONFIRMED / LOCAL_VALIDATED / NOT_DEPLOYED.** Editor produk menampilkan sampul, foto umum dan foto warna sebelum operator membuka pengelola lengkap. Pratinjau bisa diperbesar dan dicoba ulang tanpa kehilangan input. [Kandidat 5a69537](https://github.com/notyourgas/coyabag/commit/5a695371cba2a17418d41ad03a6d79eb3f58ba55). [Empat pemeriksaan CI lulus](https://github.com/notyourgas/coyabag/actions/runs/49142109805). Produksi belum berubah. Aktivasi dan verifikasi langsung masih diperlukan.

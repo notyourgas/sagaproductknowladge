@@ -1,5 +1,9 @@
 # COYABAG Dossier
 
+## 2026-12-14 — COYABAG, editor produk ponsel tahap 2
+
+**CONFIRMED / LOCAL_VALIDATED / NOT_DEPLOYED.** Pengujian lokal mencakup 101 tes backend, 27 tes JavaScript dan tiga alur Chrome. Pemeriksaan galeri memakai 11 produk uji dengan 504 penempatan dan 372 berkas WebP berbeda. Saat browser mendeteksi putus koneksi, input dipertahankan selama tab tetap terbuka. Pengiriman ulang dilakukan manual. [Kandidat 08fb465](https://github.com/notyourgas/coyabag/commit/08fb46581b592cf0b9939cf5f79c2fa344ffcf66). [CI lulus](https://github.com/notyourgas/coyabag/actions/runs/49220488074). Produksi belum berubah. Langkah berikutnya adalah uji penerimaan di ponsel.
+
 ## 2026-12-14 — COYABAG, perbaikan media editor tahap 1
 
 **CONFIRMED / LOCAL_VALIDATED / NOT_DEPLOYED.** Foto katalog lama menggunakan alamat etalase yang dikonfigurasi. Unggahan privat tetap dilayani lewat rute admin. Pemeriksaan membedakan berkas yang hilang dari galeri kosong. Urutan dibandingkan per kelompok warna dan galeri umum. Pengujian browser lokal memakai data uji dan 372 WebP dari repositori untuk 504 penempatan pada 11 produk. [Kandidat 5a69537](https://github.com/notyourgas/coyabag/commit/5a695371cba2a17418d41ad03a6d79eb3f58ba55). [Empat pemeriksaan CI lulus](https://github.com/notyourgas/coyabag/actions/runs/49142109805). Produksi belum berubah. Aktivasi dan verifikasi langsung masih diperlukan.
