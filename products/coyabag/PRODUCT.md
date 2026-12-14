@@ -1,5 +1,9 @@
 # COYABAG Product Knowledge
 
+## 2026-12-14 — COYABAG, etalase dan pilihan warna tahap 3
+
+**CONFIRMED / LOCAL_VALIDATED / NOT_DEPLOYED.** Beranda menampilkan kampanye dari konten resmi dan pilihan model berdasarkan warna. Di koleksi dan detail produk, harga, persentase hemat dan ketersediaan mengikuti varian. Keranjang memakai ID varian dan menolak penambahan melebihi stok. [Kandidat d626858](https://github.com/notyourgas/coyabag/commit/d626858e167ff39fa916bc2684462d7c89e2e811). [CI lulus](https://github.com/notyourgas/coyabag/actions/runs/49240446860). Produksi belum berubah. Langkah berikutnya adalah uji penerimaan di ponsel.
+
 ## 2026-12-14 — COYABAG, editor produk ponsel tahap 2
 
 **CONFIRMED / LOCAL_VALIDATED / NOT_DEPLOYED.** Di ponsel, operator melihat foto atau contoh warna, SKU, harga, berat dan saldo per varian. Tautan media membuka warna yang dipilih. Tinjauan publikasi mengarahkan operator ke bagian yang perlu diperbaiki. [Kandidat 08fb465](https://github.com/notyourgas/coyabag/commit/08fb46581b592cf0b9939cf5f79c2fa344ffcf66). [CI lulus](https://github.com/notyourgas/coyabag/actions/runs/49220488074). Produksi belum berubah. Langkah berikutnya adalah uji penerimaan di ponsel.

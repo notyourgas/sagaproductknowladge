@@ -1,5 +1,9 @@
 # COYABAG Dossier
 
+## 2026-12-14 — COYABAG, etalase dan pilihan warna tahap 3
+
+**CONFIRMED / LOCAL_VALIDATED / NOT_DEPLOYED.** Sebanyak 338 tes storefront dan sembilan rangkaian Chrome lulus lokal. Skenario editorial pada lebar 320, 390, 768 dan 1440 piksel memakai stok serta harga simulasi. Pengujian mencakup filter, kembali ke katalog, diskon, batas stok, jumlah dan ID varian dalam keranjang. [Kandidat d626858](https://github.com/notyourgas/coyabag/commit/d626858e167ff39fa916bc2684462d7c89e2e811). [CI lulus](https://github.com/notyourgas/coyabag/actions/runs/49240446860). Produksi belum berubah. Langkah berikutnya adalah uji penerimaan di ponsel.
+
 ## 2026-12-14 — COYABAG, editor produk ponsel tahap 2
 
 **CONFIRMED / LOCAL_VALIDATED / NOT_DEPLOYED.** Pengujian lokal mencakup 101 tes backend, 27 tes JavaScript dan tiga alur Chrome. Pemeriksaan galeri memakai 11 produk uji dengan 504 penempatan dan 372 berkas WebP berbeda. Saat browser mendeteksi putus koneksi, input dipertahankan selama tab tetap terbuka. Pengiriman ulang dilakukan manual. [Kandidat 08fb465](https://github.com/notyourgas/coyabag/commit/08fb46581b592cf0b9939cf5f79c2fa344ffcf66). [CI lulus](https://github.com/notyourgas/coyabag/actions/runs/49220488074). Produksi belum berubah. Langkah berikutnya adalah uji penerimaan di ponsel.

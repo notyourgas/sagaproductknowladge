@@ -6,6 +6,10 @@
 
 Sumber permintaan Andreas dan verifikasi produksi. Commit konfigurasi `e39097f982ba0f0c96d3d7c401dbf5774179c778`.
 
+## 2026-12-14 — COYABAG, etalase dan pilihan warna tahap 3
+
+**CONFIRMED / LOCAL_VALIDATED / NOT_DEPLOYED.** Validasi di perangkat fisik dan aktivasi masih terbuka. Tahap 3 belum mencakup perubahan halaman lookbook, tentang, bantuan atau checkout. Pengujian ini tidak memproses pembayaran maupun pengiriman nyata. [Kandidat d626858](https://github.com/notyourgas/coyabag/commit/d626858e167ff39fa916bc2684462d7c89e2e811). [CI lulus](https://github.com/notyourgas/coyabag/actions/runs/49240446860). Produksi belum berubah. Langkah berikutnya adalah uji penerimaan di ponsel.
+
 ## 2026-12-14 — COYABAG, editor produk ponsel tahap 2
 
 **CONFIRMED / LOCAL_VALIDATED / NOT_DEPLOYED.** Tahap 1 dan 2 belum tersedia bagi operator produksi. Uji penerimaan di perangkat fisik masih diperlukan untuk memeriksa perpindahan warna, unggah dan koreksi sebelum publikasi. Draf luring tidak dijamin bertahan jika tab ditutup. [Kandidat 08fb465](https://github.com/notyourgas/coyabag/commit/08fb46581b592cf0b9939cf5f79c2fa344ffcf66). [CI lulus](https://github.com/notyourgas/coyabag/actions/runs/49220488074). Produksi belum berubah. Langkah berikutnya adalah uji penerimaan di ponsel.
