@@ -1,5 +1,9 @@
 # COYABAG Product Knowledge
 
+## 2026-12-14 — COYABAG, Lookbook, bantuan dan Mini Store tahap 4
+
+**CONFIRMED / LOCAL_VALIDATED / NOT_DEPLOYED.** Pembeli dapat memilih tas dari foto Lookbook yang terhubung ke varian aktif, membaca panduan koleksi, mencari FAQ terverifikasi dan membuka katalog ringkas di /links. Kanal eksternal ditampilkan dari pengaturan toko. [Kandidat ea1ab66](https://github.com/notyourgas/coyabag/commit/ea1ab667b4a5426eadd30fc617495cf7109be0eb). [CI lulus](https://github.com/notyourgas/coyabag/actions/runs/49262598174). Produksi belum berubah. Langkah berikutnya adalah uji penerimaan di ponsel.
+
 ## 2026-12-14 — COYABAG, etalase dan pilihan warna tahap 3
 
 **CONFIRMED / LOCAL_VALIDATED / NOT_DEPLOYED.** Beranda menampilkan kampanye dari konten resmi dan pilihan model berdasarkan warna. Di koleksi dan detail produk, harga, persentase hemat dan ketersediaan mengikuti varian. Keranjang memakai ID varian dan menolak penambahan melebihi stok. [Kandidat d626858](https://github.com/notyourgas/coyabag/commit/d626858e167ff39fa916bc2684462d7c89e2e811). [CI lulus](https://github.com/notyourgas/coyabag/actions/runs/49240446860). Produksi belum berubah. Langkah berikutnya adalah uji penerimaan di ponsel.

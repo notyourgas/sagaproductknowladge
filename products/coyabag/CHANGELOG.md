@@ -1,5 +1,9 @@
 # COYABAG Changelog
 
+## 2026-12-14 — COYABAG, Lookbook, bantuan dan Mini Store tahap 4
+
+**CONFIRMED / LOCAL_VALIDATED / NOT_DEPLOYED.** Permintaan Andreas untuk menyambungkan konten editorial dan belanja diterapkan di Gallery, Lookbook, About, FaqPolicy dan OfficialLinks. Pilihan dari foto mengacu pada produk dan warna. Tautan ke varian yang ditarik tidak dapat digunakan untuk membeli. [Kandidat ea1ab66](https://github.com/notyourgas/coyabag/commit/ea1ab667b4a5426eadd30fc617495cf7109be0eb). [CI lulus](https://github.com/notyourgas/coyabag/actions/runs/49262598174). Produksi belum berubah. Langkah berikutnya adalah uji penerimaan di ponsel.
+
 ## 2026-12-14 — COYABAG, etalase dan pilihan warna tahap 3
 
 **CONFIRMED / LOCAL_VALIDATED / NOT_DEPLOYED.** Atas permintaan Andreas, main.jsx, ProductGrid.jsx, ProductDetail.jsx, gaya dan layanan katalog disesuaikan dengan desain Stitch W0–W2 agar pembeli bisa memilih warna sebelum membuka detail. Foto umum ditandai saat foto warna tidak tersedia. [Kandidat d626858](https://github.com/notyourgas/coyabag/commit/d626858e167ff39fa916bc2684462d7c89e2e811). [CI lulus](https://github.com/notyourgas/coyabag/actions/runs/49240446860). Produksi belum berubah. Langkah berikutnya adalah uji penerimaan di ponsel.

@@ -6,6 +6,10 @@
 
 Sumber permintaan Andreas dan verifikasi produksi. Commit konfigurasi `e39097f982ba0f0c96d3d7c401dbf5774179c778`.
 
+## 2026-12-14 — COYABAG, Lookbook, bantuan dan Mini Store tahap 4
+
+**CONFIRMED / LOCAL_VALIDATED / NOT_DEPLOYED.** Atas permintaan Andreas, alur konten dan belanja COYABAG tahap 4 dicatat di PRODUCT, DOSSIER, CHANGELOG produk, master, portofolio, status sinkronisasi dan pekerjaan tersisa. [Kandidat ea1ab66](https://github.com/notyourgas/coyabag/commit/ea1ab667b4a5426eadd30fc617495cf7109be0eb). [CI lulus](https://github.com/notyourgas/coyabag/actions/runs/49262598174). Produksi belum berubah. Langkah berikutnya adalah uji penerimaan di ponsel.
+
 ## 2026-12-14 — COYABAG, etalase dan pilihan warna tahap 3
 
 **CONFIRMED / LOCAL_VALIDATED / NOT_DEPLOYED.** Atas permintaan Andreas, perubahan alur pemilihan warna di etalase dicatat dalam PRODUCT, DOSSIER, CHANGELOG produk, master, portofolio, status sinkronisasi dan daftar pekerjaan tersisa. [Kandidat d626858](https://github.com/notyourgas/coyabag/commit/d626858e167ff39fa916bc2684462d7c89e2e811). [CI lulus](https://github.com/notyourgas/coyabag/actions/runs/49240446860). Produksi belum berubah. Langkah berikutnya adalah uji penerimaan di ponsel.

@@ -1,5 +1,9 @@
 # COYABAG Dossier
 
+## 2026-12-14 — COYABAG, Lookbook, bantuan dan Mini Store tahap 4
+
+**CONFIRMED / LOCAL_VALIDATED / NOT_DEPLOYED.** Validasi mencakup 342 tes, lima rangkaian browser tahap 4, dan tampilan lokal dengan data katalog publik pada empat lebar layar. Klik kanal hanya dicatat saat ada persetujuan analitik dengan nama kanal dan lokasi klik. Simulasi browser dalam aplikasi belum membuktikan hasil di perangkat fisik. [Kandidat ea1ab66](https://github.com/notyourgas/coyabag/commit/ea1ab667b4a5426eadd30fc617495cf7109be0eb). [CI lulus](https://github.com/notyourgas/coyabag/actions/runs/49262598174). Produksi belum berubah. Langkah berikutnya adalah uji penerimaan di ponsel.
+
 ## 2026-12-14 — COYABAG, etalase dan pilihan warna tahap 3
 
 **CONFIRMED / LOCAL_VALIDATED / NOT_DEPLOYED.** Sebanyak 338 tes storefront dan sembilan rangkaian Chrome lulus lokal. Skenario editorial pada lebar 320, 390, 768 dan 1440 piksel memakai stok serta harga simulasi. Pengujian mencakup filter, kembali ke katalog, diskon, batas stok, jumlah dan ID varian dalam keranjang. [Kandidat d626858](https://github.com/notyourgas/coyabag/commit/d626858e167ff39fa916bc2684462d7c89e2e811). [CI lulus](https://github.com/notyourgas/coyabag/actions/runs/49240446860). Produksi belum berubah. Langkah berikutnya adalah uji penerimaan di ponsel.
