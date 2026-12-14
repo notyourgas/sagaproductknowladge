@@ -1,5 +1,9 @@
 # COYABAG Changelog
 
+## 2026-12-14 — COYABAG, keranjang dan checkout tahap 5
+
+**CONFIRMED / LOCAL_VALIDATED / NOT_DEPLOYED.** Keranjang dan checkout responsif menahan pengiriman pesanan berulang. Uji browser mencakup perubahan jumlah, promo, kedaluwarsa tarif dan penyembunyian QR lama. Uji lokal meliputi 342 tes etalase dan 292 tes backend terpilih. [Kandidat a9e0564](https://github.com/notyourgas/coyabag/commit/a9e05647d06c612c0c4b6556c84399ea0a6cb5e1). [CI lulus](https://github.com/notyourgas/coyabag/actions/runs/49269961877). Produksi belum berubah. Langkah berikutnya adalah verifikasi di perangkat fisik dan pilot setelah rilis.
+
 ## 2026-12-14 — COYABAG, Lookbook, bantuan dan Mini Store tahap 4
 
 **CONFIRMED / LOCAL_VALIDATED / NOT_DEPLOYED.** Permintaan Andreas untuk menyambungkan konten editorial dan belanja diterapkan di Gallery, Lookbook, About, FaqPolicy dan OfficialLinks. Pilihan dari foto mengacu pada produk dan warna. Tautan ke varian yang ditarik tidak dapat digunakan untuk membeli. [Kandidat ea1ab66](https://github.com/notyourgas/coyabag/commit/ea1ab667b4a5426eadd30fc617495cf7109be0eb). [CI lulus](https://github.com/notyourgas/coyabag/actions/runs/49262598174). Produksi belum berubah. Langkah berikutnya adalah uji penerimaan di ponsel.

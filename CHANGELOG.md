@@ -6,6 +6,10 @@
 
 Sumber permintaan Andreas dan verifikasi produksi. Commit konfigurasi `e39097f982ba0f0c96d3d7c401dbf5774179c778`.
 
+## 2026-12-14 — COYABAG, keranjang dan checkout tahap 5
+
+**CONFIRMED / LOCAL_VALIDATED / NOT_DEPLOYED.** Sinkronisasi COYABAG mencakup perubahan checkout, hasil pengujian simulasi QRIS dan J&T, serta status pilot fisik. [Kandidat a9e0564](https://github.com/notyourgas/coyabag/commit/a9e05647d06c612c0c4b6556c84399ea0a6cb5e1). [CI lulus](https://github.com/notyourgas/coyabag/actions/runs/49269961877). Produksi belum berubah. Langkah berikutnya adalah verifikasi di perangkat fisik dan pilot setelah rilis.
+
 ## 2026-12-14 — COYABAG, Lookbook, bantuan dan Mini Store tahap 4
 
 **CONFIRMED / LOCAL_VALIDATED / NOT_DEPLOYED.** Atas permintaan Andreas, alur konten dan belanja COYABAG tahap 4 dicatat di PRODUCT, DOSSIER, CHANGELOG produk, master, portofolio, status sinkronisasi dan pekerjaan tersisa. [Kandidat ea1ab66](https://github.com/notyourgas/coyabag/commit/ea1ab667b4a5426eadd30fc617495cf7109be0eb). [CI lulus](https://github.com/notyourgas/coyabag/actions/runs/49262598174). Produksi belum berubah. Langkah berikutnya adalah uji penerimaan di ponsel.

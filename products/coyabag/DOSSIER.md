@@ -1,5 +1,9 @@
 # COYABAG Dossier
 
+## 2026-12-14 — COYABAG, keranjang dan checkout tahap 5
+
+**CONFIRMED / LOCAL_VALIDATED / NOT_DEPLOYED.** Ringkasan mengikuti nilai pesanan dari server. Uji sintetis mencakup pemulihan formulir, QR gagal atau kedaluwarsa, callback berulang, pelepasan stok, pembuatan resi J&T berulang dan pemantauan kiriman. Pilot fisik belum dijalankan. [Kandidat a9e0564](https://github.com/notyourgas/coyabag/commit/a9e05647d06c612c0c4b6556c84399ea0a6cb5e1). [CI lulus](https://github.com/notyourgas/coyabag/actions/runs/49269961877). Produksi belum berubah. Langkah berikutnya adalah verifikasi di perangkat fisik dan pilot setelah rilis.
+
 ## 2026-12-14 — COYABAG, Lookbook, bantuan dan Mini Store tahap 4
 
 **CONFIRMED / LOCAL_VALIDATED / NOT_DEPLOYED.** Validasi mencakup 342 tes, lima rangkaian browser tahap 4, dan tampilan lokal dengan data katalog publik pada empat lebar layar. Klik kanal hanya dicatat saat ada persetujuan analitik dengan nama kanal dan lokasi klik. Simulasi browser dalam aplikasi belum membuktikan hasil di perangkat fisik. [Kandidat ea1ab66](https://github.com/notyourgas/coyabag/commit/ea1ab667b4a5426eadd30fc617495cf7109be0eb). [CI lulus](https://github.com/notyourgas/coyabag/actions/runs/49262598174). Produksi belum berubah. Langkah berikutnya adalah uji penerimaan di ponsel.
