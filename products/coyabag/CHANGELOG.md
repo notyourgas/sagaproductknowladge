@@ -1,5 +1,9 @@
 # COYABAG Changelog
 
+## 2026-12-14 — COYABAG, persiapan rilis
+
+**CONFIRMED / PREPARED / NOT_ACTIVATED.** Paket admin dan etalase selesai dirakit terpisah di server. Pengujian Linux mencatat 742 lulus dan satu kasus khusus MySQL dilewati. CI MySQL juga lulus. [Kandidat a9e0564](https://github.com/notyourgas/coyabag/commit/a9e05647d06c612c0c4b6556c84399ea0a6cb5e1) menunggu UAT dan persetujuan rilis agar checkout tetap tersedia. [CI lulus](https://github.com/notyourgas/coyabag/actions/runs/49269961877). Versi aktif tetap bf515ee.
+
 ## 2026-12-14 — COYABAG, keranjang dan checkout tahap 5
 
 **CONFIRMED / LOCAL_VALIDATED / NOT_DEPLOYED.** Keranjang dan checkout responsif menahan pengiriman pesanan berulang. Uji browser mencakup perubahan jumlah, promo, kedaluwarsa tarif dan penyembunyian QR lama. Uji lokal meliputi 342 tes etalase dan 292 tes backend terpilih. [Kandidat a9e0564](https://github.com/notyourgas/coyabag/commit/a9e05647d06c612c0c4b6556c84399ea0a6cb5e1). [CI lulus](https://github.com/notyourgas/coyabag/actions/runs/49269961877). Produksi belum berubah. Langkah berikutnya adalah verifikasi di perangkat fisik dan pilot setelah rilis.

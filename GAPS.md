@@ -6,6 +6,10 @@
 
 Sumber permintaan Andreas dan verifikasi produksi. Commit konfigurasi `e39097f982ba0f0c96d3d7c401dbf5774179c778`.
 
+## 2026-12-14 — COYABAG, persiapan rilis
+
+**CONFIRMED / PREPARED / NOT_ACTIVATED.** Perlu penerimaan UAT perangkat lunak dan persetujuan yang terikat versi. Pilot pembayaran dan pengiriman fisik belum dilakukan untuk kandidat ini. [Kandidat a9e0564](https://github.com/notyourgas/coyabag/commit/a9e05647d06c612c0c4b6556c84399ea0a6cb5e1) menunggu UAT dan persetujuan rilis agar checkout tetap tersedia. [CI lulus](https://github.com/notyourgas/coyabag/actions/runs/49269961877). Versi aktif tetap bf515ee.
+
 ## 2026-12-14 — COYABAG, keranjang dan checkout tahap 5
 
 **CONFIRMED / LOCAL_VALIDATED / NOT_DEPLOYED.** Pilot setelah rilis masih memerlukan satu pesanan yang disepakati, konfirmasi pembayaran di server, berat paket aktual, satu resi, serah terima dan bukti pemindaian J&T. [Kandidat a9e0564](https://github.com/notyourgas/coyabag/commit/a9e05647d06c612c0c4b6556c84399ea0a6cb5e1). [CI lulus](https://github.com/notyourgas/coyabag/actions/runs/49269961877). Produksi belum berubah. Langkah berikutnya adalah verifikasi di perangkat fisik dan pilot setelah rilis.

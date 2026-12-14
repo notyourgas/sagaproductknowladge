@@ -1,5 +1,9 @@
 # COYABAG Dossier
 
+## 2026-12-14 — COYABAG, persiapan rilis
+
+**CONFIRMED / PREPARED / NOT_ACTIVATED.** Pemeriksaan artefak, cadangan terenkripsi dan pemulihan terisolasi lulus. Tidak ada migrasi atau pengalihan trafik. [Kandidat a9e0564](https://github.com/notyourgas/coyabag/commit/a9e05647d06c612c0c4b6556c84399ea0a6cb5e1) menunggu UAT dan persetujuan rilis agar checkout tetap tersedia. [CI lulus](https://github.com/notyourgas/coyabag/actions/runs/49269961877). Versi aktif tetap bf515ee.
+
 ## 2026-12-14 — COYABAG, keranjang dan checkout tahap 5
 
 **CONFIRMED / LOCAL_VALIDATED / NOT_DEPLOYED.** Ringkasan mengikuti nilai pesanan dari server. Uji sintetis mencakup pemulihan formulir, QR gagal atau kedaluwarsa, callback berulang, pelepasan stok, pembuatan resi J&T berulang dan pemantauan kiriman. Pilot fisik belum dijalankan. [Kandidat a9e0564](https://github.com/notyourgas/coyabag/commit/a9e05647d06c612c0c4b6556c84399ea0a6cb5e1). [CI lulus](https://github.com/notyourgas/coyabag/actions/runs/49269961877). Produksi belum berubah. Langkah berikutnya adalah verifikasi di perangkat fisik dan pilot setelah rilis.
