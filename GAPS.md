@@ -1,5 +1,11 @@
 # Gaps dan Keputusan Founder
 
+## 2026-12-14 — SagaPOS, login ulang dashboard dan pemeliharaan
+
+**CONFIRMED / PRODUCTION_ACTIVATED.** Konflik sesi login dashboard yang berhasil direproduksi sudah diperbaiki. Kapasitas dan umur backup memenuhi batas pemeriksaan saat verifikasi. Pantau pertumbuhan penyimpanan dan usia backup berikutnya. Jadwal backup otomatis belum diverifikasi. Cakupan laporan periode tetap terbuka.
+
+Sumber permintaan Andreas dan verifikasi produksi. Commit konfigurasi `e39097f982ba0f0c96d3d7c401dbf5774179c778`.
+
 ## 2026-12-14 — COYABAG, perbaikan media editor tahap 1
 
 **CONFIRMED / LOCAL_VALIDATED / NOT_DEPLOYED.** Uji lokal menggunakan aset repositori dan origin toko simulasi. Setelah rilis, periksa gambar asli lewat domain admin, perbandingan sampul serta penyimpanan draf. Pilot pembayaran dan pengiriman nyata tetap terpisah. [Kandidat 5a69537](https://github.com/notyourgas/coyabag/commit/5a695371cba2a17418d41ad03a6d79eb3f58ba55). [Empat pemeriksaan CI lulus](https://github.com/notyourgas/coyabag/actions/runs/49142109805). Produksi belum berubah. Aktivasi dan verifikasi langsung masih diperlukan.

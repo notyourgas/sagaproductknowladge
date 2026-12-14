@@ -1,5 +1,11 @@
 # SagaOPS Dossier
 
+## 2026-12-14 — SagaPOS, login ulang dashboard dan pemeliharaan
+
+**CONFIRMED / PRODUCTION_ACTIVATED.** Konflik sesi saat login ulang berhasil direproduksi. Perbaikan terbatas pada jalur masuk dashboard. Sebanyak 35 tes lulus. Dua tab Chromium berhasil masuk dan memuat data dengan sesi berbeda. Kredensial kosong tetap ditolak. Log Chromebook menunjukkan login berhasil. Aplikasi tetap pada ccc4f5d0c76815c91b6f524db406fcaf1aaea301.
+
+Sumber permintaan Andreas dan verifikasi produksi. Commit konfigurasi `e39097f982ba0f0c96d3d7c401dbf5774179c778`.
+
 ## 2026-12-11 - SagaPOS: audit cakupan laporan penjualan periode
 
 **CONFIRMED / PRODUCTION_AUDIT / OPEN_DATA_COVERAGE_DEFECT.** Pemeriksaan baca-saja atas permintaan Andreas membedakan Ringkasan Harian (`sales/summary`) dari laporan rentang tanggal (`reports/sales`). API laporan periode mengembalikan HTTP 200 tetapi laporan kosong pada satu hari historis, rentang beberapa hari dan satu bulan. Filter BUSINESS_DATE, PAID_AT dan ORDERED_AT sama-sama kosong; CSV berhasil diunduh dan terikat fingerprint snapshot kosong yang sama. Filter tanggal terbalik dan parameter outlet tambahan ditolak 422.

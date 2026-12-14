@@ -1,5 +1,11 @@
 # SagaOPS Changelog
 
+## 2026-12-14 — SagaPOS, login ulang dashboard dan pemeliharaan
+
+**CONFIRMED / PRODUCTION_ACTIVATED.** Perubahan ops/production/render-nginx.mjs dan tests/production-nginx.test.mjs mengatasi penolakan saat login ulang. Backup terenkripsi 13 Desember berhasil dipulihkan secara terisolasi. Arsip lama dipindahkan setelah ukuran dan checksum cocok.
+
+Sumber permintaan Andreas dan verifikasi produksi. Commit konfigurasi `e39097f982ba0f0c96d3d7c401dbf5774179c778`.
+
 ## 2026-12-11 - SagaPOS: audit cakupan laporan penjualan periode
 
 **CONFIRMED / PRODUCTION_AUDIT / OPEN_DATA_COVERAGE_DEFECT.** Pemeriksaan baca-saja atas permintaan Andreas membedakan Ringkasan Harian (`sales/summary`) dari laporan rentang tanggal (`reports/sales`). API laporan periode mengembalikan HTTP 200 tetapi laporan kosong pada satu hari historis, rentang beberapa hari dan satu bulan. Filter BUSINESS_DATE, PAID_AT dan ORDERED_AT sama-sama kosong; CSV berhasil diunduh dan terikat fingerprint snapshot kosong yang sama. Filter tanggal terbalik dan parameter outlet tambahan ditolak 422.
