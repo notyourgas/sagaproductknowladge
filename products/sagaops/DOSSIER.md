@@ -2,9 +2,11 @@
 
 ## 2026-12-18 — SagaPOS, pemulihan printer dan pemuatan dashboard
 
-**CONFIRMED / IMPLEMENTED_NOT_DEPLOYED.** Kandidat SagaPOS memungkinkan Owner memulihkan izin Chrome untuk printer USB yang sama ketika izin lokal hilang sebelum masa berlaku habis. Dashboard Owner mengambil foto saat diperlukan dan membuka riwayat melalui daftar transaksi. Rilis masih menunggu ruang penyimpanan. Pengujian printer fisik di outlet belum selesai.
+**CONFIRMED / PRODUCTION_DEPLOYED.** SagaPOS memungkinkan Owner memulihkan izin Chrome untuk printer USB yang sama ketika izin lokal hilang sebelum masa berlaku habis. Dashboard Owner mengambil foto saat diperlukan dan membuka riwayat melalui daftar transaksi. Login Owner dan tampilan pemulihan sudah diuji di produksi. Hasil cetak fisik di outlet masih perlu dikonfirmasi.
 
-Sebelumnya, server masih menandai printer aktif saat browser kehilangan izin. Pada kandidat baru, Owner masuk dari halaman layanan, memilih iWare yang sama, menyetujui pengalihan izin, lalu memilih Pulihkan izin printer ini dan Mulai layanan. Server menolak pemulihan saat printer masih aktif di tab lain atau hasil cetak perlu diperiksa. Pemulihan mencabut izin lama dan mempertahankan pengaturan serta riwayat cetak. Kegagalan memuat data setelah autentikasi juga mendapat pesan tersendiri.
+Sebelumnya, server masih menandai printer aktif saat browser kehilangan izin. Pada versi baru, Owner masuk dari halaman layanan, memilih iWare yang sama, menyetujui pengalihan izin, lalu memilih Pulihkan izin printer ini dan Mulai layanan. Server menolak pemulihan saat printer masih aktif di tab lain atau hasil cetak perlu diperiksa. Pemulihan mencabut izin lama dan mempertahankan pengaturan serta riwayat cetak. Kegagalan memuat data setelah autentikasi juga mendapat pesan tersendiri.
+
+Dalam pengukuran 18 Desember, respons awal dashboard Owner turun dari 10,66 MB menjadi sekitar 246 KB. Angka ini menggambarkan data saat pengujian. Foto tetap memerlukan sesi Owner.
 
 ## 2026-12-14 — SagaPOS, login ulang dashboard dan pemeliharaan
 

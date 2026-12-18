@@ -2,7 +2,7 @@
 
 ## 2026-12-18 — SagaPOS, pemulihan printer dan pemuatan dashboard
 
-**CONFIRMED / IMPLEMENTED_NOT_DEPLOYED.** Kandidat SagaPOS memungkinkan Owner memulihkan izin Chrome untuk printer USB yang sama ketika izin lokal hilang sebelum masa berlaku habis. Dashboard Owner mengambil foto saat diperlukan dan membuka riwayat melalui daftar transaksi. Rilis masih menunggu ruang penyimpanan. Pengujian printer fisik di outlet belum selesai.
+**CONFIRMED / PRODUCTION_DEPLOYED.** SagaPOS memungkinkan Owner memulihkan izin Chrome untuk printer USB yang sama ketika izin lokal hilang sebelum masa berlaku habis. Dashboard Owner mengambil foto saat diperlukan dan membuka riwayat melalui daftar transaksi. Login Owner dan tampilan pemulihan sudah diuji di produksi. Hasil cetak fisik di outlet masih perlu dikonfirmasi.
 
 ## 2026-12-14 — SagaPOS, login ulang dashboard dan pemeliharaan
 
