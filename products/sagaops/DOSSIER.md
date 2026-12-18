@@ -1,5 +1,11 @@
 # SagaOPS Dossier
 
+## 2026-12-18 — SagaPOS, pemulihan printer dan pemuatan dashboard
+
+**CONFIRMED / IMPLEMENTED_NOT_DEPLOYED.** Kandidat SagaPOS memungkinkan Owner memulihkan izin Chrome untuk printer USB yang sama ketika izin lokal hilang sebelum masa berlaku habis. Dashboard Owner mengambil foto saat diperlukan dan membuka riwayat melalui daftar transaksi. Rilis masih menunggu ruang penyimpanan. Pengujian printer fisik di outlet belum selesai.
+
+Sebelumnya, server masih menandai printer aktif saat browser kehilangan izin. Pada kandidat baru, Owner masuk dari halaman layanan, memilih iWare yang sama, menyetujui pengalihan izin, lalu memilih Pulihkan izin printer ini dan Mulai layanan. Server menolak pemulihan saat printer masih aktif di tab lain atau hasil cetak perlu diperiksa. Pemulihan mencabut izin lama dan mempertahankan pengaturan serta riwayat cetak. Kegagalan memuat data setelah autentikasi juga mendapat pesan tersendiri.
+
 ## 2026-12-14 — SagaPOS, login ulang dashboard dan pemeliharaan
 
 **CONFIRMED / PRODUCTION_ACTIVATED.** Konflik sesi saat login ulang berhasil direproduksi. Perbaikan terbatas pada jalur masuk dashboard. Sebanyak 35 tes lulus. Dua tab Chromium berhasil masuk dan memuat data dengan sesi berbeda. Kredensial kosong tetap ditolak. Log Chromebook menunjukkan login berhasil. Aplikasi tetap pada ccc4f5d0c76815c91b6f524db406fcaf1aaea301.

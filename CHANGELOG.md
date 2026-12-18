@@ -1,5 +1,13 @@
 # Saga Product Knowledge Changelog
 
+## 2026-12-18 — SagaPOS, pemulihan printer dan pemuatan dashboard
+
+**CONFIRMED / IMPLEMENTED_NOT_DEPLOYED.** Kandidat SagaPOS memungkinkan Owner memulihkan izin Chrome untuk printer USB yang sama ketika izin lokal hilang sebelum masa berlaku habis. Dashboard Owner mengambil foto saat diperlukan dan membuka riwayat melalui daftar transaksi. Rilis masih menunggu ruang penyimpanan. Pengujian printer fisik di outlet belum selesai.
+
+Sumber permintaan Andreas dan implementasi SagaOPS `59e0d2a4750674fe7a3a32271ac440cc1e6fd7f5`. Perubahan mencakup layanan WebUSB, API dan tampilan dashboard, serta pemantauan server. Produksi masih memakai aplikasi sebelumnya. Lanjutkan verifikasi rilis dan uji satu cetakan di outlet.
+
+Dokumen terkait meliputi ringkasan produk, dossier, riwayat SagaOPS dan portofolio, master knowledge, GAPS serta SYNC_STATUS.
+
 ## 2026-12-14 — SagaPOS, login ulang dashboard dan pemeliharaan
 
 **CONFIRMED / PRODUCTION_ACTIVATED.** Perbaikan login ulang SagaPOS aktif di produksi. Uji dua tab dan pemeriksaan operasional lulus. Dokumen yang diperbarui meliputi PRODUCT, DOSSIER, CHANGELOG SagaOPS, changelog portofolio, master, status sinkronisasi dan daftar isu.
