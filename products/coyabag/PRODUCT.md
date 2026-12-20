@@ -1,5 +1,9 @@
 # COYABAG Product Knowledge
 
+## 2026-12-21 — COYABAG, desain Stitch dan Mini Store di bio
+
+**CONFIRMED / PRODUCTION_ACTIVATED.** Halaman bio memakai acuan Stitch dengan foto editorial, kanal resmi, Mini Store, filter model, pilihan kanal beli, dan tautan Lookbook. [Halaman bio](https://www.coyabag.com/bio) · [Source cb8636f](https://github.com/notyourgas/coyabag/commit/cb8636f23fb3d8788952beb48b0b40faa9d48108).
+
 ## 2026-12-20 — COYABAG, halaman bio aktif
 
 **CONFIRMED / PRODUCTION_ACTIVATED.** Halaman tautan publik COYABAG tersedia untuk Shopee, TikTok Shop, WhatsApp CS, dan katalog situs. [Halaman bio](https://www.coyabag.com/bio) · [Source 73914c4](https://github.com/notyourgas/coyabag/commit/73914c49aa5674dcd68f1edf6df991b6520bebcb).

@@ -1,5 +1,9 @@
 # COYABAG Changelog
 
+## 2026-12-21 — COYABAG, desain Stitch dan Mini Store di bio
+
+**CONFIRMED / PRODUCTION_ACTIVATED.** Desain Stitch menggantikan halaman bio awal. Uji produksi lulus pada lebar 320, 390, dan 1.440 piksel. [Halaman bio](https://www.coyabag.com/bio) · [Source cb8636f](https://github.com/notyourgas/coyabag/commit/cb8636f23fb3d8788952beb48b0b40faa9d48108).
+
 ## 2026-12-20 — COYABAG, halaman bio aktif
 
 **CONFIRMED / PRODUCTION_ACTIVATED.** Rilis statis bio aktif secara terpisah dari aplikasi utama. Tautan, keyboard, dan tata letak diverifikasi pada lebar 320, 390 dan 1440 piksel. [Halaman bio](https://www.coyabag.com/bio) · [Source 73914c4](https://github.com/notyourgas/coyabag/commit/73914c49aa5674dcd68f1edf6df991b6520bebcb).

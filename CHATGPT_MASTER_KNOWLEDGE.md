@@ -10,6 +10,10 @@
 
 Sumber permintaan Andreas dan verifikasi produksi. Commit konfigurasi `e39097f982ba0f0c96d3d7c401dbf5774179c778`.
 
+## 2026-12-21 — COYABAG, desain Stitch dan Mini Store di bio
+
+**CONFIRMED / PRODUCTION_ACTIVATED.** Bio COYABAG kini mencakup Mini Store dengan katalog aktif serta tautan belanja dan CS. [Halaman bio](https://www.coyabag.com/bio) · [Source cb8636f](https://github.com/notyourgas/coyabag/commit/cb8636f23fb3d8788952beb48b0b40faa9d48108).
+
 ## 2026-12-20 — COYABAG, halaman bio aktif
 
 **CONFIRMED / PRODUCTION_ACTIVATED.** COYABAG mempunyai halaman bio publik untuk belanja dan kontak CS. [Halaman bio](https://www.coyabag.com/bio) · [Source 73914c4](https://github.com/notyourgas/coyabag/commit/73914c49aa5674dcd68f1edf6df991b6520bebcb).

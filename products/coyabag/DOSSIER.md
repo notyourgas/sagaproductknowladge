@@ -1,5 +1,9 @@
 # COYABAG Dossier
 
+## 2026-12-21 — COYABAG, desain Stitch dan Mini Store di bio
+
+**CONFIRMED / PRODUCTION_ACTIVATED.** Mini Store menampilkan pilihan model dan varian yang tersedia dari API katalog publik. Harga berasal dari katalog. Pembelian dimulai dari detail produk atau kanal resmi. [Halaman bio](https://www.coyabag.com/bio) · [Source cb8636f](https://github.com/notyourgas/coyabag/commit/cb8636f23fb3d8788952beb48b0b40faa9d48108).
+
 ## 2026-12-20 — COYABAG, halaman bio aktif
 
 **CONFIRMED / PRODUCTION_ACTIVATED.** Rute bio dan pengalihan dari URL dengan garis miring akhir telah diverifikasi. Katalog dan checkout tetap tersedia setelah penerbitan. [Halaman bio](https://www.coyabag.com/bio) · [Source 73914c4](https://github.com/notyourgas/coyabag/commit/73914c49aa5674dcd68f1edf6df991b6520bebcb).
