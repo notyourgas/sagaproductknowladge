@@ -1,5 +1,9 @@
 # COYABAG Dossier
 
+## 2026-12-20 — COYABAG, QRIS di layar pembayaran
+
+**CONFIRMED / LOCAL_VALIDATED / NOT_DEPLOYED.** SagaDev mengembalikan URL gambar QR terpisah dari URL halaman bayar. Checkout memvalidasi gambar dan menyimpannya bersama sesi pembayaran. [Coya Bag](https://github.com/notyourgas/coyabag/commit/0a5c02207da38d23963b1569656a43245dd30b74) · [Saga Platform](https://github.com/notyourgas/sagabook/commit/aae5ba49eac0dc027458d6a56b5e1da6e20d369d).
+
 ## 2026-12-20 — COYABAG, rilis aktif dan checkout dipulihkan
 
 **CONFIRMED / PRODUCTION_ACTIVATED.** Readiness produksi kembali lulus 45 dari 45 setelah pencatatan hasil uji pemulihan. Verifikasi storefront dan admin lulus. Pilot fisik belum dijalankan. [Source a9e0564](https://github.com/notyourgas/coyabag/commit/a9e05647d06c612c0c4b6556c84399ea0a6cb5e1) · [CI](https://github.com/notyourgas/coyabag/actions/runs/49269961877).

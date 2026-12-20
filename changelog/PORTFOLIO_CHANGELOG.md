@@ -12,6 +12,10 @@ Sumber permintaan Andreas dan implementasi SagaOPS `59e0d2a4750674fe7a3a32271ac4
 
 Sumber permintaan Andreas dan verifikasi produksi. Commit konfigurasi `e39097f982ba0f0c96d3d7c401dbf5774179c778`.
 
+## 2026-12-20 — COYABAG, QRIS di layar pembayaran
+
+**CONFIRMED / LOCAL_VALIDATED / NOT_DEPLOYED.** COYABAG menambahkan tampilan QRIS di kartu pembayaran pada kandidat pengembangan. [Coya Bag](https://github.com/notyourgas/coyabag/commit/0a5c02207da38d23963b1569656a43245dd30b74) · [Saga Platform](https://github.com/notyourgas/sagabook/commit/aae5ba49eac0dc027458d6a56b5e1da6e20d369d).
+
 ## 2026-12-20 — COYABAG, rilis aktif dan checkout dipulihkan
 
 **CONFIRMED / PRODUCTION_ACTIVATED.** COYABAG mengaktifkan rilis storefront dan admin a9e0564, lalu memulihkan checkout melalui uji pemulihan database terisolasi. Pilot fisik belum dijalankan. [Source a9e0564](https://github.com/notyourgas/coyabag/commit/a9e05647d06c612c0c4b6556c84399ea0a6cb5e1) · [CI](https://github.com/notyourgas/coyabag/actions/runs/49269961877).

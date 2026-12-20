@@ -1,5 +1,9 @@
 # COYABAG Product Knowledge
 
+## 2026-12-20 — COYABAG, QRIS di layar pembayaran
+
+**CONFIRMED / LOCAL_VALIDATED / NOT_DEPLOYED.** Kandidat checkout menampilkan QRIS di kartu pembayaran dan menyediakan tautan halaman bayar sebagai cadangan. [Coya Bag](https://github.com/notyourgas/coyabag/commit/0a5c02207da38d23963b1569656a43245dd30b74) · [Saga Platform](https://github.com/notyourgas/sagabook/commit/aae5ba49eac0dc027458d6a56b5e1da6e20d369d).
+
 ## 2026-12-20 — COYABAG, rilis aktif dan checkout dipulihkan
 
 **CONFIRMED / PRODUCTION_ACTIVATED.** Storefront dan admin produksi aktif pada versi a9e0564. Checkout QRIS SagaDev aktif dalam uji terbatas dengan batas Rp500.000 per transaksi dan 5 transaksi per hari. Pilot fisik belum dijalankan. [Source a9e0564](https://github.com/notyourgas/coyabag/commit/a9e05647d06c612c0c4b6556c84399ea0a6cb5e1) · [CI](https://github.com/notyourgas/coyabag/actions/runs/49269961877).
