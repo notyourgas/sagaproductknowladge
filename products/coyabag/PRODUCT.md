@@ -1,5 +1,9 @@
 # COYABAG Product Knowledge
 
+## 2026-12-20 — COYABAG, rilis aktif dan checkout dipulihkan
+
+**CONFIRMED / PRODUCTION_ACTIVATED.** Storefront dan admin produksi aktif pada versi a9e0564. Checkout QRIS SagaDev aktif dalam uji terbatas dengan batas Rp500.000 per transaksi dan 5 transaksi per hari. Pilot fisik belum dijalankan. [Source a9e0564](https://github.com/notyourgas/coyabag/commit/a9e05647d06c612c0c4b6556c84399ea0a6cb5e1) · [CI](https://github.com/notyourgas/coyabag/actions/runs/49269961877).
+
 ## 2026-12-14 — COYABAG, persiapan rilis
 
 **CONFIRMED / PREPARED / NOT_ACTIVATED.** Checkout yang sedang melayani pelanggan menggunakan QRIS SagaDev dalam mode uji terbatas. Status ini belum membuktikan penyelesaian pembayaran baru atau kesiapan transaksi tanpa batas. [Kandidat a9e0564](https://github.com/notyourgas/coyabag/commit/a9e05647d06c612c0c4b6556c84399ea0a6cb5e1) menunggu UAT dan persetujuan rilis agar checkout tetap tersedia. [CI lulus](https://github.com/notyourgas/coyabag/actions/runs/49269961877). Versi aktif tetap bf515ee.

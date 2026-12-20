@@ -10,6 +10,10 @@
 
 Sumber permintaan Andreas dan verifikasi produksi. Commit konfigurasi `e39097f982ba0f0c96d3d7c401dbf5774179c778`.
 
+## 2026-12-20 — COYABAG, rilis aktif dan checkout dipulihkan
+
+**CONFIRMED / PRODUCTION_ACTIVATED.** Storefront dan admin COYABAG a9e0564 aktif. QRIS SagaDev tersedia dalam uji terbatas dan kesiapan produksi telah diverifikasi. Pilot fisik belum dijalankan. [Source a9e0564](https://github.com/notyourgas/coyabag/commit/a9e05647d06c612c0c4b6556c84399ea0a6cb5e1) · [CI](https://github.com/notyourgas/coyabag/actions/runs/49269961877).
+
 ## 2026-12-14 — COYABAG, persiapan rilis
 
 **CONFIRMED / PREPARED / NOT_ACTIVATED.** Checkout aktif menggunakan QRIS SagaDev dalam uji terbatas. Kandidat desain yang baru masih menunggu penerimaan versi terkait. [Kandidat a9e0564](https://github.com/notyourgas/coyabag/commit/a9e05647d06c612c0c4b6556c84399ea0a6cb5e1) menunggu UAT dan persetujuan rilis agar checkout tetap tersedia. [CI lulus](https://github.com/notyourgas/coyabag/actions/runs/49269961877). Versi aktif tetap bf515ee.
