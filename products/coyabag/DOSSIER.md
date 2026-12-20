@@ -1,5 +1,9 @@
 # COYABAG Dossier
 
+## 2026-12-20 — COYABAG, halaman bio aktif
+
+**CONFIRMED / PRODUCTION_ACTIVATED.** Rute bio dan pengalihan dari URL dengan garis miring akhir telah diverifikasi. Katalog dan checkout tetap tersedia setelah penerbitan. [Halaman bio](https://www.coyabag.com/bio) · [Source 73914c4](https://github.com/notyourgas/coyabag/commit/73914c49aa5674dcd68f1edf6df991b6520bebcb).
+
 ## 2026-12-20 — COYABAG, QRIS di layar pembayaran
 
 **CONFIRMED / LOCAL_VALIDATED / NOT_DEPLOYED.** SagaDev mengembalikan URL gambar QR terpisah dari URL halaman bayar. Checkout memvalidasi gambar dan menyimpannya bersama sesi pembayaran. [Coya Bag](https://github.com/notyourgas/coyabag/commit/0a5c02207da38d23963b1569656a43245dd30b74) · [Saga Platform](https://github.com/notyourgas/sagabook/commit/aae5ba49eac0dc027458d6a56b5e1da6e20d369d).
