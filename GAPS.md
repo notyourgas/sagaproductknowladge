@@ -10,6 +10,10 @@
 
 Sumber permintaan Andreas dan verifikasi produksi. Commit konfigurasi `e39097f982ba0f0c96d3d7c401dbf5774179c778`.
 
+## 2026-12-21 — COYABAG, AWB J&T EZ terbit dari admin produksi
+
+**CONFIRMED / PRODUCTION_ACTIVATED.** Penerbitan AWB J&T EZ dari admin untuk pesanan lunas sudah terverifikasi. Uji label dari kanal J&T, serah terima fisik, dan tracking perjalanan masih terbuka. [Source rilis aktif](https://github.com/notyourgas/coyabag/commit/3c3db7346ece451ae35cb860a068f17aff020a1e).
+
 ## 2026-12-21 — COYABAG, QRIS dari CDN produksi dan pembaruan status checkout
 
 **CONFIRMED / PRODUCTION_ACTIVATED.** Perbaikan CDN dan pemeriksaan status otomatis sudah aktif. Verifikasi akhir menunggu pembayaran QRIS oleh penguji, lalu pencocokan status gateway dan layar pesanan. [Source](https://github.com/notyourgas/coyabag/commit/3c3db7346ece451ae35cb860a068f17aff020a1e) · [CI](https://github.com/notyourgas/coyabag/actions/runs/50737588225).
