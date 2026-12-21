@@ -18,7 +18,7 @@ Sumber permintaan Andreas dan verifikasi produksi. Commit konfigurasi `e39097f98
 
 **CONFIRMED / PRODUCTION_DEPLOYED.** Saga Platform mengirim gambar QRIS dan tautan cadangan TokoPay sebagai dua field terpisah. Pemeriksaan kesehatan gateway dari checkout Coya Bag lulus. Rilis terverifikasi tanpa transaksi uang nyata.
 
-**CONFIRMED / PRODUCTION_PREPARED.** Paket Coya Bag lolos CI 4/4, termasuk MySQL, dan uji browser untuk tampilan QRIS, tautan cadangan, serta kedaluwarsa. Aktivasi tampilan baru menunggu autentikasi Owner. Checkout lama masih melayani pesanan. Permintaan Andreas untuk QRIS langsung di layar checkout tercatat pada dokumen produk, dossier, dan changelog Coya Bag serta Saga Platform. [Source Saga Platform](https://github.com/notyourgas/sagabook/commit/e3a4a325e03d5f5f2c310f05b613fc2f723e3d7c) · [Source Coya Bag](https://github.com/notyourgas/coyabag/commit/d3965e24b5bd83aeda169fce5d7d87eaa29d1323).
+**CONFIRMED / PRODUCTION_ACTIVATED.** Checkout Coya Bag `d3965e2` menampilkan QRIS SagaDev langsung di kartu pembayaran jika gateway menyediakan gambar. Tautan bayar tetap tersedia sebagai cadangan. Paket lolos CI 4/4 dan uji browser. Setelah aktivasi Owner, kesiapan checkout produksi lulus 45/45 dan gateway terverifikasi. Pembayaran uang nyata belum diuji pada rilis ini. Permintaan Andreas untuk QRIS langsung di layar checkout tercatat pada dokumen produk, dossier, dan changelog Coya Bag serta Saga Platform. [Source Saga Platform](https://github.com/notyourgas/sagabook/commit/e3a4a325e03d5f5f2c310f05b613fc2f723e3d7c) · [Source Coya Bag](https://github.com/notyourgas/coyabag/commit/d3965e24b5bd83aeda169fce5d7d87eaa29d1323).
 
 ## 2026-12-21 — COYABAG, desain Stitch dan Mini Store di bio
 
