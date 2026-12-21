@@ -1,5 +1,11 @@
 # COYABAG Changelog
 
+## 2026-12-21 — COYABAG, rilis gateway untuk QRIS di layar pembayaran
+
+**CONFIRMED / PRODUCTION_DEPLOYED.** Saga Platform mengirim gambar QRIS dan tautan cadangan TokoPay sebagai dua field terpisah. Pemeriksaan kesehatan gateway dari checkout Coya Bag lulus. Rilis terverifikasi tanpa transaksi uang nyata.
+
+**CONFIRMED / PRODUCTION_PREPARED.** Paket Coya Bag lolos CI 4/4, termasuk MySQL, dan uji browser untuk tampilan QRIS, tautan cadangan, serta kedaluwarsa. Aktivasi tampilan baru menunggu autentikasi Owner. Checkout lama masih melayani pesanan. Permintaan Andreas mencakup QRIS langsung dari kartu pembayaran agar pelanggan dapat membayar dari layar yang sama. [Source Saga Platform](https://github.com/notyourgas/sagabook/commit/e3a4a325e03d5f5f2c310f05b613fc2f723e3d7c) · [Source Coya Bag](https://github.com/notyourgas/coyabag/commit/d3965e24b5bd83aeda169fce5d7d87eaa29d1323).
+
 ## 2026-12-21 — COYABAG, desain Stitch dan Mini Store di bio
 
 **CONFIRMED / PRODUCTION_ACTIVATED.** Desain Stitch menggantikan halaman bio awal. Uji produksi lulus pada lebar 320, 390, dan 1.440 piksel. [Halaman bio](https://www.coyabag.com/bio) · [Source cb8636f](https://github.com/notyourgas/coyabag/commit/cb8636f23fb3d8788952beb48b0b40faa9d48108).

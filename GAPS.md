@@ -10,6 +10,10 @@
 
 Sumber permintaan Andreas dan verifikasi produksi. Commit konfigurasi `e39097f982ba0f0c96d3d7c401dbf5774179c778`.
 
+## 2026-12-21 — COYABAG, rilis gateway untuk QRIS di layar pembayaran
+
+**CONFIRMED / PRODUCTION_PREPARED.** Kandidat checkout Coya Bag menunggu autentikasi Owner untuk aktivasi serta verifikasi QRIS pada checkout produksi setelah aktivasi. Kesiapan koneksi ke Saga Platform sudah diverifikasi. [Source Saga Platform](https://github.com/notyourgas/sagabook/commit/e3a4a325e03d5f5f2c310f05b613fc2f723e3d7c) · [Source Coya Bag](https://github.com/notyourgas/coyabag/commit/d3965e24b5bd83aeda169fce5d7d87eaa29d1323).
+
 ## 2026-12-21 — COYABAG, desain Stitch dan Mini Store di bio
 
 **CONFIRMED / PRODUCTION_ACTIVATED.** Mini Store kini tersedia langsung pada rute bio. Verifikasi ini mencakup navigasi kanal dan detail produk. [Halaman bio](https://www.coyabag.com/bio) · [Source cb8636f](https://github.com/notyourgas/coyabag/commit/cb8636f23fb3d8788952beb48b0b40faa9d48108).

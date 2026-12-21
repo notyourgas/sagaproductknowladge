@@ -1,5 +1,9 @@
 # Saga Platform Dossier
 
+## 2026-12-21 — COYABAG, rilis gateway untuk QRIS di layar pembayaran
+
+**CONFIRMED / PRODUCTION_DEPLOYED.** Saga Platform mengirim gambar QRIS dan tautan cadangan TokoPay sebagai dua field terpisah. Pemeriksaan kesehatan gateway dari checkout Coya Bag lulus. Rilis terverifikasi tanpa transaksi uang nyata. Rilis memakai profil pemulihan pembayaran Coya Bag. Pengujian Laravel dan kontrak MySQL platform lulus. [Source Saga Platform](https://github.com/notyourgas/sagabook/commit/e3a4a325e03d5f5f2c310f05b613fc2f723e3d7c) · [CI Saga Platform](https://github.com/notyourgas/sagabook/actions/runs/50718291791).
+
 ## 2026-11-29 - Klaim voucher lebih ringkas dan rata tengah
 
 **CONFIRMED / PRODUCTION_DEPLOYED / PRODUCTION_ACTIVATED.** Menindaklanjuti arahan Andreas agar desain lebih padat, minim teks dan rata tengah, kartu kode kini memuat ikon hadiah kecil, judul “Klaim voucher”, input, tombol “Periksa kode” dan catatan satu kali per akun. Eyebrow dan paragraf pembuka dihapus; label input tetap tersedia bagi pembaca layar. Kolom kode dan header rata tengah, input tetap 48 px dan tombol minimal 46 px. Rincian manfaat, masa berlaku serta konfirmasi tetap muncul setelah pemeriksaan kode. Ini penyempurnaan visual; manfaat, kuota, login dan aturan klaim tidak berubah.
