@@ -10,6 +10,10 @@
 
 Sumber permintaan Andreas dan verifikasi produksi. Commit konfigurasi `e39097f982ba0f0c96d3d7c401dbf5774179c778`.
 
+## 2026-12-21 — COYABAG, QRIS dari CDN produksi dan pembaruan status checkout
+
+**CONFIRMED / PRODUCTION_ACTIVATED.** Perbaikan CDN dan pemeriksaan status otomatis sudah aktif. Verifikasi akhir menunggu pembayaran QRIS oleh penguji, lalu pencocokan status gateway dan layar pesanan. [Source](https://github.com/notyourgas/coyabag/commit/3c3db7346ece451ae35cb860a068f17aff020a1e) · [CI](https://github.com/notyourgas/coyabag/actions/runs/50737588225).
+
 ## 2026-12-21 — COYABAG, rilis gateway untuk QRIS di layar pembayaran
 
 **CONFIRMED / PRODUCTION_ACTIVATED.** Checkout inline QRIS sudah aktif setelah autentikasi Owner. Checkout dan koneksi Saga Platform lulus verifikasi produksi. Verifikasi pembayaran QRIS dengan uang nyata masih terbuka. [Source Saga Platform](https://github.com/notyourgas/sagabook/commit/e3a4a325e03d5f5f2c310f05b613fc2f723e3d7c) · [Source Coya Bag](https://github.com/notyourgas/coyabag/commit/d3965e24b5bd83aeda169fce5d7d87eaa29d1323).
