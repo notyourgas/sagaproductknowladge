@@ -1,5 +1,11 @@
 # COYABAG Dossier
 
+## 2026-12-22 — COYABAG, gratis ongkir regional aktif di produksi
+
+**CONFIRMED / PRODUCTION_ACTIVATED.** Atas arahan Andreas, checkout publik COYABAG otomatis memberi ongkir Rp0 untuk J&T EZ ke Jawa Timur, Jawa Tengah, dan Jawa Barat tanpa minimum belanja. Tarif asli kurir tetap tercatat untuk rekonsiliasi.
+
+Checkout web produksi dan API tarif sama-sama menunjukkan Rp0 untuk sampel Kota Madiun, Kota Semarang, dan Kota Bandung. Sampel Jakarta Barat tetap Rp13.000. Pengujian berhenti di ringkasan checkout. Rilis `20261222-2ee6bdd` terverifikasi di runtime. CI exact commit lulus. Suite native lulus 750 tes dengan satu skip. Restore MySQL terisolasi dan 45 pemeriksaan readiness lulus. Rollback aplikasi tersedia pada `20261221-60bfd23`. [Source rilis](https://github.com/notyourgas/coyabag/commit/2ee6bddcce71dec5bbfde6414817fb5d0018c36e) · [CI](https://github.com/notyourgas/coyabag/actions/runs/50965459941).
+
 ## 2026-12-22 — COYABAG, gratis ongkir regional J&T EZ
 
 **CONFIRMED / LOCAL_VALIDATED.** Checkout COYABAG menerapkan ongkir Rp0 otomatis untuk J&T EZ ke Jawa Timur, Jawa Tengah, dan Jawa Barat tanpa minimum nominal belanja. Tarif J&T tetap tercatat untuk operasional. Aktivasi produksi masih tertunda.
