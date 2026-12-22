@@ -1,5 +1,9 @@
 # COYABAG Product Knowledge
 
+## 2026-12-22 — COYABAG, gratis ongkir regional J&T EZ
+
+**CONFIRMED / LOCAL_VALIDATED.** Checkout COYABAG menerapkan ongkir Rp0 otomatis untuk J&T EZ ke Jawa Timur, Jawa Tengah, dan Jawa Barat tanpa minimum nominal belanja. Tarif J&T tetap tercatat untuk operasional. Aktivasi produksi masih tertunda. [Source](https://github.com/notyourgas/coyabag/commit/a7e7362de5b569d951c4f2456cb4907224614c44).
+
 ## 2026-12-22 — COYABAG, cetak label resmi J&T dari admin
 
 **CONFIRMED / PRODUCTION_ACTIVATED.** Atas permintaan Andreas, detail pengiriman admin kini menyediakan **Cetak Label J&T** setelah AWB memenuhi syarat. Tombol membuka PDF resmi J&T melalui admin. Pengambilan PDF untuk satu AWB yang sudah terbit berhasil diverifikasi dengan sesi Owner di produksi saat status masih siap kirim. [Source rilis](https://github.com/notyourgas/coyabag/commit/60bfd23aac8c6dc1855db7ee8939b49c37186904) · [CI](https://github.com/notyourgas/coyabag/actions/runs/50839352093).

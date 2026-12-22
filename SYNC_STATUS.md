@@ -1,5 +1,11 @@
 # Status Sinkronisasi Saga Product Knowledge
 
+## 2026-12-22 — COYABAG, gratis ongkir regional J&T EZ
+
+**CONFIRMED / LOCAL_VALIDATED.** Checkout COYABAG menerapkan ongkir Rp0 otomatis untuk J&T EZ ke Jawa Timur, Jawa Tengah, dan Jawa Barat tanpa minimum nominal belanja. Tarif J&T tetap tercatat untuk operasional. Aktivasi produksi masih tertunda.
+
+Pengujian lokal mencakup ketiga provinsi dengan subtotal Rp1.000, tarif normal di luar cakupan, pengaturan nonaktif, serta tampilan ringkasan sebelum dan setelah pembuatan pesanan. Backend lulus 35 tes terarah dan storefront lulus 342 tes unit serta uji checkout browser. [Source](https://github.com/notyourgas/coyabag/commit/a7e7362de5b569d951c4f2456cb4907224614c44).
+
 ## 2026-12-18 — SagaPOS, pemulihan printer dan pemuatan dashboard
 
 **CONFIRMED / PRODUCTION_DEPLOYED.** SagaPOS memungkinkan Owner memulihkan izin Chrome untuk printer USB yang sama ketika izin lokal hilang sebelum masa berlaku habis. Dashboard Owner mengambil foto saat diperlukan dan membuka riwayat melalui daftar transaksi. Login Owner dan tampilan pemulihan sudah diuji di produksi. Hasil cetak fisik di outlet masih perlu dikonfirmasi.

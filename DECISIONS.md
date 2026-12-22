@@ -1,5 +1,9 @@
 # Riwayat Keputusan Saga Product Knowledge
 
+## DEC-356 — Gratis ongkir COYABAG tanpa minimum belanja
+
+**CONFIRMED.** Pada 22 Desember 2026, Andreas menetapkan gratis ongkir tanpa minimum belanja untuk tujuan Jawa Timur, Jawa Tengah, dan Jawa Barat. Implementasi menerapkan kebijakan ini pada J&T EZ. [Source](https://github.com/notyourgas/coyabag/commit/a7e7362de5b569d951c4f2456cb4907224614c44).
+
 ## DEC-355 — Aktivasi dashboard produk COYABAG
 
 **CONFIRMED / PRODUCTION_ACTIVATED.** Pada 13 Desember 2026, Owner menyetujui UAT perangkat lunak dan mengarahkan aktivasi dashboard yang terlaksana pada 14 Desember 2026 supaya operator dapat mengelola varian dari katalog. Alternatifnya adalah mempertahankan dashboard lama. Keputusan berlaku untuk rilis admin dan tidak memperluas lingkup pilot operasional. Lihat products/coyabag/PRODUCT.md dan GAPS.md. Produksi menjalankan [20261213-bf515ee](https://github.com/notyourgas/coyabag/commit/bf515eedd83820b7f9cfb1ee6560861f02d215fc). Checkout aktif dengan 45/45 pemeriksaan lulus. Uji pembayaran QR baru dan pilot pengiriman fisik J&T masih terbuka.

@@ -1,5 +1,9 @@
 # Gaps dan Keputusan Founder
 
+## 2026-12-22 — COYABAG, gratis ongkir regional J&T EZ
+
+**CONFIRMED / LOCAL_VALIDATED.** Gratis ongkir regional COYABAG sudah diuji di lokal. Aktivasi dan verifikasi checkout produksi masih terbuka. [Source](https://github.com/notyourgas/coyabag/commit/a7e7362de5b569d951c4f2456cb4907224614c44).
+
 ## 2026-12-18 — SagaPOS, pemulihan printer dan pemuatan dashboard
 
 **CONFIRMED / PRODUCTION_DEPLOYED.** SagaPOS memungkinkan Owner memulihkan izin Chrome untuk printer USB yang sama ketika izin lokal hilang sebelum masa berlaku habis. Dashboard Owner mengambil foto saat diperlukan dan membuka riwayat melalui daftar transaksi. Login Owner dan tampilan pemulihan sudah diuji di produksi. Hasil cetak fisik di outlet masih perlu dikonfirmasi.
