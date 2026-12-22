@@ -1,5 +1,9 @@
 # COYABAG Dossier
 
+## 2026-12-22 — COYABAG, cetak label resmi J&T dari admin
+
+**CONFIRMED / PRODUCTION_ACTIVATED.** Atas permintaan Andreas, detail pengiriman admin kini menyediakan **Cetak Label J&T** setelah AWB memenuhi syarat. Tombol membuka PDF resmi J&T melalui admin. Pengambilan PDF untuk satu AWB yang sudah terbit berhasil diverifikasi dengan sesi Owner di produksi saat status masih siap kirim. Sampel PDF berukuran sekitar 100 × 100 mm. Kunci cetak tersimpan terenkripsi. Endpoint admin memeriksa izin pengiriman dan mengarahkan pengunjung yang belum login ke halaman masuk. Pemeriksaan runtime lulus 45/45. [Source rilis](https://github.com/notyourgas/coyabag/commit/60bfd23aac8c6dc1855db7ee8939b49c37186904) · [CI](https://github.com/notyourgas/coyabag/actions/runs/50839352093).
+
 ## 2026-12-21 — COYABAG, AWB J&T EZ terbit dari admin produksi
 
 **CONFIRMED / PRODUCTION_ACTIVATED.** Pada uji operasional yang diminta Andreas, admin berhasil menerbitkan satu AWB J&T EZ untuk pesanan yang sudah lunas dan packing terverifikasi. AWB tampil dan tersimpan pada pengiriman. Paket masih siap kirim, dengan serah terima fisik dan tracking perjalanan menunggu pelaksanaan. Mode pengiriman adalah drop-off. Pemeriksaan produksi mengonfirmasi satu operasi buat order yang selesai dan status pengiriman tetap siap kirim. [Source rilis aktif](https://github.com/notyourgas/coyabag/commit/3c3db7346ece451ae35cb860a068f17aff020a1e).

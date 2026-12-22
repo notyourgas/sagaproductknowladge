@@ -10,6 +10,10 @@
 
 Sumber permintaan Andreas dan verifikasi produksi. Commit konfigurasi `e39097f982ba0f0c96d3d7c401dbf5774179c778`.
 
+## 2026-12-22 — COYABAG, cetak label resmi J&T dari admin
+
+**CONFIRMED / PRODUCTION_ACTIVATED.** Unduhan label resmi J&T dari admin untuk satu pengiriman siap kirim sudah lulus. Uji cetak fisik, serah terima paket, dan tracking perjalanan masih terbuka. [Source rilis](https://github.com/notyourgas/coyabag/commit/60bfd23aac8c6dc1855db7ee8939b49c37186904) · [CI](https://github.com/notyourgas/coyabag/actions/runs/50839352093).
+
 ## 2026-12-21 — COYABAG, AWB J&T EZ terbit dari admin produksi
 
 **CONFIRMED / PRODUCTION_ACTIVATED.** Penerbitan AWB J&T EZ dari admin untuk pesanan lunas sudah terverifikasi. Uji label dari kanal J&T, serah terima fisik, dan tracking perjalanan masih terbuka. [Source rilis aktif](https://github.com/notyourgas/coyabag/commit/3c3db7346ece451ae35cb860a068f17aff020a1e).
