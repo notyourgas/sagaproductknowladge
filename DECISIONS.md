@@ -1,5 +1,9 @@
 # Riwayat Keputusan Saga Product Knowledge
 
+## DEC-357 — Voucher menggantikan gratis ongkir otomatis COYABAG
+
+**CONFIRMED / PRODUCTION_ACTIVATED.** Atas arahan Andreas, gratis ongkir otomatis J&T EZ dinonaktifkan melalui konfigurasi produksi pada rilis aktif `20261222-2ee6bdd`. Checkout memakai tarif kurir normal sampai pembeli memasukkan voucher gratis ongkir yang valid. Pembuatan voucher menjadi tanggung jawab owner. [Source rilis](https://github.com/notyourgas/coyabag/commit/2ee6bddcce71dec5bbfde6414817fb5d0018c36e).
+
 ## DEC-356 — Gratis ongkir COYABAG tanpa minimum belanja
 
 **CONFIRMED.** Pada 22 Desember 2026, Andreas menetapkan gratis ongkir tanpa minimum belanja untuk tujuan Jawa Timur, Jawa Tengah, dan Jawa Barat. Implementasi menerapkan kebijakan ini pada J&T EZ. [Source](https://github.com/notyourgas/coyabag/commit/a7e7362de5b569d951c4f2456cb4907224614c44).

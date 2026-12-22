@@ -1,5 +1,9 @@
 # Status Sinkronisasi Saga Product Knowledge
 
+## 2026-12-22 — COYABAG, gratis ongkir melalui voucher
+
+**CONFIRMED / PRODUCTION_ACTIVATED.** Atas arahan Andreas, gratis ongkir otomatis J&T EZ dinonaktifkan melalui konfigurasi produksi pada rilis aktif `20261222-2ee6bdd`. Checkout memakai tarif kurir normal sampai pembeli memasukkan voucher gratis ongkir yang valid. Pembuatan voucher menjadi tanggung jawab owner. Quote live tanpa voucher menunjukkan Rp7.000 untuk sampel Madiun, Rp15.000 untuk Semarang, Rp18.000 untuk Bandung, dan Rp13.000 untuk Jakarta Barat. Tidak ada quote gratis ongkir otomatis lama yang masih berlaku saat diperiksa. [Source rilis](https://github.com/notyourgas/coyabag/commit/2ee6bddcce71dec5bbfde6414817fb5d0018c36e).
+
 ## 2026-12-22 — COYABAG, gratis ongkir regional aktif di produksi
 
 **CONFIRMED / PRODUCTION_ACTIVATED.** Atas arahan Andreas, checkout publik COYABAG otomatis memberi ongkir Rp0 untuk J&T EZ ke Jawa Timur, Jawa Tengah, dan Jawa Barat tanpa minimum belanja. Tarif asli kurir tetap tercatat untuk rekonsiliasi.
