@@ -1,5 +1,9 @@
 # Saga Product — Master Knowledge for ChatGPT
 
+## 2026-12-23 — COYABAG, cakupan provinsi untuk voucher
+
+**CONFIRMED / LOCAL_VALIDATED.** Form promo dapat membatasi voucher ke beberapa provinsi tujuan. Checkout memeriksa provinsi dari alamat terverifikasi saat menerapkan kode dan membuat pesanan. Promo tanpa pembatasan tetap berlaku seperti sebelumnya. Kandidat belum dirilis ke produksi. [Source kandidat](https://github.com/notyourgas/coyabag/commit/624b2e02860bc05eac28a9375e63f36cec83e545).
+
 ## 2026-12-22 — COYABAG, gratis ongkir melalui voucher
 
 **CONFIRMED / PRODUCTION_ACTIVATED.** Atas arahan Andreas, gratis ongkir otomatis J&T EZ dinonaktifkan melalui konfigurasi produksi pada rilis aktif `20261222-2ee6bdd`. Checkout memakai tarif kurir normal sampai pembeli memasukkan voucher gratis ongkir yang valid. Pembuatan voucher menjadi tanggung jawab owner. [Source rilis](https://github.com/notyourgas/coyabag/commit/2ee6bddcce71dec5bbfde6414817fb5d0018c36e).
