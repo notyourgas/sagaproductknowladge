@@ -1,5 +1,11 @@
 # Saga Platform Changelog
 
+## 2026-12-27 — Saga Member, auth sesi pelanggan persisten
+
+**CONFIRMED / LOCAL_VALIDATED / IMPLEMENTED_NOT_DEPLOYED / PRODUCTION_UNCHANGED.** Access token 3600 detik diperbarui dengan rotating HttpOnly refresh token; restore berjalan saat startup dan sesi tidak dibuang pada temporary network error. Idle 120 hari dan batas absolut 365 hari. Owner tetap satu jam, kasir tetap terpisah. Tidak menyimpan password atau mengubah RLS.
+
+Frontend [1b4301c](https://github.com/notyourgas/saga-member/commit/1b4301ccd373420671c7b0de7e1405b1d7c540f5); Customer Platform [795a0ab](https://github.com/notyourgas/saga-customer-platform/commit/795a0ab81f0dfc13063f885d232dbab4f561c19e). Check dan 669 tes PWA lulus; 88 file tes platform lulus, termasuk refresh/restoration hingga 90 hari dan restart. Tiga tes opsional PostgreSQL native tidak berjalan. Browser auth masih OPEN karena pemeriksaan kontras login yang sama gagal pada source parent. Kandidat tidak dideploy; API produksi mengembalikan 503 saat diperiksa. Rincian ada di [Dossier](DOSSIER.md) dan [Gaps](../../GAPS.md).
+
 ## 2026-12-21 — COYABAG, rilis gateway untuk QRIS di layar pembayaran
 
 **CONFIRMED / PRODUCTION_DEPLOYED.** Saga Platform mengirim gambar QRIS dan tautan cadangan TokoPay sebagai dua field terpisah. Pemeriksaan kesehatan gateway dari checkout Coya Bag lulus. Rilis terverifikasi tanpa transaksi uang nyata. Perubahan kontrak mendukung permintaan Andreas agar Coya Bag dapat menampilkan QRIS dalam kartu pembayaran. [Source Saga Platform](https://github.com/notyourgas/sagabook/commit/e3a4a325e03d5f5f2c310f05b613fc2f723e3d7c).

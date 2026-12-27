@@ -1,5 +1,13 @@
 # Saga Platform Product Knowledge
 
+## 2026-12-27 — Saga Member, sesi pelanggan persisten
+
+**CONFIRMED / LOCAL_VALIDATED / IMPLEMENTED_NOT_DEPLOYED / PRODUCTION_UNCHANGED / BUSINESS_READY=false.** Kandidat auth mempertahankan sesi pelanggan dengan access token satu jam dan refresh token yang berotasi, tersimpan pada cookie HttpOnly. Aplikasi memulihkan sesi saat dibuka, mencoba refresh saat token kedaluwarsa, dan mempertahankan sesi saat jaringan sementara bermasalah. Masa idle maksimal 120 hari; batas absolut 365 hari. Logout manual, session revoked/invalid, sesi Owner satu jam, dan auth kasir tetap memiliki batas masing-masing. Password tidak disimpan dan RLS tidak diubah.
+
+Source: [frontend 1b4301c](https://github.com/notyourgas/saga-member/commit/1b4301ccd373420671c7b0de7e1405b1d7c540f5) dan [Customer Platform 795a0ab](https://github.com/notyourgas/saga-customer-platform/commit/795a0ab81f0dfc13063f885d232dbab4f561c19e). Static check dan 669 tes frontend lulus; 88 file tes platform lulus, termasuk simulasi jeda 7/30/90 hari, refresh, restart, invalid session, network retry, serta logout. Tiga tes opsional PostgreSQL native tidak berjalan. Browser auth belum dinyatakan PASS: pemeriksaan aksesibilitas login menemukan kontras rendah yang sama pada kandidat dan commit sebelumnya.
+
+Kandidat belum dideploy. Pada pemeriksaan read-only 27 Desember, HTML publik merespons 200 tetapi `/v1/health` merespons 503. Jadi hasil login pada produksi dan pemulihan runtime belum diverifikasi; temuan runtime dicatat pada [GAPS](../../GAPS.md).
+
 ## 2026-12-21 — COYABAG, rilis gateway untuk QRIS di layar pembayaran
 
 **CONFIRMED / PRODUCTION_DEPLOYED.** Saga Platform mengirim gambar QRIS dan tautan cadangan TokoPay sebagai dua field terpisah. Pemeriksaan kesehatan gateway dari checkout Coya Bag lulus. Rilis terverifikasi tanpa transaksi uang nyata. [Source Saga Platform](https://github.com/notyourgas/sagabook/commit/e3a4a325e03d5f5f2c310f05b613fc2f723e3d7c).

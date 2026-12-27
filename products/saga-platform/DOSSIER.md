@@ -1,5 +1,13 @@
 # Saga Platform Dossier
 
+## 2026-12-27 — Saga Member, persistensi sesi pelanggan
+
+**CONFIRMED / LOCAL_VALIDATED / IMPLEMENTED_NOT_DEPLOYED.** Perubahan berpasangan pada [frontend 1b4301c](https://github.com/notyourgas/saga-member/commit/1b4301ccd373420671c7b0de7e1405b1d7c540f5) dan [Customer Platform 795a0ab](https://github.com/notyourgas/saga-customer-platform/commit/795a0ab81f0dfc13063f885d232dbab4f561c19e). Browser memakai singleton client, memulihkan sesi sebelum auth guard memutuskan redirect, memperbarui token otomatis, dan tidak menghapus sesi untuk error jaringan sementara. Backend memakai access token 3600 detik, refresh token HttpOnly yang berotasi, batas idle 120 hari dan absolute 365 hari. Refresh token tidak disimpan sebagai nilai yang dapat dibaca JavaScript. Logout dan revocation tetap berlaku. Owner tetap satu jam; kasir/operator memakai auth terpisah. Tidak ada perubahan UI desain, password storage, migration atau RLS.
+
+Validasi: static contract PASS, 669/669 tes PWA, 88 berkas suite platform PASS; tes persistent auth mencakup restart dan 0/7/30/90 hari, expiry, rotasi, retry response, invalid/revoked session, CSRF, logout dan Owner/cashier boundaries. Tiga tes eksternal PostgreSQL opsional di-skip. Tes browser auth berhenti pada temuan `color-contrast` di halaman login; kandidat dan parent tepat `cd21c67` menunjukkan temuan sama. Browser mobile UI yang lebih luas juga berhenti pada Reward demo selector yang tidak ditemukan di kandidat maupun baseline. Perubahan auth tidak mengubah stylesheet atau markup desain; browser interaction belum diberi status PASS.
+
+**Produksi belum berubah.** Release live yang teramati masih `20261128T191723Z-c8dc03e-r0u`; kandidat auth tidak terpasang. Pemeriksaan read-only: `/` 200, `/runtime-health` menandai web process ready, sedangkan `/v1/health` 503. API readiness menunjukkan kegagalan persistensi state yang memerlukan pemulihan dari state commit terakhir. Log monitor yang tersedia tidak mengidentifikasi exception DB awal. Tidak dilakukan restart atau restore produksi.
+
 ## 2026-12-21 — COYABAG, rilis gateway untuk QRIS di layar pembayaran
 
 **CONFIRMED / PRODUCTION_DEPLOYED.** Saga Platform mengirim gambar QRIS dan tautan cadangan TokoPay sebagai dua field terpisah. Pemeriksaan kesehatan gateway dari checkout Coya Bag lulus. Rilis terverifikasi tanpa transaksi uang nyata. Rilis memakai profil pemulihan pembayaran Coya Bag. Pengujian Laravel dan kontrak MySQL platform lulus. [Source Saga Platform](https://github.com/notyourgas/sagabook/commit/e3a4a325e03d5f5f2c310f05b613fc2f723e3d7c) · [CI Saga Platform](https://github.com/notyourgas/sagabook/actions/runs/50718291791).

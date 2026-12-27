@@ -1,5 +1,9 @@
 # Gaps dan Keputusan Founder
 
+## 2026-12-27 — Saga Member, kesiapan API produksi
+
+**CONFIRMED / NEEDS FOLLOW-UP.** Read-only check menunjukkan halaman publik merespons 200 dan API `/v1/health` merespons 503 walau `runtime-health` web process ready. Runtime customer menandai persistensi durable gagal dan meminta pemulihan dari state commit terakhir; exception database pemicu awal tidak ada pada log monitor yang tersedia. Kandidat auth persisten di source belum dideploy dan tidak menyebabkan perubahan runtime ini. Tidak dilakukan restart atau restore. **TODO:** jalankan jalur recovery production yang ditinjau dan authorized, verifikasi backup/restore serta API readiness, kemudian baru evaluasi aktivasi source auth.
+
 ## 2026-12-23 — COYABAG, cakupan provinsi untuk voucher
 
 **CONFIRMED / LOCAL_VALIDATED.** Form promo dapat membatasi voucher ke beberapa provinsi tujuan. Checkout memeriksa provinsi dari alamat terverifikasi saat menerapkan kode dan membuat pesanan. Promo tanpa pembatasan tetap berlaku seperti sebelumnya. Kandidat belum dirilis ke produksi. [Source kandidat](https://github.com/notyourgas/coyabag/commit/624b2e02860bc05eac28a9375e63f36cec83e545).

@@ -1,5 +1,9 @@
 # Saga Product Knowledge Changelog
 
+## 2026-12-27 — Saga Member, sesi login persisten
+
+**CONFIRMED / LOCAL_VALIDATED / IMPLEMENTED_NOT_DEPLOYED.** Kandidat source memulihkan sesi pelanggan dan merotasi refresh token setelah access token satu jam kedaluwarsa. Sesi bertahan hingga 120 hari idle/365 hari absolut, kecuali logout atau revocation. Frontend 669 tes, static check, dan platform 88 file lulus; tiga tes PostgreSQL native opsional di-skip. Browser auth masih OPEN pada baseline color-contrast. Source [1b4301c](https://github.com/notyourgas/saga-member/commit/1b4301ccd373420671c7b0de7e1405b1d7c540f5) dan [795a0ab](https://github.com/notyourgas/saga-customer-platform/commit/795a0ab81f0dfc13063f885d232dbab4f561c19e). Produksi tidak berubah; probe API saat ini 503.
+
 ## 2026-12-23 — COYABAG, cakupan provinsi untuk voucher
 
 **CONFIRMED / LOCAL_VALIDATED.** Form promo dapat membatasi voucher ke beberapa provinsi tujuan. Checkout memeriksa provinsi dari alamat terverifikasi saat menerapkan kode dan membuat pesanan. Promo tanpa pembatasan tetap berlaku seperti sebelumnya. Kandidat belum dirilis ke produksi. Target disimpan pada tabel `promotion_targets` yang sudah ada. Uji admin dan checkout mencakup pengaturan wilayah, penolakan pilihan kosong atau tidak valid, persetujuan alamat dalam cakupan, serta penolakan alamat di luar cakupan. Sebanyak 24 tes backend lulus dan alur checkout lulus uji browser. [Source kandidat](https://github.com/notyourgas/coyabag/commit/624b2e02860bc05eac28a9375e63f36cec83e545).

@@ -1,5 +1,9 @@
 # Saga Product — Master Knowledge for ChatGPT
 
+## 2026-12-27 — Saga Member, auth pelanggan persisten
+
+**CONFIRMED / LOCAL_VALIDATED / IMPLEMENTED_NOT_DEPLOYED.** Kandidat mempertahankan login pelanggan lintas pembukaan ulang dengan refresh token berotasi dan access token satu jam. Batasnya 120 hari idle/365 hari absolut; manual logout dan revoked/invalid session tetap meminta login ulang. Owner dan kasir tetap berbeda. Source telah commit, tes lokal lulus, tetapi production activation belum dilakukan. Read-only probe API produksi memberi 503; lihat [GAPS](GAPS.md) dan [Saga Platform](products/saga-platform/PRODUCT.md).
+
 ## 2026-12-23 — COYABAG, cakupan provinsi untuk voucher
 
 **CONFIRMED / LOCAL_VALIDATED.** Form promo dapat membatasi voucher ke beberapa provinsi tujuan. Checkout memeriksa provinsi dari alamat terverifikasi saat menerapkan kode dan membuat pesanan. Promo tanpa pembatasan tetap berlaku seperti sebelumnya. Kandidat belum dirilis ke produksi. [Source kandidat](https://github.com/notyourgas/coyabag/commit/624b2e02860bc05eac28a9375e63f36cec83e545).
