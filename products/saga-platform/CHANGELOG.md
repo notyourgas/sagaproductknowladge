@@ -1,5 +1,9 @@
 # Saga Platform Changelog
 
+## 2026-12-27 — Saga Member, API produksi dipulihkan
+
+**CONFIRMED / PRODUCTION_RECOVERY_VERIFIED / SOURCE_RELEASE_UNCHANGED.** Backup terenkripsi baru dan disposable restore PASS. Restart Customer Platform dan PWA memulihkan API: internal readiness, runtime web, dan API publik 200; monitor serta backup terjadwal sukses. Release aktif tetap `20261128T191723Z-c8dc03e-r0u`. Kandidat auth persisten belum di-deploy. Pemicu awal kegagalan write belum teridentifikasi.
+
 ## 2026-12-27 — Saga Member, auth sesi pelanggan persisten
 
 **CONFIRMED / LOCAL_VALIDATED / IMPLEMENTED_NOT_DEPLOYED / PRODUCTION_UNCHANGED.** Access token 3600 detik diperbarui dengan rotating HttpOnly refresh token; restore berjalan saat startup dan sesi tidak dibuang pada temporary network error. Idle 120 hari dan batas absolut 365 hari. Owner tetap satu jam, kasir tetap terpisah. Tidak menyimpan password atau mengubah RLS.

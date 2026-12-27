@@ -1,8 +1,12 @@
 # Gaps dan Keputusan Founder
 
+## 2026-12-27 — Saga Member, API pulih; pemicu awal masih belum diketahui
+
+**CONFIRMED / PRODUCTION_RECOVERY_VERIFIED.** Backup terenkripsi dan restore disposable PASS; Customer Platform/PWA restart, API publik kembali 200, monitor dan backup service sukses. Release aplikasi tidak berubah. **NEEDS CONFIRMATION:** exception yang menyebabkan write pertama gagal tidak ditemukan pada log yang tersedia. Kandidat auth persistent tetap belum di-deploy dan bukan bagian dari recovery.
+
 ## 2026-12-27 — Saga Member, kesiapan API produksi
 
-**CONFIRMED / NEEDS FOLLOW-UP.** Read-only check menunjukkan halaman publik merespons 200 dan API `/v1/health` merespons 503 walau `runtime-health` web process ready. Runtime customer menandai persistensi durable gagal dan meminta pemulihan dari state commit terakhir; exception database pemicu awal tidak ada pada log monitor yang tersedia. Kandidat auth persisten di source belum dideploy dan tidak menyebabkan perubahan runtime ini. Tidak dilakukan restart atau restore. **TODO:** jalankan jalur recovery production yang ditinjau dan authorized, verifikasi backup/restore serta API readiness, kemudian baru evaluasi aktivasi source auth.
+**CONFIRMED / NEEDS FOLLOW-UP.** Read-only check awal menunjukkan halaman publik 200 dan API `/v1/health` 503 walau `runtime-health` web process ready. Runtime meminta pemulihan dari state commit terakhir. Recovery production berhasil pada 12:32 UTC; backup/restore, monitor dan readiness kini PASS, seperti dicatat pada entri terbaru. **NEEDS CONFIRMATION:** exception database pemicu awal tidak ada pada log yang tersedia. Kandidat auth persisten belum dideploy dan bukan penyebab kondisi runtime ini.
 
 ## 2026-12-23 — COYABAG, cakupan provinsi untuk voucher
 

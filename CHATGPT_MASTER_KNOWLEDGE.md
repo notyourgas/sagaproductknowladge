@@ -1,5 +1,9 @@
 # Saga Product — Master Knowledge for ChatGPT
 
+## 2026-12-27 — Saga Member, API dipulihkan
+
+**CONFIRMED / PRODUCTION_RECOVERY_VERIFIED.** API kembali 200 setelah backup/restore disposable, restart service dari state tersimpan, dan verifier monitor/backup lulus. Release aktif tetap versi lama; kandidat persistent login belum dideploy. Pemicu write awal tetap belum diketahui.
+
 ## 2026-12-27 — Saga Member, auth pelanggan persisten
 
 **CONFIRMED / LOCAL_VALIDATED / IMPLEMENTED_NOT_DEPLOYED.** Kandidat mempertahankan login pelanggan lintas pembukaan ulang dengan refresh token berotasi dan access token satu jam. Batasnya 120 hari idle/365 hari absolut; manual logout dan revoked/invalid session tetap meminta login ulang. Owner dan kasir tetap berbeda. Source telah commit, tes lokal lulus, tetapi production activation belum dilakukan. Read-only probe API produksi memberi 503; lihat [GAPS](GAPS.md) dan [Saga Platform](products/saga-platform/PRODUCT.md).

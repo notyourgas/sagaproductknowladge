@@ -1,5 +1,9 @@
 # Saga Product Knowledge Changelog
 
+## 2026-12-27 — Saga Member, pemulihan API produksi
+
+**CONFIRMED / PRODUCTION_RECOVERY_VERIFIED.** Backup terenkripsi dan disposable restore lulus sebelum restart Customer Platform/PWA. API publik `/v1/health` kembali 200, monitor dan backup terjadwal sukses; release aktif tidak berubah. Perbaikan login persisten masih kandidat source.
+
 ## 2026-12-27 — Saga Member, sesi login persisten
 
 **CONFIRMED / LOCAL_VALIDATED / IMPLEMENTED_NOT_DEPLOYED.** Kandidat source memulihkan sesi pelanggan dan merotasi refresh token setelah access token satu jam kedaluwarsa. Sesi bertahan hingga 120 hari idle/365 hari absolut, kecuali logout atau revocation. Frontend 669 tes, static check, dan platform 88 file lulus; tiga tes PostgreSQL native opsional di-skip. Browser auth masih OPEN pada baseline color-contrast. Source [1b4301c](https://github.com/notyourgas/saga-member/commit/1b4301ccd373420671c7b0de7e1405b1d7c540f5) dan [795a0ab](https://github.com/notyourgas/saga-customer-platform/commit/795a0ab81f0dfc13063f885d232dbab4f561c19e). Produksi tidak berubah; probe API saat ini 503.

@@ -1,5 +1,9 @@
 # Saga Platform Product Knowledge
 
+## 2026-12-27 — Saga Member, API produksi pulih
+
+**CONFIRMED / PRODUCTION_RECOVERY_VERIFIED / AUTH_CANDIDATE_NOT_DEPLOYED / BUSINESS_READY=false.** Pada 12:32 UTC, API Saga Member kembali `200` setelah Customer Platform dan PWA dibuka ulang dari state tersimpan terakhir. Backup database terenkripsi baru dan restore disposable lulus; monitor produksi dan backup terjadwal lulus. Release aktif tetap `20261128T191723Z-c8dc03e-r0u`. Perbaikan login persisten masih berupa kandidat source dan tidak ikut dipasang. Penyebab write pertama yang memicu state gagal belum teridentifikasi dari log.
+
 ## 2026-12-27 — Saga Member, sesi pelanggan persisten
 
 **CONFIRMED / LOCAL_VALIDATED / IMPLEMENTED_NOT_DEPLOYED / PRODUCTION_UNCHANGED / BUSINESS_READY=false.** Kandidat auth mempertahankan sesi pelanggan dengan access token satu jam dan refresh token yang berotasi, tersimpan pada cookie HttpOnly. Aplikasi memulihkan sesi saat dibuka, mencoba refresh saat token kedaluwarsa, dan mempertahankan sesi saat jaringan sementara bermasalah. Masa idle maksimal 120 hari; batas absolut 365 hari. Logout manual, session revoked/invalid, sesi Owner satu jam, dan auth kasir tetap memiliki batas masing-masing. Password tidak disimpan dan RLS tidak diubah.

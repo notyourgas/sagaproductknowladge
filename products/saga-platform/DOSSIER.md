@@ -1,5 +1,9 @@
 # Saga Platform Dossier
 
+## 2026-12-27 — Saga Member, recovery API produksi
+
+**CONFIRMED / PRODUCTION_RECOVERY_VERIFIED / SOURCE_RELEASE_UNCHANGED.** Dengan otorisasi Andreas, backup database terenkripsi baru dibuat lalu direstore ke database disposable dan dibandingkan; keduanya PASS. Customer Platform dan PWA restart dari state terakhir yang tersimpan. Verifier produksi lulus, job monitor dan backup service berstatus sukses. Pemeriksaan internal `/ready`, runtime web dan `/v1/health` publik kembali 200; `durable.ready=true`, `persistenceFailed=false`. Release tetap `20261128T191723Z-c8dc03e-r0u`; tidak ada deployment auth baru, transaksi Member atau perubahan skema. Exception database yang mendahului restart tetap tidak diketahui.
+
 ## 2026-12-27 — Saga Member, persistensi sesi pelanggan
 
 **CONFIRMED / LOCAL_VALIDATED / IMPLEMENTED_NOT_DEPLOYED.** Perubahan berpasangan pada [frontend 1b4301c](https://github.com/notyourgas/saga-member/commit/1b4301ccd373420671c7b0de7e1405b1d7c540f5) dan [Customer Platform 795a0ab](https://github.com/notyourgas/saga-customer-platform/commit/795a0ab81f0dfc13063f885d232dbab4f561c19e). Browser memakai singleton client, memulihkan sesi sebelum auth guard memutuskan redirect, memperbarui token otomatis, dan tidak menghapus sesi untuk error jaringan sementara. Backend memakai access token 3600 detik, refresh token HttpOnly yang berotasi, batas idle 120 hari dan absolute 365 hari. Refresh token tidak disimpan sebagai nilai yang dapat dibaca JavaScript. Logout dan revocation tetap berlaku. Owner tetap satu jam; kasir/operator memakai auth terpisah. Tidak ada perubahan UI desain, password storage, migration atau RLS.

@@ -1,5 +1,9 @@
 # Status Sinkronisasi Saga Product Knowledge
 
+## 2026-12-27 — Saga Member, recovery API produksi
+
+**accepted / CONFIRMED / PRODUCTION_RECOVERY_VERIFIED / SOURCE_RELEASE_UNCHANGED.** Otorisasi Andreas dipakai untuk membuat backup terenkripsi + disposable restore, restart dua service Member, dan menjalankan verifier monitor serta backup lagi. Endpoint internal dan publik 200; release `20261128T191723Z-c8dc03e-r0u` tetap aktif. Kandidat auth tidak dideploy. Validator dan SHA knowledge final dicatat setelah commit.
+
 ## 2026-12-27 — Saga Member, sesi pelanggan persisten
 
 **accepted / CONFIRMED / LOCAL_VALIDATED / IMPLEMENTED_NOT_DEPLOYED / PRODUCTION_UNCHANGED.** Source provenance: frontend `1b4301ccd373420671c7b0de7e1405b1d7c540f5`, Customer Platform `795a0ab81f0dfc13063f885d232dbab4f561c19e`. Update mencakup PRODUCT, DOSSIER, product changelog, portfolio changelog, root changelog, master knowledge, dan GAPS. Tes source: 669 PWA lulus, 88 file platform lulus, tiga tes PostgreSQL native opsional skip; browser auth masih blocked oleh temuan baseline `color-contrast`. Production candidate tidak dipasang; `/v1/health` 503 pada pemeriksaan read-only 27 Desember. Validator knowledge dan status push dicatat setelah commit.

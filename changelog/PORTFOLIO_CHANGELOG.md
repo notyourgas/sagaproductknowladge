@@ -1,5 +1,9 @@
 # Portfolio Changelog
 
+## 2026-12-27 — Saga Member, pemulihan API produksi
+
+**CONFIRMED / PRODUCTION_RECOVERY_VERIFIED.** API kembali sehat setelah backup terenkripsi dan restore disposable lulus, lalu Customer Platform serta PWA direstart dari state tersimpan. Monitor dan backup terjadwal PASS; release aplikasi tetap sama. Kandidat login persisten masih belum dideploy.
+
 ## 2026-12-27 — Saga Member, sesi pelanggan persisten
 
 **CONFIRMED / LOCAL_VALIDATED / IMPLEMENTED_NOT_DEPLOYED / PRODUCTION_UNCHANGED.** Login pelanggan kini punya access token satu jam dan refresh berotasi; startup memulihkan sesi. Kasir dan Owner mempertahankan kebijakan auth terpisah. Static check, 669 tes PWA dan 88 file tes platform lulus; simulasi sampai 90 hari dan restart lulus. Tes browser auth tetap terbuka pada temuan kontras yang juga ada di baseline. Kandidat [frontend 1b4301c](https://github.com/notyourgas/saga-member/commit/1b4301ccd373420671c7b0de7e1405b1d7c540f5) + [backend 795a0ab](https://github.com/notyourgas/saga-customer-platform/commit/795a0ab81f0dfc13063f885d232dbab4f561c19e) belum dideploy. Pemeriksaan read-only menemukan API produksi 503; tidak ada recovery produksi yang dijalankan.
